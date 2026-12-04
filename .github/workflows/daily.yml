@@ -1,0 +1,53 @@
+name: daily-radar
+
+on:
+  schedule:
+    # 北京时间 08:00（盘前）与 16:00（收盘后）
+    - cron: "0 0 * * *"
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 复用上一次的全 A 股名单缓存，省掉 54 次分页请求
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: radar-cache-${{ github.run_id }}
+          restore-keys: |
+            radar-cache-
+
+      - name: 抓取快讯
+        run: python scripts/radar.py --json radar.json --md radar.md
+
+      - name: 生成页面
+        run: python scripts/build.py --json radar.json
+
+      - name: 提交快照
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            DATE=$(date -u +%F)
+            git commit -m "chore: ${DATE} 雷达快照"
+            git push
+          fi

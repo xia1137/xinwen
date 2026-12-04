@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股热点雷达 · 看板</title>
+<meta name="description" content="A股新闻热点看板：题材热度、消息流、个股异动交叉、海外快讯。">
+<style>
+  :root {
+    --bg: #f6f7fa;
+    --panel: #ffffff;
+    --panel-2: #f4f6fa;
+    --line: #e2e7ef;
+    --line-soft: #edf0f6;
+    --text: #161a22;
+    --muted: #5b6575;
+    --muted-2: #8b95a5;
+    --accent: #b45309;
+    --accent-2: #0e7490;
+    --up: #d92b3f;
+    --down: #0e9f6e;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 1px 3px rgba(16, 24, 40, .03);
+    --radius: 12px;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+            "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    background-image:
+      radial-gradient(900px 420px at 10% -12%, rgba(245, 158, 11, .10), transparent 70%),
+      radial-gradient(800px 400px at 95% -5%, rgba(14, 116, 144, .07), transparent 70%);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------------- 顶栏 ---------------- */
+  .top {
+    border-bottom: 1px solid var(--line);
+    background: rgba(246, 247, 250, .86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+
+  .top-inner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 58px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    white-space: nowrap;
+  }
+
+  .logo .mark {
+    width: 26px; height: 26px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #f5a524, #b45309);
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    color: #fff;
+    font-weight: 800;
+  }
+
+  .logo small {
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: .12em;
+    font-size: 10.5px;
+    text-transform: uppercase;
+  }
+
+  .top-meta {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+
+  .live {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 12px;
+  }
+
+  .live i {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--down);
+    box-shadow: 0 0 0 3px rgba(14, 159, 110, .18);
+    animation: blink 2.6s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .35; }
+  }
+
+  /* ---------------- 指标条 ---------------- */
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: var(--line-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin: 20px 0 22px;
+  }
+
+  .kpi {
+    background: var(--panel);
+    padding: 15px 18px;
+  }
+
+  .kpi .k {
+    font-size: 11.5px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--muted-2);
+    font-family: var(--mono);
+  }
+
+  .kpi .v {
+    font-size: 26px;
+    font-weight: 650;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.02em;
+  }
+
+  .kpi .v em {
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+    margin-left: 4px;
+    font-weight: 500;
+  }
+
+  /* ---------------- 布局 ---------------- */
+  .grid {
+    display: grid;
+    grid-template-columns: 392px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  .lower {
+    display: grid;
+    grid-template-columns: 1.2fr .95fr .95fr;
+    gap: 18px;
+    margin: 18px 0 40px;
+    align-items: start;
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+
+  .panel-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .panel-head h2 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: .06em;
+  }
+
+  .panel-head .sub {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--muted-2);
+    font-family: var(--mono);
+  }
+
+  .panel-body { padding: 8px; }
+
+  /* ---------------- 题材热度榜 ---------------- */
+  .theme-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 10px 12px 11px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background .16s ease;
+  }
+
+  .theme-row:hover { background: var(--panel-2); }
+
+  .theme-row.active { background: var(--panel-2); }
+
+  .theme-row.active::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 11px; bottom: 11px;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .theme-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .theme-name .txt {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .res {
+    font-size: 10px;
+    color: var(--accent-2);
+    border: 1px solid rgba(14, 116, 144, .26);
+    background: rgba(14, 116, 144, .07);
+    border-radius: 4px;
+    padding: 0 4px;
+    line-height: 15px;
+    flex: 0 0 auto;
+  }
+
+  .theme-heat {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+  }
+
+  .bar {
+    grid-column: 1 / -1;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--line-soft);
+    overflow: hidden;
+  }
+
+  .bar i {
+    display: block;
+    height: 100%;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #f59e0b, rgba(245, 158, 11, .35));
+    transform-origin: left;
+    animation: grow .8s cubic-bezier(.22, .61, .36, 1) both;
+  }
+
+  @keyframes grow { from { transform: scaleX(0); } }
+
+  .theme-meta {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+    color: var(--muted-2);
+    font-family: var(--mono);
+    margin-top: 1px;
+  }
+
+  /* ---------------- 消息流 ---------------- */
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line-soft);
+    flex-wrap: wrap;
+  }
+
+  .chip {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: var(--sans);
+    transition: all .16s ease;
+    white-space: nowrap;
+  }
+
+  .chip:hover { color: var(--text); border-color: #cbd3df; }
+
+  .chip.on {
+    background: rgba(180, 83, 9, .08);
+    border-color: rgba(180, 83, 9, .35);
+    color: var(--accent);
+  }
+
+  .search {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 5px 10px;
+    background: var(--bg);
+    min-width: 190px;
+  }
+
+  .search input {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 12.5px;
+    font-family: var(--sans);
+    width: 100%;
+  }
+
+  .search input::placeholder { color: var(--muted-2); }
+  .search svg { flex: 0 0 auto; color: var(--muted-2); }
+
+  .feed {
+    max-height: 620px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cfd6e1 transparent;
+  }
+
+  .feed::-webkit-scrollbar { width: 8px; }
+  .feed::-webkit-scrollbar-thumb { background: #cfd6e1; border-radius: 4px; }
+
+  .item {
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 12px;
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--line-soft);
+    transition: background .15s ease;
+  }
+
+  .item:last-child { border-bottom: 0; }
+  .item:hover { background: var(--panel-2); }
+
+  .item .t {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted-2);
+    padding-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .item .body { min-width: 0; }
+
+  .item .title {
+    font-size: 13.5px;
+    line-height: 1.62;
+    color: #2b313b;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .item:hover .title { color: #0b0e13; }
+
+  .item .meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 5px;
+    flex-wrap: wrap;
+    font-size: 10.5px;
+    color: var(--muted-2);
+  }
+
+  .src {
+    font-family: var(--mono);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 0 5px;
+    line-height: 15px;
+    color: var(--muted);
+  }
+
+  .src.overseas { color: #0e7490; border-color: rgba(14, 116, 144, .28); }
+
+  .theme-tag {
+    color: var(--accent);
+    background: rgba(180, 83, 9, .07);
+    border: 1px solid rgba(180, 83, 9, .2);
+    border-radius: 4px;
+    padding: 0 5px;
+    line-height: 15px;
+  }
+
+  /* ---------------- 异动榜 ---------------- */
+  .mover {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    align-items: center;
+  }
+
+  .mover + .mover { border-top: 1px solid var(--line-soft); }
+
+  .mover .nm {
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .mover .cd {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--muted-2);
+  }
+
+  .mover .note {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 2px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .pct {
+    font-family: var(--mono);
+    font-size: 13.5px;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+
+  .pct.up { color: #d92b3f; background: rgba(217, 43, 63, .08); }
+  .pct.down { color: #0e9f6e; background: rgba(14, 159, 110, .09); }
+
+  /* ---------------- 海外快讯 ---------------- */
+  .brief {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 9px;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--line-soft);
+    transition: background .15s ease;
+  }
+
+  .brief:last-child { border-bottom: 0; }
+  .brief:hover { background: var(--panel-2); }
+
+  .brief .t {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted-2);
+    padding-top: 1px;
+  }
+
+  .brief .tx {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #47505e;
+  }
+
+  /* ---------------- 热榜 ---------------- */
+  .hot {
+    display: grid;
+    grid-template-columns: 20px 1fr auto;
+    gap: 8px;
+    padding: 10px;
+    align-items: center;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .hot:last-child { border-bottom: 0; }
+
+  .hot .rank {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted-2);
+    text-align: center;
+  }
+
+  .hot:nth-child(1) .rank { color: var(--accent); }
+
+  .hot .tx { font-size: 13px; }
+
+  .hot .h {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted-2);
+  }
+
+  /* ---------------- 其他 ---------------- */
+  .empty {
+    padding: 40px 16px;
+    text-align: center;
+    color: var(--muted-2);
+    font-size: 13px;
+  }
+
+  .src-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 16px 16px;
+  }
+
+  .src-pill {
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--muted);
+    border: 1px solid var(--line-soft);
+    background: var(--panel-2);
+    border-radius: 5px;
+    padding: 2px 7px;
+  }
+
+  .src-pill b { color: var(--text); font-weight: 600; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 18px 0 34px;
+    color: var(--muted-2);
+    font-size: 11.5px;
+  }
+
+  .foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    font-family: var(--mono);
+  }
+
+  @media (max-width: 1100px) {
+    .grid, .lower { grid-template-columns: 1fr; }
+    .feed { max-height: none; }
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .top-meta { display: none; }
+  }
+
+  @media (max-width: 560px) {
+    .kpis { grid-template-columns: 1fr 1fr; }
+    .kpi .v { font-size: 21px; }
+    .search { width: 100%; margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="logo">
+      <span class="mark">R</span>
+      <span>A股热点雷达</span>
+      <small>Radar</small>
+    </div>
+    <div class="top-meta">
+      <span id="genAt">—</span>
+      <span class="live"><i></i><span id="liveTxt">数据快照</span></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid">
+    <!-- 题材热度榜 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>题材热度榜</h2>
+        <span class="sub" id="themeCount">—</span>
+      </div>
+      <div class="panel-body" id="themeList"></div>
+    </section>
+
+    <!-- 消息流 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>消息流</h2>
+        <span class="sub" id="feedCount">—</span>
+      </div>
+      <div class="toolbar">
+        <div id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+        <label class="search">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="搜标题 / 关键词  (按 / 聚焦)" autocomplete="off">
+        </label>
+      </div>
+      <div class="feed" id="feed"></div>
+    </section>
+  </div>
+
+  <div class="lower">
+    <!-- 消息 × 异动 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>消息 × 异动</h2>
+        <span class="sub" id="crossCount">—</span>
+      </div>
+      <div class="panel-body" id="crossList"></div>
+    </section>
+
+    <!-- 海外快讯 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>海外快讯</h2>
+        <span class="sub">Telegram · FinancialJuice</span>
+      </div>
+      <div class="panel-body" id="overseas"></div>
+    </section>
+
+    <!-- 热度 + 涨幅 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>头条热榜</h2>
+        <span class="sub">热榜 / 涨幅</span>
+      </div>
+      <div class="panel-body" id="hotList"></div>
+      <div class="panel-head" style="border-top:1px solid var(--line-soft);border-bottom:0">
+        <h2>涨幅榜</h2>
+        <span class="sub">Top 10</span>
+      </div>
+      <div class="panel-body" id="gainers"></div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-bottom:22px">
+    <div class="panel-head">
+      <h2>数据源</h2>
+      <span class="sub">Fetched</span>
+    </div>
+    <div class="src-strip" id="sources"></div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <span id="footMeta">—</span>
+      <span>静态页面 · 数据内嵌于 data.js · 无需服务器</span>
+    </div>
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var D = window.RADAR_DATA || {};
+  var themes = D.themes || [];
+  var maxHeat = Math.max.apply(null, themes.map(function (t) { return t.heat; }).concat([1]));
+
+  var state = { theme: null, q: '' };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function pctText(v) {
+    if (v == null || isNaN(v)) return '—';
+    return (v > 0 ? '+' : '') + Number(v).toFixed(2) + '%';
+  }
+
+  function pctClass(v) {
+    if (v == null || isNaN(v)) return '';
+    return v >= 0 ? 'up' : 'down';
+  }
+
+  /* ---------- 顶部信息 ---------- */
+  document.getElementById('genAt').textContent = '生成 ' + (D.generated_at || '—');
+  document.getElementById('liveTxt').textContent = '快照 · ' + (D.generated_at || '').slice(0, 10);
+
+  var resonance = themes.filter(function (t) { return t.resonance; }).length;
+  var kpis = [
+    { k: '题材', v: themes.length },
+    { k: '共振题材', v: resonance, e: '/ ' + themes.length },
+    { k: '去重消息', v: D.unique_items || 0, e: '抓取 ' + (D.raw_items || 0) },
+    { k: '命中个股', v: (D.mentioned || []).length },
+    { k: '消息×异动', v: (D.cross || []).length }
+  ];
+  document.getElementById('kpis').innerHTML = kpis.map(function (x) {
+    return '<div class="kpi"><div class="k">' + x.k + '</div>' +
+      '<div class="v">' + x.v + (x.e ? '<em>' + esc(x.e) + '</em>' : '') + '</div></div>';
+  }).join('');
+
+  document.getElementById('themeCount').textContent = themes.length + ' 个题材';
+  document.getElementById('crossCount').textContent = (D.cross || []).length + ' 只';
+  document.getElementById('footMeta').textContent =
+    '耗时 ' + (D.elapsed_sec != null ? D.elapsed_sec + 's' : '—') +
+    ' · ' + (D.raw_items || 0) + ' → ' + (D.unique_items || 0) + ' 条';
+
+  /* ---------- 数据源 ---------- */
+  var sc = D.source_counts || {};
+  document.getElementById('sources').innerHTML = Object.keys(sc).map(function (k) {
+    return '<span class="src-pill">' + esc(k) + ' <b>' + sc[k] + '</b></span>';
+  }).join('');
+
+  /* ---------- 题材热度榜 ---------- */
+  function renderThemes() {
+    document.getElementById('themeList').innerHTML = themes.map(function (t, i) {
+      var w = Math.max(3, (t.heat / maxHeat) * 100);
+      return '<div class="theme-row' + (state.theme === t.name ? ' active' : '') + '" data-theme="' + esc(t.name) + '">' +
+        '<div class="theme-name"><span class="txt">' + esc(t.name) + '</span>' +
+          (t.resonance ? '<span class="res" title="国内与海外同时提及">共振</span>' : '') +
+        '</div>' +
+        '<div class="theme-heat">' + Number(t.heat).toFixed(1) + '</div>' +
+        '<div class="bar"><i style="width:' + w + '%;animation-delay:' + (i * 40) + 'ms"></i></div>' +
+        '<div class="theme-meta"><span>' + t.count + ' 条</span><span>国内 ' + t.cn + ' / 海外 ' + t.overseas +
+          '</span><span>' + (t.cross || 0) + ' 源</span></div>' +
+      '</div>';
+    }).join('');
+
+    Array.prototype.forEach.call(document.querySelectorAll('.theme-row'), function (el) {
+      el.addEventListener('click', function () {
+        var name = el.getAttribute('data-theme');
+        state.theme = state.theme === name ? null : name;
+        renderThemes();
+        renderChips();
+        renderFeed();
+      });
+    });
+  }
+
+  /* ---------- 筛选 chip ---------- */
+  function renderChips() {
+    var all = '<button class="chip' + (state.theme ? '' : ' on') + '" data-t="">全部</button>';
+    document.getElementById('chips').innerHTML = all + themes.map(function (t) {
+      return '<button class="chip' + (state.theme === t.name ? ' on' : '') + '" data-t="' + esc(t.name) + '">' +
+        esc(t.name) + '</button>';
+    }).join('');
+
+    Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'), function (b) {
+      b.addEventListener('click', function () {
+        state.theme = b.getAttribute('data-t') || null;
+        renderThemes();
+        renderChips();
+        renderFeed();
+      });
+    });
+  }
+
+  /* ---------- 消息流 ---------- */
+  function flatItems() {
+    var out = [];
+    themes.forEach(function (t) {
+      if (state.theme && t.name !== state.theme) return;
+      (t.reps || []).forEach(function (r) {
+        out.push({ time: r.time, source: r.source, region: r.region, title: r.title, url: r.url, theme: t.name });
+      });
+    });
+    return out;
+  }
+
+  function renderFeed() {
+    var q = state.q.trim().toLowerCase();
+    var items = flatItems().filter(function (it) {
+      if (!q) return true;
+      return (it.title || '').toLowerCase().indexOf(q) >= 0 ||
+             (it.source || '').toLowerCase().indexOf(q) >= 0 ||
+             (it.theme || '').toLowerCase().indexOf(q) >= 0;
+    });
+
+    items.sort(function (a, b) { return (b.time || '').localeCompare(a.time || ''); });
+
+    document.getElementById('feedCount').textContent = items.length + ' 条';
+
+    if (!items.length) {
+      document.getElementById('feed').innerHTML = '<div class="empty">没有匹配的消息，换个关键词试试</div>';
+      return;
+    }
+
+    document.getElementById('feed').innerHTML = items.map(function (it) {
+      var ov = it.region === 'global';
+      return '<a class="item" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
+        '<div class="t">' + esc(it.time) + '</div>' +
+        '<div class="body">' +
+          '<div class="title">' + esc(it.title) + '</div>' +
+          '<div class="meta">' +
+            '<span class="src' + (ov ? ' overseas' : '') + '">' + esc(it.source) + '</span>' +
+            (state.theme ? '' : '<span class="theme-tag">' + esc(it.theme) + '</span>') +
+            (ov ? '<span>海外</span>' : '') +
+          '</div>' +
+        '</div>' +
+      '</a>';
+    }).join('');
+  }
+
+  /* ---------- 消息 × 异动 ---------- */
+  function renderCross() {
+    var list = D.cross || [];
+    document.getElementById('crossList').innerHTML = list.map(function (m) {
+      return '<div class="mover">' +
+        '<div>' +
+          '<div class="nm">' + esc(m.name) + ' <span class="cd">' + esc(m.code || '') + '</span></div>' +
+          '<div class="note">' + esc(m.note || '') + '</div>' +
+        '</div>' +
+        '<div class="pct ' + pctClass(m.pct) + '">' + pctText(m.pct) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* ---------- 海外快讯 ---------- */
+  function renderOverseas() {
+    var list = (D.overseas || []).slice(0, 12);
+    document.getElementById('overseas').innerHTML = list.map(function (o) {
+      return '<a class="brief" href="' + esc(o.url) + '" target="_blank" rel="noopener">' +
+        '<div class="t">' + esc(o.time) + '</div>' +
+        '<div class="tx">' + esc(o.text) + '</div>' +
+      '</a>';
+    }).join('');
+  }
+
+  /* ---------- 热榜 + 涨幅榜 ---------- */
+  function renderHot() {
+    document.getElementById('hotList').innerHTML = (D.hot || []).map(function (h, i) {
+      return '<div class="hot">' +
+        '<div class="rank">' + (i + 1) + '</div>' +
+        '<div class="tx">' + esc(h.title) + '</div>' +
+        '<div class="h">' + Number(h.heat).toFixed(2) + '</div>' +
+      '</div>';
+    }).join('');
+
+    document.getElementById('gainers').innerHTML = (D.gainers || []).map(function (g) {
+      return '<div class="mover">' +
+        '<div>' +
+          '<div class="nm">' + esc(g.name) + ' <span class="cd">' + esc(g.code) + '</span></div>' +
+        '</div>' +
+        '<div class="pct ' + pctClass(g.pct) + '">' + pctText(g.pct) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* ---------- 搜索 ---------- */
+  var input = document.getElementById('q');
+  input.addEventListener('input', function () {
+    state.q = input.value;
+    renderFeed();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== input) {
+      e.preventDefault();
+      input.focus();
+    }
+    if (e.key === 'Escape' && document.activeElement === input) {
+      input.value = '';
+      state.q = '';
+      input.blur();
+      renderFeed();
+    }
+  });
+
+  /* ---------- 启动 ---------- */
+  renderThemes();
+  renderChips();
+  renderFeed();
+  renderCross();
+  renderOverseas();
+  renderHot();
+})();
+</script>
+</body>
+</html>

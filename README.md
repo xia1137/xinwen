@@ -1,9 +1,47 @@
 # xinwen
 
-A股热点雷达的每日快照归档。
+A股热点雷达 · 每日快照归档
 
-- 打开 `index.html` 查看全部日期
-- 每天的看板是独立的单文件 HTML，文件名即日期：`2026-12-05.html`
-- `data/2026-12-05.json` 是当天的结构化数据
+**站点**：<https://xia1137.github.io/xinwen/>
 
-纯静态，无构建步骤，无服务器依赖。
+## 全自动，不在本地跑
+
+GitHub Actions 每天 **08:00 / 16:00（北京时间）** 两次：
+
+1. `scripts/radar.py` 抓 7 个源（新浪7×24、东财快讯、同花顺×2、头条热榜、Telegram、美股RSS），做题材聚类与打分 → `radar.json`
+2. `scripts/build.py` 生成 `YYYY-MM-DD.html`（数据内嵌的单文件）、`data/YYYY-MM-DD.json`、归档首页 `index.html`
+3. 机器人提交回 `main`，GitHub Pages 自动重建
+
+本地不需要 Python、不需要 token、不需要开机。
+
+## 手动触发
+
+仓库 → **Actions** → `daily-radar` → **Run workflow**
+
+## 目录
+
+```
+├── index.html              归档首页（自动生成，按日期倒序）
+├── YYYY-MM-DD.html         当天看板（单文件，可单独转发/存档）
+├── data/YYYY-MM-DD.json    当天结构化数据
+├── scripts/
+│   ├── radar.py            抓取 + 聚类（纯标准库）
+│   ├── build.py            JSON → 静态页面
+│   └── template.html       看板模板
+└── .github/workflows/daily.yml
+```
+
+## 本地调试
+
+```bash
+python scripts/radar.py --json radar.json --md radar.md
+python scripts/build.py --json radar.json
+```
+
+无第三方依赖，Python 3.12 即可。
+
+## 说明
+
+- 热度是**相对分**，跨日不可比（每天新闻总量不同）
+- 题材是关键词聚类，不是语义理解，同义表述可能漏
+- 所有内容为线索，未做事实核实

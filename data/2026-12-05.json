@@ -431,77 +431,119 @@
     {
       "name": "晶科能源",
       "count": 2,
-      "pct": null
+      "pct": null,
+      "themes": []
     },
     {
       "name": "阿特斯",
       "count": 2,
-      "pct": null
+      "pct": null,
+      "themes": []
     },
     {
       "name": "国泰集团",
       "count": 2,
-      "pct": null
+      "pct": null,
+      "themes": [
+        "化工/涨价"
+      ]
     },
     {
       "name": "长鑫科技",
       "count": 2,
-      "pct": null
+      "pct": null,
+      "themes": []
     },
     {
       "name": "成都华微",
       "count": 1,
-      "pct": 20.019
+      "pct": 20.019,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "大唐电信",
       "count": 1,
-      "pct": 10.027
+      "pct": 10.027,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "三未信安",
       "count": 1,
-      "pct": 20.005
+      "pct": 20.005,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "格尔软件",
       "count": 1,
-      "pct": 9.994
+      "pct": 9.994,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "中国长城",
       "count": 1,
-      "pct": 10.016
+      "pct": 10.016,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "电科网安",
       "count": 1,
-      "pct": 10.02
+      "pct": 10.02,
+      "themes": [
+        "AI算力/光模块",
+        "量子科技/密码"
+      ]
     },
     {
       "name": "兰石重装",
       "count": 1,
-      "pct": 10.039
+      "pct": 10.039,
+      "themes": [
+        "业绩/财报",
+        "核聚变/核电"
+      ]
     },
     {
       "name": "上海沿浦",
       "count": 1,
-      "pct": null
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
     },
     {
       "name": "中铝国际",
       "count": 1,
-      "pct": null
+      "pct": null,
+      "themes": [
+        "黄金/有色"
+      ]
     },
     {
       "name": "翔宇医疗",
       "count": 1,
-      "pct": null
+      "pct": null,
+      "themes": []
     },
     {
       "name": "晶澳科技",
       "count": 1,
-      "pct": null
+      "pct": null,
+      "themes": []
     }
   ],
   "cross": [

@@ -1,0 +1,718 @@
+{
+  "generated_at": "2026-12-06 00:54",
+  "raw_items": 490,
+  "unique_items": 478,
+  "elapsed_sec": 6.6,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 100
+  },
+  "themes": [
+    {
+      "name": "AI算力/光模块",
+      "heat": 63.4,
+      "count": 19,
+      "cn": 7,
+      "overseas": 12,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "GPU",
+        "anthropic",
+        "nvidia",
+        "openai",
+        "数据中心",
+        "算力"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "23:50",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "马斯克：迫切希望为Grok推理租用AI/SI算力。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccwk7857192.d.html"
+        },
+        {
+          "time": "23:36",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练】马斯克表示，SpaceX观察到，搭载高质量网络的大规模GPU集群租金大幅上涨。规模在约5000块以下、对网",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccxc8100260.d.html"
+        },
+        {
+          "time": "23:36",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
+          "url": "https://t.me/FinancialJuice/151649"
+        }
+      ]
+    },
+    {
+      "name": "宏观/美联储",
+      "heat": 60.0,
+      "count": 17,
+      "cn": 16,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "CPI",
+        "fed",
+        "人民币",
+        "汇率",
+        "特朗普",
+        "非农"
+      ],
+      "stocks": [
+        "中信证券"
+      ],
+      "reps": [
+        {
+          "time": "00:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英国公司SLR Consulting正在评估多种选择，包括以20亿英镑（约合173亿元人民币）出售。",
+          "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccwn4640179.d.html"
+        },
+        {
+          "time": "23:49",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【埃里克·特朗普加入纽约一家专注特殊机会投资的对冲基金】美国总统特朗普之子埃里克·特朗普将加盟纽约新设立的多策略对冲基金American Ventures Global X，同时担任投资者与战略顾问。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccxc8106482.d.html"
+        },
+        {
+          "time": "00:00",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Fed's Rate Decision In Focus Following Weak Jobs Data",
+          "url": "https://seekingalpha.com/article/4974987-feds-rate-decision-in-focus-following-weak-jobs-data?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 59.7,
+      "count": 20,
+      "cn": 20,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "家电",
+        "旅游",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
+      ],
+      "stocks": [
+        "华泰证券",
+        "华胜天成",
+        "安利股份",
+        "广发证券",
+        "绿色动力"
+      ],
+      "reps": [
+        {
+          "time": "23:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【法国将把向俄罗斯公民发放的旅游签证数量减半】法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。（新华社）",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccxc8098497.d.html"
+        },
+        {
+          "time": "23:44",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
+          "url": "https://finance.eastmoney.com/a/202612053948467849.html"
+        }
+      ]
+    },
+    {
+      "name": "稳定币/数币",
+      "heat": 54.0,
+      "count": 15,
+      "cn": 11,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "bitcoin",
+        "crypto",
+        "加密",
+        "比特币"
+      ],
+      "stocks": [
+        "三未信安"
+      ],
+      "reps": [
+        {
+          "time": "00:37",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "伊朗里亚尔对美元持续贬值之际，伊朗限制八家加密货币交易所的银行取款。",
+          "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccwf4506694.d.html"
+        },
+        {
+          "time": "00:21",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "市场资讯：迈克尔·塞勒的Strategy公司在比特币持仓上目前浮亏286亿美元。汤姆·李的Bitmine公司在以太坊持仓上目前浮亏124亿美元。",
+          "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccwf4501214.d.html"
+        },
+        {
+          "time": "23:48",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
+          "url": "https://www.fool.com/investing/2026/12/05/if-quantum-computers-break-encryption-what-happens-to-bitcoin/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 53.8,
+      "count": 14,
+      "cn": 12,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "defense",
+        "missile",
+        "卫星",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "00:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【卡塔尔将延长受损LNG设施的不可抗力期限】卡塔尔能源大臣表示，该国将把拉斯拉凡(Ras Laffan)设施在伊朗战争初期受损部分的液化天然气出口不可抗力声明延长三年。“这是非常糟糕的一年，我真希望能",
+          "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccwf4504366.d.html"
+        },
+        {
+          "time": "23:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【苏丹政府回应近期一国际组织遭袭事件】苏丹政府5日表示，苏丹武装部队尊重并保护联合国、国际组织和人道主义机构在苏丹的设施及其工作人员。这是国际关怀组织在苏丹一办事处遭无人机袭击后，苏丹政府首次作出回应",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccwk7855938.d.html"
+        },
+        {
+          "time": "22:09",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
+          "url": "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 50.1,
+      "count": 9,
+      "cn": 5,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "chip",
+        "tsmc",
+        "半导体",
+        "晶圆"
+      ],
+      "stocks": [
+        "中瓷电子",
+        "安利股份"
+      ],
+      "reps": [
+        {
+          "time": "00:28",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
+          "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-large-ai-chip-162830455.html?.tsrc=rss"
+        },
+        {
+          "time": "19:12",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "安利股份：应用于半导体领域的复合新材料已实现少量量产",
+          "url": "https://finance.eastmoney.com/a/202612053948436138.html"
+        },
+        {
+          "time": "17:46",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "中瓷电子：在电子陶瓷新材料、半导体外壳仿真设计等方面具备技术优势",
+          "url": "https://finance.eastmoney.com/a/202612053948426795.html"
+        }
+      ]
+    },
+    {
+      "name": "量子科技/密码",
+      "heat": 49.3,
+      "count": 7,
+      "cn": 5,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "quantum",
+        "密码",
+        "抗量子",
+        "量子",
+        "量子计算"
+      ],
+      "stocks": [
+        "三未信安",
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "00:02",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "三未信安成A股最牛翻倍股，比特币价格跌破41000美元，都是抗量子带的吗？",
+          "url": "http://news.10jqka.com.cn/20261206/c682579763.shtml"
+        },
+        {
+          "time": "23:48",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
+          "url": "https://www.fool.com/investing/2026/12/05/if-quantum-computers-break-encryption-what-happens-to-bitcoin/?.tsrc=rss"
+        },
+        {
+          "time": "19:18",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "央视说密码还安全 为何抗量子概念先涨为敬",
+          "url": "http://news.10jqka.com.cn/20261205/c682579011.shtml"
+        }
+      ]
+    },
+    {
+      "name": "电力/储能",
+      "heat": 46.0,
+      "count": 6,
+      "cn": 6,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "储能",
+        "火电",
+        "特高压",
+        "电力",
+        "电网",
+        "绿电"
+      ],
+      "stocks": [
+        "绿色动力"
+      ],
+      "reps": [
+        {
+          "time": "20:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【全球陆上单体最大风电第二批首台风机并网】12月5日，国家电投乌兰察布风电基地一期600万千瓦示范项目第二批120万千瓦本地消纳工程首台风机成功并网发电。当前正值冬季用电高峰期，项目并网将为迎峰度冬能",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4644169.d.html"
+        },
+        {
+          "time": "19:20",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "盐+煤热量接力 我国首个“零功率”上网项目投产",
+          "url": "https://insurance.eastmoney.com/a/202612053948436274.html"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 39.5,
+      "count": 4,
+      "cn": 3,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "ETF",
+        "保险",
+        "公募"
+      ],
+      "stocks": [
+        "中国银行"
+      ],
+      "reps": [
+        {
+          "time": "19:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【消费板块筑底信号已现！公募基金最新研判】下半年以来，消费板块逆势走强，7月至今中证消费指数涨近13%，与红利板块共同成为指数的稳定器。当前，消费板块迎来多重利好叠加：板块估值回落至历史底部区间，公募",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4629357.d.html"
+        },
+        {
+          "time": "22:18",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "PATN: Tech-Heavy Ex-U.S. Innovation ETF",
+          "url": "https://seekingalpha.com/article/4975134-patn-tech-heavy-ex-us-innovation-etf?source=feed_all_articles"
+        },
+        {
+          "time": "18:14",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "这一板块筑底信号已现！公募基金最新研判 多个细分领域值得重视",
+          "url": "https://finance.eastmoney.com/a/202612053948428389.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 38.5,
+      "count": 8,
+      "cn": 6,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "出口",
+        "出海",
+        "反倾销",
+        "港口"
+      ],
+      "stocks": [
+        "华泰证券"
+      ],
+      "reps": [
+        {
+          "time": "00:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【卡塔尔将延长受损LNG设施的不可抗力期限】卡塔尔能源大臣表示，该国将把拉斯拉凡(Ras Laffan)设施在伊朗战争初期受损部分的液化天然气出口不可抗力声明延长三年。“这是非常糟糕的一年，我真希望能",
+          "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccwf4504366.d.html"
+        },
+        {
+          "time": "19:48",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【12月5日《新闻联播》主要内容】今天《新闻联播》主要内容有：1.【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进； 2.丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatih1543782.d.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "安利股份",
+      "count": 3,
+      "pct": null,
+      "themes": [
+        "业绩/财报",
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "绿色动力",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "消费",
+        "电力/储能"
+      ]
+    },
+    {
+      "name": "中国银行",
+      "count": 3,
+      "pct": null,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "比亚迪",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "智能驾驶/汽车"
+      ]
+    },
+    {
+      "name": "广发证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "三未信安",
+      "count": 1,
+      "pct": 20.005,
+      "themes": [
+        "稳定币/数币",
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "华胜天成",
+      "count": 1,
+      "pct": 10.0,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "ST晨鸣",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中瓷电子",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "中信建投",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "量子科技/密码",
+        "黄金/有色"
+      ]
+    },
+    {
+      "name": "中信证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "金域医学",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "徐家汇",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "华泰证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "出海/关税",
+        "化工/涨价"
+      ]
+    },
+    {
+      "name": "中国电信",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    }
+  ],
+  "cross": [
+    {
+      "name": "三未信安",
+      "code": "688489",
+      "pct": 20.005,
+      "note": "三未信安成A股最牛翻倍股，比特币价格跌破41000美元，都是抗量子带的吗？",
+      "time": "00:02",
+      "source": "同花顺要闻"
+    },
+    {
+      "name": "华胜天成",
+      "code": "600410",
+      "pct": 10.0,
+      "note": "本周大盘主力资金累计净流入-1034.04亿元，IT服务Ⅱ、白酒Ⅱ板块净流入居前，个股华胜天成净流入最多。",
+      "time": "20:00",
+      "source": "新浪7×24"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "成都华微",
+      "code": "688709",
+      "pct": 20.019
+    },
+    {
+      "name": "三未信安",
+      "code": "688489",
+      "pct": 20.005
+    },
+    {
+      "name": "浩欧博",
+      "code": "688656",
+      "pct": 20.004
+    },
+    {
+      "name": "创意信息",
+      "code": "300366",
+      "pct": 20.0
+    },
+    {
+      "name": "兴图新科",
+      "code": "688081",
+      "pct": 19.981
+    },
+    {
+      "name": "中洲特材",
+      "code": "300963",
+      "pct": 15.022
+    },
+    {
+      "name": "波长光电",
+      "code": "301421",
+      "pct": 11.62
+    },
+    {
+      "name": "汉鑫科技",
+      "code": "920092",
+      "pct": 11.447
+    },
+    {
+      "name": "联合化学",
+      "code": "301209",
+      "pct": 10.477
+    },
+    {
+      "name": "东方海洋",
+      "code": "002086",
+      "pct": 10.09
+    }
+  ],
+  "hot": [
+    {
+      "title": "业内：后续房价或全面上涨",
+      "heat": 2.0
+    },
+    {
+      "title": "银行股和白酒股会成资金避风港吗",
+      "heat": 0.45
+    }
+  ],
+  "overseas": [
+    {
+      "time": "23:36",
+      "text": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
+      "url": "https://t.me/FinancialJuice/151649"
+    },
+    {
+      "time": "23:19",
+      "text": "Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa",
+      "url": "https://t.me/FinancialJuice/151648"
+    },
+    {
+      "time": "22:27",
+      "text": "Machado's caravan proceeds, no injuries reported after objects thrown: witness",
+      "url": "https://t.me/FinancialJuice/151647"
+    },
+    {
+      "time": "22:26",
+      "text": "Venezuela opposition leader Maria Corina Machado's caravan hit by stones, sticks: witness",
+      "url": "https://t.me/FinancialJuice/151646"
+    },
+    {
+      "time": "22:25",
+      "text": "Yemen’s Houthis warn airlines saudi airspace unsafe due to planned military operations: military spokesman",
+      "url": "https://t.me/FinancialJuice/151645"
+    },
+    {
+      "time": "22:23",
+      "text": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
+      "url": "https://t.me/FinancialJuice/151644"
+    },
+    {
+      "time": "22:21",
+      "text": "Yemen's Houthis threaten to hit Aramco's Riyadh headquarters if Saudi Arabia launches planned strikes in Sanaa",
+      "url": "https://t.me/FinancialJuice/151643"
+    },
+    {
+      "time": "22:10",
+      "text": "Saudi-led coalition urges civilians to evacuate Yemen oil company’s Al-Sabaha central station in Sanaa for saf",
+      "url": "https://t.me/FinancialJuice/151642"
+    },
+    {
+      "time": "22:04",
+      "text": "Yemen's Houthis say they struck financial district in Riyadh - military spokesman",
+      "url": "https://t.me/FinancialJuice/151641"
+    },
+    {
+      "time": "22:00",
+      "text": "Israel and US send armed militants to Iran: Iraqchi says 200 police killed",
+      "url": "https://t.me/FinancialJuice/151639"
+    },
+    {
+      "time": "21:59",
+      "text": "Saudi-led coalition: to issue evacuation alert to civilians in Yemen's Sanaa ahead of military operation",
+      "url": "https://t.me/FinancialJuice/151638"
+    },
+    {
+      "time": "21:58",
+      "text": "Yemen’s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea",
+      "url": "https://t.me/FinancialJuice/151637"
+    },
+    {
+      "time": "21:58",
+      "text": "Yemen's Houthis: multiple targets hit on Saudi Arabia’s Farasan Island, military spokesman",
+      "url": "https://t.me/FinancialJuice/151636"
+    },
+    {
+      "time": "21:53",
+      "text": "Doha: Aragchi says local debate over nuclear non-proliferation treaty stems from attacks on Iranian nuclear si",
+      "url": "https://t.me/FinancialJuice/151635"
+    },
+    {
+      "time": "21:51",
+      "text": "Doha – Iran's Aragchi: Nuclear non-proliferation treaty failed to shield Iran",
+      "url": "https://t.me/FinancialJuice/151634"
+    },
+    {
+      "time": "21:50",
+      "text": "Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide",
+      "url": "https://t.me/FinancialJuice/151633"
+    },
+    {
+      "time": "21:50",
+      "text": "Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume",
+      "url": "https://t.me/FinancialJuice/151632"
+    },
+    {
+      "time": "21:43",
+      "text": "Saudi-led coalition: has launched decisive military response against Yemen's Houthis - statement",
+      "url": "https://t.me/FinancialJuice/151631"
+    }
+  ]
+}

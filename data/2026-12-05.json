@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05 06:16",
-  "raw_items": 490,
-  "unique_items": 483,
-  "elapsed_sec": 8.9,
+  "generated_at": "2026-12-05 15:11",
+  "raw_items": 486,
+  "unique_items": 464,
+  "elapsed_sec": 9.0,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,595 +10,578 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 100
+    "美股RSS": 96
   },
   "themes": [
     {
-      "name": "AI算力/光模块",
-      "heat": 83.8,
-      "count": 74,
-      "cn": 45,
-      "overseas": 29,
+      "name": "宏观/美联储",
+      "heat": 77.3,
+      "count": 34,
+      "cn": 31,
+      "overseas": 3,
       "resonance": true,
-      "cross": 4,
+      "cross": 6,
       "keywords": [
-        "anthropic",
-        "data center",
-        "nvidia",
-        "openai",
-        "数据中心",
-        "算力"
+        "fed",
+        "inflation",
+        "treasury yield",
+        "人民币",
+        "国债",
+        "汇率"
       ],
       "stocks": [
-        "三未信安",
-        "中国长城",
-        "大唐电信",
-        "成都华微",
-        "电科网安",
-        "神州信息"
+        "上海钢联",
+        "中信证券"
       ],
       "reps": [
         {
-          "time": "06:04",
+          "time": "14:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "英伟达股价盘后跌幅收窄至0.9%，此前一度跌3.3%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpe8397951.d.html"
+          "title": "【美法官同意肯尼迪中心关闭翻修两年】美国一名联邦法官4日部分推翻自己5月发布的禁令，同意肯尼迪表演艺术中心关闭两年进行翻修。美国总统特朗普随后回应称，法官“干了一件对的事”。哥伦比亚特区联邦地区法院法",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4927862.d.html"
         },
         {
-          "time": "05:53",
+          "time": "13:05",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷】英伟达确认推迟提交季度10-Q文件。发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5243027.d.html"
+          "title": "【今日特朗普要闻】 1、特朗普证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。 2、特朗普称伊朗战争肯定会在他总统任期结束前结束。 3、特朗普表示，共",
+          "url": "https://finance.sina.com.cn/7x24/"
         },
         {
-          "time": "05:07",
-          "source": "Telegram",
+          "time": "05:09",
+          "source": "美股RSS",
           "region": "global",
-          "title": "Samsung is said to near $15b Modexus deal in data center push",
-          "url": "https://t.me/FinancialJuice/151535"
+          "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+          "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
         }
       ]
     },
     {
-      "name": "宏观/美联储",
-      "heat": 81.5,
-      "count": 44,
-      "cn": 38,
-      "overseas": 6,
+      "name": "AI算力/光模块",
+      "heat": 72.2,
+      "count": 38,
+      "cn": 22,
+      "overseas": 16,
       "resonance": true,
-      "cross": 5,
+      "cross": 4,
       "keywords": [
-        "fed",
-        "fomc",
-        "inflation",
-        "rate hike",
-        "treasury yield",
-        "人民币"
+        "GPU",
+        "anthropic",
+        "nvidia",
+        "openai",
+        "光模块",
+        "数据中心"
       ],
-      "stocks": [],
+      "stocks": [
+        "中国长城",
+        "中际旭创",
+        "华胜天成",
+        "天孚通信",
+        "常山北明",
+        "新易盛"
+      ],
       "reps": [
         {
-          "time": "04:43",
+          "time": "15:04",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "哈塞特：特朗普与卢特尼克的关系从未如此牢固。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmph5144963.d.html"
+          "title": "【两家美国人工智能公司面临欧盟正式调查】据美国方面消息，美国安特罗匹克公司和开放人工智能研究中心OpenAI面临欧盟的正式调查。消息援引知情人士的话称，作为欧盟执行机构的欧盟委员会计划最早于本月对这两",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8154319.d.html"
         },
         {
-          "time": "04:43",
+          "time": "14:29",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "白宫国家经济委员会主任哈塞特：美国总统特朗普将百分之百支持美国商务部长卢特尼克。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4869443.d.html"
+          "title": "【美国能源部长证实黄仁勋安全许可被撤销 暂无恢复计划】美国能源部长克里斯·赖特当地时间周五表示，英伟达首席执行官黄仁勋在一桩备受关注的丑闻中辞职，因此失去了进入政府实验室所需的安全许可。赖特表示：“他",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8327498.d.html"
         },
         {
-          "time": "06:01",
+          "time": "14:55",
           "source": "美股RSS",
           "region": "global",
-          "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-          "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss"
+          "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+          "url": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 54.0,
-      "count": 13,
-      "cn": 11,
-      "overseas": 2,
+      "heat": 63.3,
+      "count": 17,
+      "cn": 12,
+      "overseas": 5,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
+        "chip",
         "tsmc",
         "半导体",
+        "国产替代",
+        "存储",
         "芯片"
       ],
       "stocks": [
-        "上海沿浦"
+        "华泰证券",
+        "国泰海通",
+        "摩尔线程",
+        "豪威集团",
+        "长安汽车"
       ],
       "reps": [
         {
-          "time": "05:00",
+          "time": "14:41",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "费城半导体指数收跌6.4%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpe8372182.d.html"
+          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
         },
         {
-          "time": "05:00",
+          "time": "14:07",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【美股收盘：三大股指集体收跌】道指跌0.79%，标普500指数跌1.50%，纳指跌2.36%。CoreWeave跌12.28%，NBIS跌11.49%，Arm Holdings Plc跌10.15%，",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5212007.d.html"
+          "title": "【SK海力士将在日本新设AI研发中心】韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8316421.d.html"
         },
         {
-          "time": "05:59",
+          "time": "12:55",
           "source": "美股RSS",
           "region": "global",
-          "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
-          "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss"
+          "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+          "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "电力/储能",
+      "heat": 61.8,
+      "count": 15,
+      "cn": 15,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "储能",
+        "电力",
+        "电网",
+        "绿电"
+      ],
+      "stocks": [
+        "中信证券",
+        "中国广核",
+        "华泰证券",
+        "德赛西威"
+      ],
+      "reps": [
+        {
+          "time": "14:41",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
+        },
+        {
+          "time": "14:35",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【全球首座半潜式海上风电制氢平台在琼开启部署试验】12月4日，“申海氢能1号”拖航就位作业在海南儋州海域顺利完成，标志着全球首座半潜式海上风电制氢综合利用示范平台正式开启海上部署试验。该平台集成电解制",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4722875.d.html"
         }
       ]
     },
     {
       "name": "业绩/财报",
-      "heat": 54.0,
-      "count": 12,
-      "cn": 6,
-      "overseas": 6,
+      "heat": 55.9,
+      "count": 9,
+      "cn": 7,
+      "overseas": 2,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
         "earnings",
+        "净利润",
         "营收",
         "财报"
       ],
       "stocks": [
-        "兰石重装"
+        "国泰海通",
+        "摩尔线程"
       ],
       "reps": [
         {
-          "time": "06:14",
+          "time": "13:53",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "指数门票难解AI定价焦虑 被动买盘与营收失速正面相遇",
+          "url": "http://news.10jqka.com.cn/20261205/c682577855.shtml"
+        },
+        {
+          "time": "13:53",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "指数门票到手营收却踩了刹车 OpenAI换尺子背后",
+          "url": "http://news.10jqka.com.cn/20261205/c682577854.shtml"
+        },
+        {
+          "time": "14:21",
           "source": "美股RSS",
           "region": "global",
-          "title": "Nvidia says quarterly earnings filing will be delayed",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-        },
-        {
-          "time": "03:10",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【OpenAI 告知员工，上市前要将营收作为核心目标。】OpenAI 在周四发给员工的备忘录中要求团队优先拉动短期营收增长，而非单纯扩大用户规模，为预计于明年开展的上市夯实财务表现。一份备忘录显示，O",
-          "url": "https://finance.sina.com.cn/7x24/"
-        },
-        {
-          "time": "03:08",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "OpenAI 告知员工，上市前要将营收作为核心目标。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffp8605659.d.html"
-        }
-      ]
-    },
-    {
-      "name": "军工/航天",
-      "heat": 52.4,
-      "count": 15,
-      "cn": 12,
-      "overseas": 3,
-      "resonance": true,
-      "cross": 5,
-      "keywords": [
-        "defense",
-        "卫星",
-        "国防",
-        "导弹",
-        "无人机"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "05:51",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【乌克兰基辅市内连续响起爆炸声 市长称遭导弹袭击】当地时间4日，总台记者获悉，乌克兰首都基辅市内连续响起爆炸声。基辅市市长克利奇科表示，基辅正遭受弹道导弹袭击，市内传出爆炸声。他同时呼吁民众留在避难所",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4905193.d.html"
-        },
-        {
-          "time": "05:14",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "美国国务院：批准向卡塔尔出售潜在的 AIM-9X 响尾蛇 Block II 导弹，估计价值 4.32 亿美元。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4882101.d.html"
-        },
-        {
-          "time": "06:12",
-          "source": "Telegram",
-          "region": "global",
-          "title": "Saudi civil defense issues warning over possible threat in Riyadh region",
-          "url": "https://t.me/FinancialJuice/151553"
-        }
-      ]
-    },
-    {
-      "name": "煤炭石油",
-      "heat": 47.9,
-      "count": 15,
-      "cn": 12,
-      "overseas": 3,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "crude",
-        "natural gas",
-        "wti",
-        "原油",
-        "天然气"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "04:30",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "美国商品期货交易委员会（CFTC）：2026年12月01日当周瑞士法郎净空头头寸为-8,252份合约，英镑净空头头寸为-36,015份合约，欧元净空头头寸为-95,094份合约。日元净多头头寸为90,",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4863601.d.html"
-        },
-        {
-          "time": "04:22",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【巴西国家石油公司最大产油船将于2027年停产检修】巴西国家石油公司（Petrobras）勘探与生产部门负责人西尔维娅·安若斯（Sylvia Anjos）表示，巴西最大的产油船“海军上将塔曼达雷”号（",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpm8499523.d.html"
-        },
-        {
-          "time": "22:05",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Natural Gas Falls on Shifting Weather Forecasts",
-          "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "name": "量子科技/密码",
-      "heat": 43.7,
-      "count": 6,
-      "cn": 5,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "quantum",
-        "密码",
-        "抗量子",
-        "量子"
-      ],
-      "stocks": [
-        "三未信安",
-        "中国长城",
-        "大唐电信",
-        "成都华微",
-        "电科网安",
-        "神州信息"
-      ],
-      "reps": [
-        {
-          "time": "05:28",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Bitcoin faces a race against time to prepare for quantum threat",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
-        },
-        {
-          "time": "03:56",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "Radware重申已做好后量子密码学准备。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffk5260211.d.html"
-        },
-        {
-          "time": "03:57",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "Radware重申已做好后量子密码学准备",
-          "url": "https://finance.eastmoney.com/a/202612053948155243.html"
+          "title": "Hoegh Autoliners: Earnings Are Falling Before A Likely RoRo Downturn",
+          "url": "https://seekingalpha.com/article/4975058-hoegh-autoliners-earnings-falling-before-likely-roro-downturn?source=feed_all_articles"
         }
       ]
     },
     {
       "name": "稳定币/数币",
-      "heat": 41.8,
-      "count": 9,
-      "cn": 5,
-      "overseas": 4,
+      "heat": 55.5,
+      "count": 21,
+      "cn": 16,
+      "overseas": 5,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
         "bitcoin",
         "crypto",
         "加密",
+        "区块链",
         "比特币"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "05:14",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "比特币跌至2024年2月以来最低水平；最新下跌10%。",
-          "url": "https://finance.sina.com.cn/7x24/"
-        },
-        {
-          "time": "05:02",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "Twenty One Capital增持500万美元比特币，成为第二大比特币公开持有者。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4875822.d.html"
-        },
-        {
-          "time": "05:28",
+          "time": "14:28",
           "source": "美股RSS",
           "region": "global",
-          "title": "Bitcoin faces a race against time to prepare for quantum threat",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+          "title": "Elon Musk agrees Bitcoin can recover from crash",
+          "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss"
+        },
+        {
+          "time": "12:47",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【谷歌将停止信任使用P‑256 的CA密钥，加速后量子迁移】美国当地时间12月3日，谷歌与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。谷歌称，自20",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaakw8221845.d.html"
+        },
+        {
+          "time": "12:35",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制】随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最大加密货币交易所Coinbase已",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaamk8395844.d.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 54.7,
+      "count": 15,
+      "cn": 13,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口",
+        "出海",
+        "反倾销"
+      ],
+      "stocks": [
+        "华泰证券",
+        "招商港口",
+        "线上线下"
+      ],
+      "reps": [
+        {
+          "time": "14:41",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
+        },
+        {
+          "time": "13:29",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "Transnet：Transnet港口码头周五在其集装箱码头的一个操作系统中检测到恶意软件。网络威胁发生后，没有数据受到影响，德班门户码头未受影响。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4687051.d.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 52.5,
+      "count": 13,
+      "cn": 13,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "以旧换新",
+        "家电",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
+      ],
+      "stocks": [
+        "中信证券",
+        "华泰证券",
+        "安利股份"
+      ],
+      "reps": [
+        {
+          "time": "15:00",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【天津市市场监管委：宝坻区疾控中心涉嫌出具不实检验检测报告】从天津市市场监督管理委员会日前发布的《关于2026年度检验检测机构监督抽查情况的通报》（以下简称：《通报》）获悉，天津市宝坻区疾病预防控制中",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4929352.d.html"
+        },
+        {
+          "time": "14:41",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
         }
       ]
     },
     {
       "name": "政策/监管",
-      "heat": 39.8,
-      "count": 8,
-      "cn": 8,
+      "heat": 51.2,
+      "count": 13,
+      "cn": 13,
       "overseas": 0,
       "resonance": false,
-      "cross": 3,
+      "cross": 2,
       "keywords": [
-        "IPO",
         "监管",
-        "退市"
+        "证监会"
       ],
-      "stocks": [],
+      "stocks": [
+        "华夏银行",
+        "国海证券",
+        "线上线下"
+      ],
       "reps": [
         {
-          "time": "06:03",
+          "time": "15:00",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "布拉格游戏集团宣布，拟自愿将其普通股从纳斯达克全球精选市场退市。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpe8397426.d.html"
+          "title": "【天津市市场监管委：宝坻区疾控中心涉嫌出具不实检验检测报告】从天津市市场监督管理委员会日前发布的《关于2026年度检验检测机构监督抽查情况的通报》（以下简称：《通报》）获悉，天津市宝坻区疾病预防控制中",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4929352.d.html"
         },
         {
-          "time": "05:30",
+          "time": "14:43",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "法拉第未来收到纳斯达克退市决定，计划请求举行听证会，同时继续专注于推进三大战略支柱。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5228239.d.html"
+          "title": "【福建漳州出台商品房销售新政】为稳步推进漳州市商品住房销售制度改革，加快构建房地产发展新模式，近日，漳州市住建局、自然资源局、漳州金融监管分局联合印发《关于贯彻落实〈关于完善商品住房销售制度的通知〉的",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8336358.d.html"
         }
       ]
     },
     {
-      "name": "并购重组",
-      "heat": 36.4,
+      "name": "券商/非银",
+      "heat": 50.5,
       "count": 7,
-      "cn": 5,
-      "overseas": 2,
+      "cn": 6,
+      "overseas": 1,
       "resonance": true,
-      "cross": 4,
+      "cross": 3,
       "keywords": [
-        "takeover",
-        "收购"
+        "ETF",
+        "保险",
+        "券商"
       ],
       "stocks": [
-        "九阳股份"
+        "中信建投",
+        "中信证券",
+        "中国银行",
+        "国联民生",
+        "山西证券",
+        "招商证券"
       ],
       "reps": [
         {
-          "time": "05:11",
+          "time": "13:54",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "ModExus Solutions股价在盘后交易中飙升40%。此前有报道传出三星收购传闻。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmph5152883.d.html"
+          "title": "【原银保监会黄洪：险资对未上市股权投资 建议避免实施单一项目、单一维度简单考核机制】原中国银行保险监督管理委员会副主席黄洪今日在第11届新金融论坛上表示，围绕保险资金支持新质生产力发展重大课题任务，可",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4897501.d.html"
         },
         {
-          "time": "05:08",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【消息称三星即将达成一笔价值150亿美元收购Modexus Solutions的交易】据知情人士透露，三星电子正就收购冷却系统制造商Modexus Solutions Inc.进行高级谈判，交易金额约",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5216053.d.html"
-        },
-        {
-          "time": "20:30",
-          "source": "Telegram",
+          "time": "14:32",
+          "source": "美股RSS",
           "region": "global",
-          "title": "The chaotic and abrupt withdrawal of American forces from Afghanistan and subsequent Taliban takeover caused m",
-          "url": "https://t.me/BusinessInsider/1001"
+          "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor",
+          "url": "https://seekingalpha.com/article/4975060-bitwise-xrp-etf-down-53-percent-this-year-and-i-still-dont-see-a-floor?source=feed_all_articles"
+        },
+        {
+          "time": "11:37",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【摩根大通证券董事长陆芳：深港通打通了深市资本市场与全球交易、托管、指数体系的高效连接】12月5日，深港通开通十周年之际，摩根大通证券（中国）有限公司董事长兼总经理陆芳表示，中国作为全球极具韧性、产业",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaakw8181523.d.html"
         }
       ]
     }
   ],
   "mentioned": [
     {
-      "name": "晶科能源",
+      "name": "中信证券",
+      "count": 4,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "工商银行",
       "count": 2,
       "pct": null,
       "themes": []
     },
     {
-      "name": "阿特斯",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "国泰集团",
+      "name": "新产业",
       "count": 2,
       "pct": null,
       "themes": [
-        "化工/涨价"
+        "人形机器人",
+        "军工/航天"
       ]
     },
     {
-      "name": "成都华微",
-      "count": 1,
-      "pct": 20.019,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "中国长城",
-      "count": 1,
-      "pct": 10.016,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "电科网安",
-      "count": 1,
-      "pct": 10.02,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "三未信安",
-      "count": 1,
-      "pct": 20.005,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "神州信息",
-      "count": 1,
-      "pct": 9.972,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "大唐电信",
-      "count": 1,
-      "pct": 10.027,
-      "themes": [
-        "AI算力/光模块",
-        "量子科技/密码"
-      ]
-    },
-    {
-      "name": "兰石重装",
-      "count": 1,
-      "pct": 10.039,
-      "themes": [
-        "业绩/财报",
-        "核聚变/核电"
-      ]
-    },
-    {
-      "name": "上海沿浦",
-      "count": 1,
+      "name": "长安汽车",
+      "count": 2,
       "pct": null,
       "themes": [
         "半导体/存储"
       ]
     },
     {
-      "name": "长鑫科技",
+      "name": "豪威集团",
+      "count": 2,
+      "pct": 3.543,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "中国广核",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "光伏",
+        "电力/储能"
+      ]
+    },
+    {
+      "name": "金域医学",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中国银行",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "招商港口",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "出海/关税"
+      ]
+    },
+    {
+      "name": "华泰证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "军工/航天",
+        "出海/关税"
+      ]
+    },
+    {
+      "name": "比亚迪",
       "count": 1,
       "pct": null,
       "themes": []
     },
     {
-      "name": "翔宇医疗",
+      "name": "华胜天成",
       "count": 1,
-      "pct": null,
-      "themes": []
+      "pct": 10.0,
+      "themes": [
+        "AI算力/光模块",
+        "数据要素/信创"
+      ]
     },
     {
-      "name": "晶澳科技",
+      "name": "常山北明",
       "count": 1,
-      "pct": null,
-      "themes": []
+      "pct": 8.184,
+      "themes": [
+        "AI算力/光模块",
+        "数据要素/信创"
+      ]
     },
     {
-      "name": "爱美客",
+      "name": "中国长城",
+      "count": 1,
+      "pct": 10.016,
+      "themes": [
+        "AI算力/光模块",
+        "数据要素/信创"
+      ]
+    },
+    {
+      "name": "天孚通信",
       "count": 1,
       "pct": null,
-      "themes": []
+      "themes": [
+        "AI算力/光模块",
+        "数据要素/信创"
+      ]
     }
   ],
   "cross": [
     {
-      "name": "成都华微",
-      "code": "688709",
-      "pct": 20.019,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
-    },
-    {
-      "name": "三未信安",
-      "code": "688489",
-      "pct": 20.005,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
-    },
-    {
-      "name": "兰石重装",
-      "code": "603169",
-      "pct": 10.039,
-      "note": "2连板兰石重装：公司无与可控核聚变商业产业有关业务",
-      "time": "22:03",
-      "source": "东财快讯"
-    },
-    {
-      "name": "大唐电信",
-      "code": "600198",
-      "pct": 10.027,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
-    },
-    {
-      "name": "电科网安",
-      "code": "002268",
-      "pct": 10.02,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
-    },
-    {
       "name": "中国长城",
       "code": "000066",
       "pct": 10.016,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
+      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
+      "time": "14:09",
+      "source": "新浪7×24"
     },
     {
-      "name": "格尔软件",
-      "code": "603232",
-      "pct": 9.994,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
+      "name": "华胜天成",
+      "code": "600410",
+      "pct": 10.0,
+      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
+      "time": "14:09",
+      "source": "新浪7×24"
     },
     {
-      "name": "神州信息",
-      "code": "000555",
-      "pct": 9.972,
-      "note": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-      "time": "22:33",
-      "source": "东财快讯"
+      "name": "常山北明",
+      "code": "000158",
+      "pct": 8.184,
+      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
+      "time": "14:09",
+      "source": "新浪7×24"
     }
   ],
   "gainers": [
@@ -655,112 +638,120 @@
   ],
   "hot": [
     {
+      "title": "业内：后续房价或进入全面上涨",
+      "heat": 1.21
+    },
+    {
+      "title": "又一批沉睡17年的比特币地址被激活",
+      "heat": 0.99
+    },
+    {
       "title": "九阳股份否认收购腾讯阿里",
-      "heat": 1.2
+      "heat": 0.67
     },
     {
-      "title": "专家：必须对A股及时止血",
-      "heat": 0.49
+      "title": "比特币为何被冷落",
+      "heat": 0.24
     },
     {
-      "title": "学者：稳股市面临新输入性风险考验",
-      "heat": 0.02
+      "title": "10个月暴跌37%黄金怎么了",
+      "heat": 0.18
     },
     {
-      "title": "美联储面临加息降息两难抉择",
-      "heat": 0.02
+      "title": "AI真的能够攻破比特币吗",
+      "heat": 0.05
     }
   ],
   "overseas": [
     {
-      "time": "06:15",
-      "text": "Nvidia: probe includes violations of company policies by Ajay K. Puri linked to relationship with ex-sales lea",
-      "url": "https://t.me/FinancialJuice/151554"
+      "time": "15:02",
+      "text": "Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson",
+      "url": "https://t.me/FinancialJuice/151577"
     },
     {
-      "time": "06:12",
-      "text": "Saudi civil defense issues warning over possible threat in Riyadh region",
-      "url": "https://t.me/FinancialJuice/151553"
+      "time": "14:40",
+      "text": "Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz",
+      "url": "https://t.me/FinancialJuice/151576"
     },
     {
-      "time": "06:11",
-      "text": "Nvidia's Huang to testify before US House Intel panel on December 10: statement",
-      "url": "https://t.me/FinancialJuice/151552"
+      "time": "12:18",
+      "text": "Trump: he will begin duties as press secretary on January 1, 2027",
+      "url": "https://t.me/FinancialJuice/151575"
     },
     {
-      "time": "05:56",
-      "text": "Nvidia: Former exec Puri part of board investigation $NVDA",
-      "url": "https://t.me/FinancialJuice/151551"
+      "time": "12:18",
+      "text": "Trump: pleased to announce michael waltz, US ambassador to the UN, will be White House press secretary",
+      "url": "https://t.me/FinancialJuice/151574"
     },
     {
-      "time": "05:54",
-      "text": "Nvidia: Hotline reports on former executive not escalated",
-      "url": "https://t.me/FinancialJuice/151550"
+      "time": "11:36",
+      "text": "US Centcom: successfully rescued a US Air Force F-16 pilot Dec. 4 after ejection near Oman coast",
+      "url": "https://t.me/FinancialJuice/151573"
     },
     {
-      "time": "05:53",
-      "text": "Nvidia: Material weaknesses could result in material misstatement to co's financial statements not prevented/d",
-      "url": "https://t.me/FinancialJuice/151549"
+      "time": "11:00",
+      "text": "Saudi-led coalition: intercepted and destroyed drone launched by Yemen's Houthis towards Riyadh region",
+      "url": "https://t.me/FinancialJuice/151572"
     },
     {
-      "time": "05:48",
-      "text": "❗ Nvidia: Files non-timely 10-Q with US SEC",
-      "url": "https://t.me/FinancialJuice/151548"
+      "time": "10:09",
+      "text": "Tractor fire in Fujian's Jikeng tunnel kills 22, traps 26: CCTV",
+      "url": "https://t.me/FinancialJuice/151571"
     },
     {
-      "time": "05:48",
-      "text": "Nvidia: Re-evaluating and reviewing its disclosures following recent hearings before u.s. congressional commit",
-      "url": "https://t.me/FinancialJuice/151547"
+      "time": "09:08",
+      "text": "Trump: renaming San Bernardino National Forest to John Wayne forest",
+      "url": "https://t.me/FinancialJuice/151570"
     },
     {
-      "time": "05:47",
-      "text": "Nvidia reviews Taiwan shipments for export rule compliance",
-      "url": "https://t.me/FinancialJuice/151546"
+      "time": "09:07",
+      "text": "Trump: I would rename Santiago Peak in California to John Wayne Peak",
+      "url": "https://t.me/FinancialJuice/151569"
     },
     {
-      "time": "05:47",
-      "text": "Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued histori",
-      "url": "https://t.me/FinancialJuice/151545"
+      "time": "08:46",
+      "text": "TSMC says its confirmed Arizona investment remains $265 billion",
+      "url": "https://t.me/FinancialJuice/151568"
     },
     {
-      "time": "05:47",
-      "text": "Nvidia board probes CEO Huang over conflict of interest",
-      "url": "https://t.me/FinancialJuice/151544"
+      "time": "08:18",
+      "text": "US Justice Department appeals decision halting Trump triumphal arch - filing",
+      "url": "https://t.me/FinancialJuice/151567"
     },
     {
-      "time": "05:46",
-      "text": "❗ Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA",
-      "url": "https://t.me/FinancialJuice/151543"
+      "time": "07:41",
+      "text": "Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft",
+      "url": "https://t.me/FinancialJuice/151566"
     },
     {
-      "time": "05:37",
-      "text": "House Foreign Affairs Chair Rep. Mast ends remarks on Fox News",
-      "url": "https://t.me/FinancialJuice/151542"
+      "time": "07:41",
+      "text": "Trump on F-16: pilot is okay",
+      "url": "https://t.me/FinancialJuice/151565"
     },
     {
-      "time": "05:36",
-      "text": "Representative Mast adds the US has to hope Nvidia doesn't sell chips to China $NVDA",
-      "url": "https://t.me/FinancialJuice/151541"
+      "time": "07:19",
+      "text": "Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emerge",
+      "url": "https://t.me/FinancialJuice/151564"
     },
     {
-      "time": "05:35",
-      "text": "Representative Mast: We should be rooting for Nvidia $NVDA",
-      "url": "https://t.me/FinancialJuice/151540"
+      "time": "07:19",
+      "text": "Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity",
+      "url": "https://t.me/FinancialJuice/151563"
     },
     {
-      "time": "05:35",
-      "text": "Representative Mast: You will read Huang wants to sell Blackwell to China $NVDA",
-      "url": "https://t.me/FinancialJuice/151539"
+      "time": "07:19",
+      "text": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
+      "url": "https://t.me/FinancialJuice/151562"
     },
     {
-      "time": "05:29",
-      "text": "Stocks Slide as Technology Concerns and Weak US Payrolls Data Weigh on Sentiment – US Market Wrap",
-      "url": "https://t.me/FinancialJuice/151538"
+      "time": "07:00",
+      "text": "US still working to determine cause of F-16 crash near Iran: WSJ",
+      "url": "https://t.me/FinancialJuice/151561"
     },
     {
-      "time": "05:26",
-      "text": "Full Huang House transcript not yet released - Person familiar. $NVDA",
-      "url": "https://t.me/FinancialJuice/151537"
+      "time": "06:59",
+      "text": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
+      "url": "https://t.me/FinancialJuice/151560"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05 15:11",
-  "raw_items": 486,
-  "unique_items": 464,
-  "elapsed_sec": 9.0,
+  "generated_at": "2026-12-05 21:43",
+  "raw_items": 490,
+  "unique_items": 468,
+  "elapsed_sec": 12.4,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,232 +10,180 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 96
+    "美股RSS": 100
   },
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 77.3,
-      "count": 34,
-      "cn": 31,
-      "overseas": 3,
+      "heat": 64.0,
+      "count": 19,
+      "cn": 15,
+      "overseas": 4,
       "resonance": true,
-      "cross": 6,
+      "cross": 5,
       "keywords": [
         "fed",
         "inflation",
         "treasury yield",
         "人民币",
-        "国债",
-        "汇率"
+        "汇率",
+        "特朗普"
       ],
       "stocks": [
-        "上海钢联",
         "中信证券"
       ],
       "reps": [
         {
-          "time": "14:57",
-          "source": "新浪7×24",
+          "time": "20:38",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【美法官同意肯尼迪中心关闭翻修两年】美国一名联邦法官4日部分推翻自己5月发布的禁令，同意肯尼迪表演艺术中心关闭两年进行翻修。美国总统特朗普随后回应称，法官“干了一件对的事”。哥伦比亚特区联邦地区法院法",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4927862.d.html"
+          "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+          "url": "https://forex.eastmoney.com/a/202612053948445867.html"
         },
         {
-          "time": "13:05",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【今日特朗普要闻】 1、特朗普证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。 2、特朗普称伊朗战争肯定会在他总统任期结束前结束。 3、特朗普表示，共",
-          "url": "https://finance.sina.com.cn/7x24/"
-        },
-        {
-          "time": "05:09",
-          "source": "美股RSS",
+          "time": "20:08",
+          "source": "Telegram",
           "region": "global",
-          "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-          "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
+          "title": "India finance minister: inflation requires attention",
+          "url": "https://t.me/FinancialJuice/151620"
+        },
+        {
+          "time": "18:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国内航线燃油附加费今起上调】从多家航空公司了解到，从12月5日（含）起销售的国内航线客票，燃油附加费将上调。调整后的标准为：800公里（含）以下航线燃油附加每航段为人民币80元。800公里以上航线燃",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathq7984265.d.html"
         }
       ]
     },
     {
-      "name": "AI算力/光模块",
-      "heat": 72.2,
-      "count": 38,
-      "cn": 22,
-      "overseas": 16,
-      "resonance": true,
-      "cross": 4,
+      "name": "消费",
+      "heat": 58.8,
+      "count": 18,
+      "cn": 18,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
       "keywords": [
-        "GPU",
-        "anthropic",
-        "nvidia",
-        "openai",
-        "光模块",
-        "数据中心"
+        "家电",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
       ],
       "stocks": [
-        "中国长城",
-        "中际旭创",
+        "华泰证券",
         "华胜天成",
-        "天孚通信",
-        "常山北明",
-        "新易盛"
+        "安利股份",
+        "广发证券",
+        "绿色动力"
       ],
       "reps": [
         {
-          "time": "15:04",
+          "time": "21:40",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【两家美国人工智能公司面临欧盟正式调查】据美国方面消息，美国安特罗匹克公司和开放人工智能研究中心OpenAI面临欧盟的正式调查。消息援引知情人士的话称，作为欧盟执行机构的欧盟委员会计划最早于本月对这两",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8154319.d.html"
+          "title": "【北京将发放2万张冰雪消费券 票根联动激活冬日消费】近期，随着气温持续走低，北京各大雪场陆续开板迎客。截至目前，北京15家主要室外滑雪场已有半数开启试营业，其余也在加紧造雪，进入最后筹备冲刺阶段。据介",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxqq4717024.d.html"
         },
         {
-          "time": "14:29",
+          "time": "21:30",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【美国能源部长证实黄仁勋安全许可被撤销 暂无恢复计划】美国能源部长克里斯·赖特当地时间周五表示，英伟达首席执行官黄仁勋在一桩备受关注的丑闻中辞职，因此失去了进入政府实验室所需的安全许可。赖特表示：“他",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8327498.d.html"
-        },
-        {
-          "time": "14:55",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
-          "url": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?.tsrc=rss"
+          "title": "【国家电投集团：聚焦甘肃所需、发挥自身所能，持续加大投资力度】据国家电投集团消息，12月4日，国家电投集团董事长、党组书记刘明胜，董事、总经理、党组副书记闫国春在兰州拜会甘肃省委书记、省人大常委会主任",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxqn7935334.d.html"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 63.3,
-      "count": 17,
-      "cn": 12,
+      "heat": 55.1,
+      "count": 10,
+      "cn": 5,
       "overseas": 5,
       "resonance": true,
       "cross": 4,
       "keywords": [
         "chip",
+        "memory",
+        "semiconductor",
         "tsmc",
         "半导体",
-        "国产替代",
-        "存储",
-        "芯片"
+        "晶圆"
       ],
       "stocks": [
-        "华泰证券",
-        "国泰海通",
-        "摩尔线程",
-        "豪威集团",
-        "长安汽车"
+        "中瓷电子",
+        "安利股份"
       ],
       "reps": [
         {
-          "time": "14:41",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
-        },
-        {
-          "time": "14:07",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【SK海力士将在日本新设AI研发中心】韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8316421.d.html"
-        },
-        {
-          "time": "12:55",
+          "time": "20:44",
           "source": "美股RSS",
           "region": "global",
-          "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-          "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-reveals-nvidia-chip-tracking-tech-china-smuggling-concerns/cN5JANKR9sp?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "name": "电力/储能",
-      "heat": 61.8,
-      "count": 15,
-      "cn": 15,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "储能",
-        "电力",
-        "电网",
-        "绿电"
-      ],
-      "stocks": [
-        "中信证券",
-        "中国广核",
-        "华泰证券",
-        "德赛西威"
-      ],
-      "reps": [
-        {
-          "time": "14:41",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
+          "title": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron",
+          "url": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss"
         },
         {
-          "time": "14:35",
+          "time": "19:13",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【全球首座半潜式海上风电制氢平台在琼开启部署试验】12月4日，“申海氢能1号”拖航就位作业在海南儋州海域顺利完成，标志着全球首座半潜式海上风电制氢综合利用示范平台正式开启海上部署试验。该平台集成电解制",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4722875.d.html"
+          "title": "【安利股份：应用于半导体领域的复合新材料已实现少量量产】安利股份在机构调研时表示，公司开发的应用于半导体领域的复合新材料已实现少量量产，但订单金额较小，目前在公司整体营收中占比较小。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatie4863529.d.html"
+        },
+        {
+          "time": "17:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【中瓷电子：在电子陶瓷新材料、半导体外壳仿真设计等方面具备技术优势】中瓷电子(003031)在互动平台表示，公司持续关注多元技术路线，强化前瞻布局与技术储备，电子陶瓷业务在电子陶瓷新材料、半导体外壳仿",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4944801.d.html"
         }
       ]
     },
     {
-      "name": "业绩/财报",
-      "heat": 55.9,
-      "count": 9,
-      "cn": 7,
+      "name": "军工/航天",
+      "heat": 53.9,
+      "count": 16,
+      "cn": 14,
       "overseas": 2,
       "resonance": true,
-      "cross": 4,
+      "cross": 5,
       "keywords": [
-        "earnings",
-        "净利润",
-        "营收",
-        "财报"
+        "defense",
+        "卫星",
+        "国防",
+        "导弹",
+        "无人机"
       ],
-      "stocks": [
-        "国泰海通",
-        "摩尔线程"
-      ],
+      "stocks": [],
       "reps": [
         {
-          "time": "13:53",
-          "source": "同花顺要闻",
+          "time": "20:27",
+          "source": "新浪7×24",
           "region": "cn",
-          "title": "指数门票难解AI定价焦虑 被动买盘与营收失速正面相遇",
-          "url": "http://news.10jqka.com.cn/20261205/c682577855.shtml"
+          "title": "【泽连斯基：俄核科研机构弹药生产设施爆炸与乌无关】对于俄罗斯一核科研机构弹药生产设施日前发生的爆炸，乌克兰总统泽连斯基4日晚表示，乌克兰与这一事件无关。据《基辅邮报》报道，泽连斯基称，俄罗斯下诺夫哥罗",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxqi4526403.d.html"
         },
         {
-          "time": "13:53",
-          "source": "同花顺要闻",
+          "time": "20:38",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "指数门票到手营收却踩了刹车 OpenAI换尺子背后",
-          "url": "http://news.10jqka.com.cn/20261205/c682577854.shtml"
+          "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+          "url": "https://forex.eastmoney.com/a/202612053948445867.html"
         },
         {
-          "time": "14:21",
+          "time": "04:44",
           "source": "美股RSS",
           "region": "global",
-          "title": "Hoegh Autoliners: Earnings Are Falling Before A Likely RoRo Downturn",
-          "url": "https://seekingalpha.com/article/4975058-hoegh-autoliners-earnings-falling-before-likely-roro-downturn?source=feed_all_articles"
+          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
         }
       ]
     },
     {
       "name": "稳定币/数币",
-      "heat": 55.5,
-      "count": 21,
-      "cn": 16,
+      "heat": 52.0,
+      "count": 17,
+      "cn": 12,
       "overseas": 5,
       "resonance": true,
       "cross": 4,
@@ -243,42 +191,160 @@
         "bitcoin",
         "crypto",
         "加密",
-        "区块链",
         "比特币"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "14:28",
+          "time": "21:09",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "比特币跌破41000美元，日内跌10.06%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxqn7927410.d.html"
+        },
+        {
+          "time": "21:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "比特币最新下跌13.8%，报41,399.77美元；以太坊最新下跌15.07%，报1275.44美元",
+          "url": "https://finance.sina.com.cn/7x24/"
+        },
+        {
+          "time": "21:08",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
+          "url": "https://t.me/FinancialJuice/151629"
+        }
+      ]
+    },
+    {
+      "name": "量子科技/密码",
+      "heat": 51.2,
+      "count": 11,
+      "cn": 10,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "quantum",
+        "密码",
+        "抗量子",
+        "量子",
+        "量子计算"
+      ],
+      "stocks": [
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "18:00",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "RIGETTI赢得英国政府合同，将交付全栈量子计算测试平台，以加速路线图并推动英国量子生态系统发展。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatie4822001.d.html"
+        },
+        {
+          "time": "17:35",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【币安推出1000万美元计划，助力加密行业应对人工智能驱动的加密威胁】币安周六表示，已推出一项1000万美元的计划，旨在帮助加密行业应对人工智能发展对加密技术构成的潜在威胁。此前，美国科技公司发起了一",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanyp4693041.d.html"
+        },
+        {
+          "time": "05:28",
           "source": "美股RSS",
           "region": "global",
-          "title": "Elon Musk agrees Bitcoin can recover from crash",
-          "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss"
-        },
+          "title": "Bitcoin faces a race against time to prepare for quantum threat",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 50.6,
+      "count": 12,
+      "cn": 4,
+      "overseas": 8,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "anthropic",
+        "nvidia",
+        "openai",
+        "数据中心",
+        "算力",
+        "英伟达"
+      ],
+      "stocks": [],
+      "reps": [
         {
-          "time": "12:47",
+          "time": "20:16",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【谷歌将停止信任使用P‑256 的CA密钥，加速后量子迁移】美国当地时间12月3日，谷歌与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。谷歌称，自20",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaakw8221845.d.html"
+          "title": "【国家级脑机接口数据中心在沪启动筹建】国家级脑机接口数据中心5日在浦江创新论坛·2026脑机接口大会上启动筹建。 该数据中心是临港实验室牵头建设的脑机数据核心基础设施，计划依托高性能算力底座、自主可控",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxre1427108.d.html"
         },
         {
-          "time": "12:35",
+          "time": "21:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now.",
+          "url": "https://www.fool.com/investing/2026/12/05/cathie-wood-of-ark-invest-is-selling-nvidia-and-loading-up-on-crypto-stocks-heres-what-to-buy-right-now/?.tsrc=rss"
+        },
+        {
+          "time": "18:37",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【加密企业应对量子安全风险 Coinbase启动“红色警报”应急机制】随着人工智能与量子计算技术进步，市场对现有加密体系安全性的担忧升温，加密企业纷纷加紧应对。美国最大加密货币交易所Coinbase已",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaamk8395844.d.html"
+          "title": "【字节Seed：没有分散资源去投资任何一家通用大模型公司】字节跳动大模型研发团队Seed管理层朱文佳对外系统分享大模型技术思考和路线。算力和数据不断Scaling，是打开智能上限的必要条件。整个过程需",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatie4842805.d.html"
+        }
+      ]
+    },
+    {
+      "name": "电力/储能",
+      "heat": 47.6,
+      "count": 8,
+      "cn": 8,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "储能",
+        "火电",
+        "特高压",
+        "电力",
+        "电网",
+        "绿电"
+      ],
+      "stocks": [
+        "绿色动力"
+      ],
+      "reps": [
+        {
+          "time": "20:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【全球陆上单体最大风电第二批首台风机并网】12月5日，国家电投乌兰察布风电基地一期600万千瓦示范项目第二批120万千瓦本地消纳工程首台风机成功并网发电。当前正值冬季用电高峰期，项目并网将为迎峰度冬能",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4644169.d.html"
+        },
+        {
+          "time": "19:14",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【盐+煤热量接力，我国首个“零功率”上网项目投产】中国大唐集团消息，我国首个“零功率”上网项目，今天（5日）在唐山大唐王滩发电公司正式投产。“零功率”上网，是指火电机组发电先不送上电网，转换成热暂时储",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatie4864151.d.html"
         }
       ]
     },
     {
       "name": "出海/关税",
-      "heat": 54.7,
-      "count": 15,
-      "cn": 13,
+      "heat": 46.7,
+      "count": 11,
+      "cn": 9,
       "overseas": 2,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
         "sanctions",
         "tariff",
@@ -288,24 +354,22 @@
         "反倾销"
       ],
       "stocks": [
-        "华泰证券",
-        "招商港口",
-        "线上线下"
+        "华泰证券"
       ],
       "reps": [
         {
-          "time": "14:41",
+          "time": "19:48",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
+          "title": "【12月5日《新闻联播》主要内容】今天《新闻联播》主要内容有：1.【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进； 2.丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatih1543782.d.html"
         },
         {
-          "time": "13:29",
+          "time": "19:44",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "Transnet：Transnet港口码头周五在其集装箱码头的一个操作系统中检测到恶意软件。网络威胁发生后，没有数据受到影响，德班门户码头未受影响。",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4687051.d.html"
+          "title": "南非国有港口和铁路运营商Transnet：旗下的港务部门 Transnet Port Terminals (TPT) 发现恶意网络活动并已将其遏制，初步评估显示无数据受损，德班门户码头未受影响。",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatih1540961.d.html"
         },
         {
           "time": "01:20",
@@ -317,270 +381,163 @@
       ]
     },
     {
-      "name": "消费",
-      "heat": 52.5,
-      "count": 13,
-      "cn": 13,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "以旧换新",
-        "家电",
-        "消费",
-        "白酒",
-        "零售",
-        "食品"
-      ],
-      "stocks": [
-        "中信证券",
-        "华泰证券",
-        "安利股份"
-      ],
-      "reps": [
-        {
-          "time": "15:00",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【天津市市场监管委：宝坻区疾控中心涉嫌出具不实检验检测报告】从天津市市场监督管理委员会日前发布的《关于2026年度检验检测机构监督抽查情况的通报》（以下简称：《通报》）获悉，天津市宝坻区疾病预防控制中",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4929352.d.html"
-        },
-        {
-          "time": "14:41",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【华泰证券：景气线索更为均衡 建议以超跌反弹思路布局】华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8335480.d.html"
-        }
-      ]
-    },
-    {
-      "name": "政策/监管",
-      "heat": 51.2,
-      "count": 13,
-      "cn": 13,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "监管",
-        "证监会"
-      ],
-      "stocks": [
-        "华夏银行",
-        "国海证券",
-        "线上线下"
-      ],
-      "reps": [
-        {
-          "time": "15:00",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【天津市市场监管委：宝坻区疾控中心涉嫌出具不实检验检测报告】从天津市市场监督管理委员会日前发布的《关于2026年度检验检测机构监督抽查情况的通报》（以下简称：《通报》）获悉，天津市宝坻区疾病预防控制中",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4929352.d.html"
-        },
-        {
-          "time": "14:43",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【福建漳州出台商品房销售新政】为稳步推进漳州市商品住房销售制度改革，加快构建房地产发展新模式，近日，漳州市住建局、自然资源局、漳州金融监管分局联合印发《关于贯彻落实〈关于完善商品住房销售制度的通知〉的",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8336358.d.html"
-        }
-      ]
-    },
-    {
-      "name": "券商/非银",
-      "heat": 50.5,
+      "name": "智能驾驶/汽车",
+      "heat": 45.2,
       "count": 7,
-      "cn": 6,
-      "overseas": 1,
+      "cn": 3,
+      "overseas": 4,
       "resonance": true,
       "cross": 3,
       "keywords": [
-        "ETF",
-        "保险",
-        "券商"
+        "FSD",
+        "tesla",
+        "新能源汽车"
       ],
       "stocks": [
-        "中信建投",
-        "中信证券",
-        "中国银行",
-        "国联民生",
-        "山西证券",
-        "招商证券"
+        "比亚迪"
       ],
       "reps": [
         {
-          "time": "13:54",
+          "time": "21:02",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【原银保监会黄洪：险资对未上市股权投资 建议避免实施单一项目、单一维度简单考核机制】原中国银行保险监督管理委员会副主席黄洪今日在第11届新金融论坛上表示，围绕保险资金支持新质生产力发展重大课题任务，可",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsw4897501.d.html"
+          "title": "【比亚迪巴西工厂员工规模突破1万人，累计下线新能源车16万辆】当地时间12月2日，比亚迪巴西工厂迎来两项纪录：工厂员工规模突破1万人，累计下线新能源汽车16万辆。自2025年巴西工厂正式落成以来，比亚",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaxqi4547644.d.html"
         },
         {
-          "time": "14:32",
+          "time": "20:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【特斯拉辅助驾驶国内开推，实测像“外国老司机刚来中国”】12月4日，特斯拉中国发布OTA软件更新公告，宣布特斯拉辅助驾驶在国内开始分批推送，首批覆盖Model 3、Model Y、Model S、Mo",
+          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4646056.d.html"
+        },
+        {
+          "time": "21:27",
           "source": "美股RSS",
           "region": "global",
-          "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor",
-          "url": "https://seekingalpha.com/article/4975060-bitwise-xrp-etf-down-53-percent-this-year-and-i-still-dont-see-a-floor?source=feed_all_articles"
-        },
-        {
-          "time": "11:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【摩根大通证券董事长陆芳：深港通打通了深市资本市场与全球交易、托管、指数体系的高效连接】12月5日，深港通开通十周年之际，摩根大通证券（中国）有限公司董事长兼总经理陆芳表示，中国作为全球极具韧性、产业",
-          "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcaakw8181523.d.html"
+          "title": "Tesla’s Megafactory Texas Builds “200 Megapack 3s/Week.” Here’s Why That Matters for Tesla’s Margins",
+          "url": "https://www.tikr.com/blog/teslas-megafactory-texas-builds-200-megapack-3s-week-heres-why-that-matters-for-teslas-margins?ref=yahoofinance&tlnk=yf-261205-f7g8vc8q&.tsrc=rss"
         }
       ]
     }
   ],
   "mentioned": [
     {
-      "name": "中信证券",
-      "count": 4,
+      "name": "安利股份",
+      "count": 3,
       "pct": null,
       "themes": [
-        "券商/非银",
-        "宏观/美联储"
-      ]
-    },
-    {
-      "name": "工商银行",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "新产业",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "军工/航天"
-      ]
-    },
-    {
-      "name": "长安汽车",
-      "count": 2,
-      "pct": null,
-      "themes": [
+        "业绩/财报",
         "半导体/存储"
       ]
     },
     {
-      "name": "豪威集团",
-      "count": 2,
-      "pct": 3.543,
-      "themes": [
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "中国广核",
+      "name": "绿色动力",
       "count": 2,
       "pct": null,
       "themes": [
-        "光伏",
+        "消费",
         "电力/储能"
       ]
     },
     {
-      "name": "金域医学",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
       "name": "中国银行",
-      "count": 2,
+      "count": 3,
       "pct": null,
       "themes": [
         "券商/非银"
       ]
     },
     {
-      "name": "招商港口",
+      "name": "中信建投",
       "count": 2,
       "pct": null,
       "themes": [
-        "出海/关税"
+        "量子科技/密码",
+        "黄金/有色"
       ]
+    },
+    {
+      "name": "中信证券",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "徐家汇",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "比亚迪",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "智能驾驶/汽车"
+      ]
+    },
+    {
+      "name": "广发证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "中瓷电子",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "华胜天成",
+      "count": 1,
+      "pct": 10.0,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "ST晨鸣",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "金域医学",
+      "count": 1,
+      "pct": null,
+      "themes": []
     },
     {
       "name": "华泰证券",
       "count": 1,
       "pct": null,
       "themes": [
-        "军工/航天",
-        "出海/关税"
+        "出海/关税",
+        "化工/涨价"
       ]
     },
     {
-      "name": "比亚迪",
+      "name": "建设银行",
       "count": 1,
-      "pct": null,
+      "pct": 3.138,
       "themes": []
-    },
-    {
-      "name": "华胜天成",
-      "count": 1,
-      "pct": 10.0,
-      "themes": [
-        "AI算力/光模块",
-        "数据要素/信创"
-      ]
-    },
-    {
-      "name": "常山北明",
-      "count": 1,
-      "pct": 8.184,
-      "themes": [
-        "AI算力/光模块",
-        "数据要素/信创"
-      ]
-    },
-    {
-      "name": "中国长城",
-      "count": 1,
-      "pct": 10.016,
-      "themes": [
-        "AI算力/光模块",
-        "数据要素/信创"
-      ]
-    },
-    {
-      "name": "天孚通信",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "数据要素/信创"
-      ]
     }
   ],
   "cross": [
     {
-      "name": "中国长城",
-      "code": "000066",
-      "pct": 10.016,
-      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
-      "time": "14:09",
-      "source": "新浪7×24"
-    },
-    {
       "name": "华胜天成",
       "code": "600410",
       "pct": 10.0,
-      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
-      "time": "14:09",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "常山北明",
-      "code": "000158",
-      "pct": 8.184,
-      "note": "【“易中天”本周失血近200亿元】本周（11月30日至12月4日），主力资金呈现出明显的高低切换特征。前期热度较高、资金较为拥挤的AI硬件产业链（以部分光模块、PCB为代表）本周出现较大规模资金流出与",
-      "time": "14:09",
+      "note": "本周大盘主力资金累计净流入-1034.04亿元，IT服务Ⅱ、白酒Ⅱ板块净流入居前，个股华胜天成净流入最多。",
+      "time": "20:00",
       "source": "新浪7×24"
     }
   ],
@@ -638,120 +595,104 @@
   ],
   "hot": [
     {
-      "title": "业内：后续房价或进入全面上涨",
-      "heat": 1.21
+      "title": "李大霄分析美股暴跌原因",
+      "heat": 1.27
     },
     {
-      "title": "又一批沉睡17年的比特币地址被激活",
-      "heat": 0.99
-    },
-    {
-      "title": "九阳股份否认收购腾讯阿里",
-      "heat": 0.67
-    },
-    {
-      "title": "比特币为何被冷落",
-      "heat": 0.24
-    },
-    {
-      "title": "10个月暴跌37%黄金怎么了",
-      "heat": 0.18
-    },
-    {
-      "title": "AI真的能够攻破比特币吗",
-      "heat": 0.05
+      "title": "业内：后续房价或全面上涨",
+      "heat": 0.63
     }
   ],
   "overseas": [
     {
-      "time": "15:02",
-      "text": "Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson",
-      "url": "https://t.me/FinancialJuice/151577"
+      "time": "21:18",
+      "text": "Hezbollah chief Naim: move to defend existence, will confront authority of guardianship with protests",
+      "url": "https://t.me/FinancialJuice/151630"
     },
     {
-      "time": "14:40",
-      "text": "Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz",
-      "url": "https://t.me/FinancialJuice/151576"
+      "time": "21:08",
+      "text": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
+      "url": "https://t.me/FinancialJuice/151629"
     },
     {
-      "time": "12:18",
-      "text": "Trump: he will begin duties as press secretary on January 1, 2027",
-      "url": "https://t.me/FinancialJuice/151575"
+      "time": "20:13",
+      "text": "India finance minister: to meet UK chancellor of the exchequer again on Dec. 10",
+      "url": "https://t.me/FinancialJuice/151628"
     },
     {
-      "time": "12:18",
-      "text": "Trump: pleased to announce michael waltz, US ambassador to the UN, will be White House press secretary",
-      "url": "https://t.me/FinancialJuice/151574"
+      "time": "20:12",
+      "text": "India finance minister: spoke to UK chancellor of the exchequer on Friday on UK bulk scotch imports concern",
+      "url": "https://t.me/FinancialJuice/151626"
     },
     {
-      "time": "11:36",
-      "text": "US Centcom: successfully rescued a US Air Force F-16 pilot Dec. 4 after ejection near Oman coast",
-      "url": "https://t.me/FinancialJuice/151573"
+      "time": "20:12",
+      "text": "India finance minister: to smoothly resolve UK bulk scotch imports challenge",
+      "url": "https://t.me/FinancialJuice/151625"
     },
     {
-      "time": "11:00",
-      "text": "Saudi-led coalition: intercepted and destroyed drone launched by Yemen's Houthis towards Riyadh region",
-      "url": "https://t.me/FinancialJuice/151572"
+      "time": "20:11",
+      "text": "UKMTO: condition of tanker and crew unknown, no environmental impact reported",
+      "url": "https://t.me/FinancialJuice/151624"
     },
     {
-      "time": "10:09",
-      "text": "Tractor fire in Fujian's Jikeng tunnel kills 22, traps 26: CCTV",
-      "url": "https://t.me/FinancialJuice/151571"
+      "time": "20:11",
+      "text": "UKMTO: tanker involved in maritime security incident while anchored 10 nautical miles east of UAE's Fujairah",
+      "url": "https://t.me/FinancialJuice/151623"
     },
     {
-      "time": "09:08",
-      "text": "Trump: renaming San Bernardino National Forest to John Wayne forest",
-      "url": "https://t.me/FinancialJuice/151570"
+      "time": "20:09",
+      "text": "India finance minister: reviewing proposals on tax alterations for foreign investors",
+      "url": "https://t.me/FinancialJuice/151622"
     },
     {
-      "time": "09:07",
-      "text": "Trump: I would rename Santiago Peak in California to John Wayne Peak",
-      "url": "https://t.me/FinancialJuice/151569"
+      "time": "20:08",
+      "text": "India finance minister: govt implementing supply-side measures",
+      "url": "https://t.me/FinancialJuice/151621"
     },
     {
-      "time": "08:46",
-      "text": "TSMC says its confirmed Arizona investment remains $265 billion",
-      "url": "https://t.me/FinancialJuice/151568"
+      "time": "20:08",
+      "text": "India finance minister: inflation requires attention",
+      "url": "https://t.me/FinancialJuice/151620"
     },
     {
-      "time": "08:18",
-      "text": "US Justice Department appeals decision halting Trump triumphal arch - filing",
-      "url": "https://t.me/FinancialJuice/151567"
+      "time": "20:07",
+      "text": "India finance minister: aims to achieve revenue goals projected in FY27 budget",
+      "url": "https://t.me/FinancialJuice/151619"
     },
     {
-      "time": "07:41",
-      "text": "Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft",
-      "url": "https://t.me/FinancialJuice/151566"
+      "time": "20:07",
+      "text": "India finance minister: confident of achieving fiscal deficit target for fiscal year 2027",
+      "url": "https://t.me/FinancialJuice/151618"
     },
     {
-      "time": "07:41",
-      "text": "Trump on F-16: pilot is okay",
-      "url": "https://t.me/FinancialJuice/151565"
+      "time": "20:03",
+      "text": "Saudi-led coalition: foiled attempted Houthi strike on power station on Farasan Island",
+      "url": "https://t.me/FinancialJuice/151617"
     },
     {
-      "time": "07:19",
-      "text": "Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emerge",
-      "url": "https://t.me/FinancialJuice/151564"
+      "time": "20:00",
+      "text": "World Bank aims for at least $100 billion for poor nations in next funding round, executive says",
+      "url": "https://t.me/FinancialJuice/151616"
     },
     {
-      "time": "07:19",
-      "text": "Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity",
-      "url": "https://t.me/FinancialJuice/151563"
+      "time": "19:32",
+      "text": "Three people killed in Ukrainian strike on Russian-held part of Luhansk region: RIA",
+      "url": "https://t.me/FinancialJuice/151615"
     },
     {
-      "time": "07:19",
-      "text": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
-      "url": "https://t.me/FinancialJuice/151562"
+      "time": "19:06",
+      "text": "Kremlin: Russia's proposal for Europeans to visit Moscow remains valid - Ifax",
+      "url": "https://t.me/FinancialJuice/151614"
     },
     {
-      "time": "07:00",
-      "text": "US still working to determine cause of F-16 crash near Iran: WSJ",
-      "url": "https://t.me/FinancialJuice/151561"
+      "time": "19:05",
+      "text": "Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA",
+      "url": "https://t.me/FinancialJuice/151613"
     },
     {
-      "time": "06:59",
-      "text": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
-      "url": "https://t.me/FinancialJuice/151560"
+      "time": "18:25",
+      "text": "Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region",
+      "url": "https://t.me/FinancialJuice/151612"
     }
   ]
 }

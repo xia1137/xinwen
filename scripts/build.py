@@ -203,10 +203,18 @@ def main() -> int:
         raw = json.loads(Path(args.json).read_text(encoding="utf-8-sig"))
         data = normalize(raw)
 
-        date = args.date or (data.get("generated_at") or "").split(" ")[0]
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
-            from datetime import datetime, timezone, timedelta
-            date = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+        from datetime import datetime, timedelta, timezone
+        now = datetime.now(timezone(timedelta(hours=8)))
+
+        if args.date:
+            date = args.date
+        elif now.hour < 4:
+            # 凌晨 0 点这一轮是给「刚过去的一天」收尾，归档到前一天
+            date = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+        else:
+            date = (data.get("generated_at") or "").split(" ")[0]
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+                date = now.strftime("%Y-%m-%d")
 
         write_site(root, data, date)
         print(f"built: {date}.html ({len(data['themes'])} themes, {data['unique_items']} items)")

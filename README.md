@@ -6,13 +6,19 @@ A股热点雷达 · 每日快照归档
 
 ## 全自动，不在本地跑
 
-GitHub Actions 每天 **08:00 / 16:00（北京时间）** 两次：
+GitHub Actions 每天 **北京时间 00:00** 跑一次（UTC `0 16 * * *`）：
 
 1. `scripts/radar.py` 抓 7 个源（新浪7×24、东财快讯、同花顺×2、头条热榜、Telegram、美股RSS），做题材聚类与打分 → `radar.json`
 2. `scripts/build.py` 生成 `YYYY-MM-DD.html`（数据内嵌的单文件）、`data/YYYY-MM-DD.json`、归档首页 `index.html`
 3. 机器人提交回 `main`，GitHub Pages 自动重建
 
+0 点这一轮是给「刚过去的一天」收尾，所以页面会归档到**前一天**（`build.py` 里判断：北京时间 4 点前跑，日期取昨天）。
+
 本地不需要 Python、不需要 token、不需要开机。
+
+## 点击量
+
+页面底部显示「本页 N 次 · 全站 M 次」，用[不蒜子](https://busuanzi.ibruce.info/)统计，无需注册、按 URL 计数，所以每个日期页是独立的访问量。第三方脚本被墙或加载失败时显示「–」。
 
 ## 手动触发
 

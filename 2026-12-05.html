@@ -579,6 +579,13 @@
     font-family: var(--mono);
   }
 
+  .foot .views { color: var(--muted-2); }
+  .foot .views b {
+    color: var(--text);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
   @media (max-width: 1100px) {
     .grid, .lower { grid-template-columns: 1fr; }
     .feed { max-height: none; }
@@ -681,6 +688,7 @@
   <footer>
     <div class="foot">
       <span id="footMeta">—</span>
+      <span class="views">本页 <b id="busuanzi_value_page_pv">–</b> 次 · 全站 <b id="busuanzi_value_site_pv">–</b> 次</span>
       <a href="./index.html">← 返回归档</a>
     </div>
   </footer>
@@ -904,5 +912,8 @@
   renderHot();
 })();
 </script>
+
+<!-- 点击量：不蒜子（无需注册，按 URL 计数） -->
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>

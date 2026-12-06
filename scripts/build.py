@@ -70,7 +70,8 @@ ARCHIVE = """<!doctype html>
 {{ROWS}}
   </div>
 </main>
-<footer class="wrap"><span>xinwen · 静态页面，无需服务器</span><span>数据源：新浪 / 东财 / 同花顺 / 头条 / Telegram / 美股RSS</span></footer>
+<footer class="wrap"><span>xinwen · 静态页面，无需服务器</span><span>全站 <b id="busuanzi_value_site_pv" style="color:#b45309">–</b> 次访问</span><span>数据源：新浪 / 东财 / 同花顺 / 头条 / Telegram / 美股RSS</span></footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
 """
@@ -172,29 +173,46 @@ def render_archive(root: Path) -> str:
     return ARCHIVE.replace("{{ROWS}}", "\n".join(rows))
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--json", required=True, help="radar.py 产出的 JSON")
-    ap.add_argument("--root", default=str(ROOT), help="仓库根目录")
-    args = ap.parse_args()
-
-    root = Path(args.root).resolve()
-    raw = json.loads(Path(args.json).read_text(encoding="utf-8-sig"))
-    data = normalize(raw)
-
-    date = (data.get("generated_at") or "").split(" ")[0]
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
-        from datetime import datetime, timezone, timedelta
-        date = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-
+def write_site(root: Path, data: dict, date: str) -> None:
     (root / "data").mkdir(parents=True, exist_ok=True)
     (root / f"{date}.html").write_text(render_page(data, date), encoding="utf-8")
     (root / "data" / f"{date}.json").write_text(
         json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--json", help="radar.py 产出的 JSON（与 --all 二选一）")
+    ap.add_argument("--root", default=str(ROOT), help="仓库根目录")
+    ap.add_argument("--date", help="强制页面日期 YYYY-MM-DD，默认取 generated_at")
+    ap.add_argument("--all", action="store_true", help="按 data/ 里每个日期重建页面")
+    args = ap.parse_args()
+
+    root = Path(args.root).resolve()
+
+    if args.all:
+        files = sorted((root / "data").glob("*.json"))
+        if not files:
+            raise SystemExit("data/ 里没有可重建的日期")
+        for f in files:
+            write_site(root, json.loads(f.read_text(encoding="utf-8")), f.stem)
+        print(f"rebuilt {len(files)} page(s)")
+    else:
+        if not args.json:
+            raise SystemExit("需要 --json <path> 或 --all")
+        raw = json.loads(Path(args.json).read_text(encoding="utf-8-sig"))
+        data = normalize(raw)
+
+        date = args.date or (data.get("generated_at") or "").split(" ")[0]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+            from datetime import datetime, timezone, timedelta
+            date = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+
+        write_site(root, data, date)
+        print(f"built: {date}.html ({len(data['themes'])} themes, {data['unique_items']} items)")
+
     (root / "index.html").write_text(render_archive(root), encoding="utf-8")
     (root / ".nojekyll").write_text("", encoding="utf-8")
-
-    print(f"built: {date}.html ({len(data['themes'])} themes, {data['unique_items']} items)")
     return 0
 
 

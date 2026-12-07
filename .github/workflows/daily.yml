@@ -2,9 +2,8 @@ name: daily-radar
 
 on:
   schedule:
-    # 北京时间 08:00（盘前）与 16:00（收盘后）
-    - cron: "0 0 * * *"
-    - cron: "0 8 * * *"
+    # 北京时间每天 00:00 = UTC 16:00
+    - cron: "0 16 * * *"
   workflow_dispatch:
 
 permissions:

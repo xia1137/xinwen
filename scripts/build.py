@@ -208,13 +208,11 @@ def main() -> int:
 
         if args.date:
             date = args.date
-        elif now.hour < 4:
-            # 凌晨 0 点这一轮是给「刚过去的一天」收尾，归档到前一天
-            date = (now - timedelta(days=1)).strftime("%Y-%m-%d")
         else:
-            date = (data.get("generated_at") or "").split(" ")[0]
-            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
-                date = now.strftime("%Y-%m-%d")
+            # 定时任务在 0 点跑，给「刚过去的一天」收尾，所以默认归档到昨天。
+            # 不按当前小时判断：GitHub 的 cron 实测会延迟数小时，
+            # 固定为昨天才能保证延迟后仍然落到正确的日期。
+            date = (now - timedelta(days=1)).strftime("%Y-%m-%d")
 
         write_site(root, data, date)
         print(f"built: {date}.html ({len(data['themes'])} themes, {data['unique_items']} items)")

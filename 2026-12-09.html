@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股热点雷达 · 2026-12-09 复盘</title>
+<meta name="description" content="A股新闻热点看板：题材热度、消息流、个股异动交叉、海外快讯。">
+<style>
+  :root {
+    --bg: #f6f7fa;
+    --panel: #ffffff;
+    --panel-2: #f4f6fa;
+    --line: #e2e7ef;
+    --line-soft: #edf0f6;
+    --text: #161a22;
+    --muted: #5b6575;
+    --muted-2: #8b95a5;
+    --accent: #b45309;
+    --accent-2: #0e7490;
+    --up: #d92b3f;
+    --down: #0e9f6e;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 1px 3px rgba(16, 24, 40, .03);
+    --radius: 12px;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+            "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    background-image:
+      radial-gradient(900px 420px at 10% -12%, rgba(245, 158, 11, .10), transparent 70%),
+      radial-gradient(800px 400px at 95% -5%, rgba(14, 116, 144, .07), transparent 70%);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------------- 顶栏 ---------------- */
+  .top {
+    border-bottom: 1px solid var(--line);
+    background: rgba(246, 247, 250, .86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+
+  .top-inner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 58px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    white-space: nowrap;
+  }
+
+  .logo .mark {
+    width: 26px; height: 26px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #f5a524, #b45309);
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    color: #fff;
+    font-weight: 800;
+  }
+
+  .logo small {
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: .12em;
+    font-size: 10.5px;
+    text-transform: uppercase;
+  }
+
+  .top-meta {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+
+  .live {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 12px;
+  }
+
+  .live i {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--down);
+    box-shadow: 0 0 0 3px rgba(14, 159, 110, .18);
+    animation: blink 2.6s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .35; }
+  }
+
+  /* ---------------- 指标条 ---------------- */
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: var(--line-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin: 20px 0 22px;
+  }
+
+  .kpi {
+    background: var(--panel);
+    padding: 15px 18px;
+  }
+
+  .kpi .k {
+    font-size: 11.5px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--muted-2);
+    font-family: var(--mono);
+  }
+
+  .kpi .v {
+    font-size: 26px;
+    font-weight: 650;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.02em;
+  }
+
+  .kpi .v em {
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+    margin-left: 4px;
+    font-weight: 500;
+  }
+
+  .pnote {
+    margin: -8px 0 20px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--muted);
+    background: rgba(180, 83, 9, .05);
+    border: 1px solid rgba(180, 83, 9, .16);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+  }
+
+  .pnote b {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* ---------------- 布局 ---------------- */
+  .grid {
+    display: grid;
+    grid-template-columns: 392px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  .lower {
+    display: grid;
+    grid-template-columns: 1.2fr .95fr .95fr;
+    gap: 18px;
+    margin: 18px 0 40px;
+    align-items: start;
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+
+  .panel-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .panel-head h2 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: .06em;
+  }
+
+  .panel-head .sub {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--muted-2);
+    font-family: var(--mono);
+  }
+
+  .panel-body { padding: 8px; }
+
+  /* ---------------- 题材热度榜 ---------------- */
+  .theme-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 10px 12px 11px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background .16s ease;
+  }
+
+  .theme-row:hover { background: var(--panel-2); }
+
+  .theme-row.active { background: var(--panel-2); }
+
+  .theme-row.active::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 11px; bottom: 11px;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .theme-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .theme-name .txt {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .res {
+    font-size: 10px;
+    color: var(--accent-2);
+    border: 1px solid rgba(14, 116, 144, .26);
+    background: rgba(14, 116, 144, .07);
+    border-radius: 4px;
+    padding: 0 4px;
+    line-height: 15px;
+    flex: 0 0 auto;
+  }
+
+  .theme-heat {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+  }
+
+  .bar {
+    grid-column: 1 / -1;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--line-soft);
+    overflow: hidden;
+  }
+
+  .bar i {
+    display: block;
+    height: 100%;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #f59e0b, rgba(245, 158, 11, .35));
+    transform-origin: left;
+    animation: grow .8s cubic-bezier(.22, .61, .36, 1) both;
+  }
+
+  @keyframes grow { from { transform: scaleX(0); } }
+
+  .theme-meta {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+    color: var(--muted-2);
+    font-family: var(--mono);
+    margin-top: 1px;
+  }
+
+  /* ---------------- 消息流 ---------------- */
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line-soft);
+    flex-wrap: wrap;
+  }
+
+  .chip {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: var(--sans);
+    transition: all .16s ease;
+    white-space: nowrap;
+  }
+
+  .chip:hover { color: var(--text); border-color: #cbd3df; }
+
+  .chip.on {
+    background: rgba(180, 83, 9, .08);
+    border-color: rgba(180, 83, 9, .35);
+    color: var(--accent);
+  }
+
+  .search {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 5px 10px;
+    background: var(--bg);
+    min-width: 190px;
+  }
+
+  .search input {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 12.5px;
+    font-family: var(--sans);
+    width: 100%;
+  }
+
+  .search input::placeholder { color: var(--muted-2); }
+  .search svg { flex: 0 0 auto; color: var(--muted-2); }
+
+  .feed {
+    max-height: 620px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cfd6e1 transparent;
+  }
+
+  .feed::-webkit-scrollbar { width: 8px; }
+  .feed::-webkit-scrollbar-thumb { background: #cfd6e1; border-radius: 4px; }
+
+  .item {
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 12px;
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--line-soft);
+    transition: background .15s ease;
+  }
+
+  .item:last-child { border-bottom: 0; }
+  .item:hover { background: var(--panel-2); }
+
+  .item .t {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted-2);
+    padding-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .item .body { min-width: 0; }
+
+  .item .title {
+    font-size: 13.5px;
+    line-height: 1.62;
+    color: #2b313b;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .item:hover .title { color: #0b0e13; }
+
+  .item .meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 5px;
+    flex-wrap: wrap;
+    font-size: 10.5px;
+    color: var(--muted-2);
+  }
+
+  .src {
+    font-family: var(--mono);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 0 5px;
+    line-height: 15px;
+    color: var(--muted);
+  }
+
+  .src.overseas { color: #0e7490; border-color: rgba(14, 116, 144, .28); }
+
+  .theme-tag {
+    color: var(--accent);
+    background: rgba(180, 83, 9, .07);
+    border: 1px solid rgba(180, 83, 9, .2);
+    border-radius: 4px;
+    padding: 0 5px;
+    line-height: 15px;
+  }
+
+  /* ---------------- 异动榜 ---------------- */
+  .mover {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    align-items: center;
+  }
+
+  .mover + .mover { border-top: 1px solid var(--line-soft); }
+
+  .mover .nm {
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .mover .cd {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--muted-2);
+  }
+
+  .mover .note {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 2px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .pct {
+    font-family: var(--mono);
+    font-size: 13.5px;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+
+  .pct.up { color: #d92b3f; background: rgba(217, 43, 63, .08); }
+  .pct.down { color: #0e9f6e; background: rgba(14, 159, 110, .09); }
+
+  /* ---------------- 海外快讯 ---------------- */
+  .brief {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 9px;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--line-soft);
+    transition: background .15s ease;
+  }
+
+  .brief:last-child { border-bottom: 0; }
+  .brief:hover { background: var(--panel-2); }
+
+  .brief .t {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted-2);
+    padding-top: 1px;
+  }
+
+  .brief .tx {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #47505e;
+  }
+
+  /* ---------------- 热榜 ---------------- */
+  .hot {
+    display: grid;
+    grid-template-columns: 20px 1fr auto;
+    gap: 8px;
+    padding: 10px;
+    align-items: center;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .hot:last-child { border-bottom: 0; }
+
+  .hot .rank {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted-2);
+    text-align: center;
+  }
+
+  .hot:nth-child(1) .rank { color: var(--accent); }
+
+  .hot .tx { font-size: 13px; }
+
+  .hot .h {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted-2);
+  }
+
+  /* ---------------- 其他 ---------------- */
+  .empty {
+    padding: 40px 16px;
+    text-align: center;
+    color: var(--muted-2);
+    font-size: 13px;
+  }
+
+  .src-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 16px 16px;
+  }
+
+  .src-pill {
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--muted);
+    border: 1px solid var(--line-soft);
+    background: var(--panel-2);
+    border-radius: 5px;
+    padding: 2px 7px;
+  }
+
+  .src-pill b { color: var(--text); font-weight: 600; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 18px 0 34px;
+    color: var(--muted-2);
+    font-size: 11.5px;
+  }
+
+  .foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    font-family: var(--mono);
+  }
+
+  .foot .views { color: var(--muted-2); }
+  .foot .views b {
+    color: var(--text);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 1100px) {
+    .grid, .lower { grid-template-columns: 1fr; }
+    .feed { max-height: none; }
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .top-meta { display: none; }
+  }
+
+  @media (max-width: 560px) {
+    .kpis { grid-template-columns: 1fr 1fr; }
+    .kpi .v { font-size: 21px; }
+    .search { width: 100%; margin-left: 0; }
+  }
+</style>
+</head>
+<body data-date="2026-12-09">
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="logo" href="./index.html"><span class="mark">R</span><span>A股热点雷达</span><small>Radar</small></a>
+    <div class="top-meta">
+      <span id="genAt">—</span>
+      <span class="live"><i></i><span id="liveTxt">数据快照</span></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="kpis" id="kpis"></div>
+
+  <p class="pnote" id="pnote"></p>
+
+  <div class="grid">
+    <!-- 题材热度榜 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>题材热度榜</h2>
+        <span class="sub" id="themeCount">—</span>
+      </div>
+      <div class="panel-body" id="themeList"></div>
+    </section>
+
+    <!-- 消息流 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>消息流</h2>
+        <span class="sub" id="feedCount">—</span>
+      </div>
+      <div class="toolbar">
+        <div id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+        <label class="search">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="搜标题 / 关键词  (按 / 聚焦)" autocomplete="off">
+        </label>
+      </div>
+      <div class="feed" id="feed"></div>
+    </section>
+  </div>
+
+  <div class="lower">
+    <!-- 消息 × 异动 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>消息 × 异动</h2>
+        <span class="sub" id="crossCount">—</span>
+      </div>
+      <div class="panel-body" id="crossList"></div>
+    </section>
+
+    <!-- 海外快讯 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>海外快讯</h2>
+        <span class="sub">Telegram · FinancialJuice</span>
+      </div>
+      <div class="panel-body" id="overseas"></div>
+    </section>
+
+    <!-- 热度 + 涨幅 -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>头条热榜</h2>
+        <span class="sub">热榜 / 涨幅</span>
+      </div>
+      <div class="panel-body" id="hotList"></div>
+      <div class="panel-head" style="border-top:1px solid var(--line-soft);border-bottom:0">
+        <h2>涨幅榜</h2>
+        <span class="sub">Top 10</span>
+      </div>
+      <div class="panel-body" id="gainers"></div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-bottom:22px">
+    <div class="panel-head">
+      <h2>数据源</h2>
+      <span class="sub">Fetched</span>
+    </div>
+    <div class="src-strip" id="sources"></div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <span id="footMeta">—</span>
+      <span class="views">本页 <b id="busuanzi_value_page_pv">–</b> 次 · 全站 <b id="busuanzi_value_site_pv">–</b> 次</span>
+      <a href="./index.html">← 返回归档</a>
+    </div>
+  </footer>
+</div>
+
+<script>window.RADAR_DATA = {"generated_at":"2026-12-10 03:46","raw_items":489,"unique_items":483,"elapsed_sec":5.8,"source_counts":{"新浪7×24":150,"东财快讯":100,"同花顺要闻":25,"同花顺市场":25,"头条热榜":50,"Telegram":40,"美股RSS":99},"themes":[{"name":"宏观/美联储","heat":99.0,"count":151,"cn":123,"overseas":28,"resonance":true,"cross":6,"keywords":["fed","fomc","inflation","rate hike","人民币","国债"],"stocks":["兴业银行","太平洋","并行科技","驱动力"],"reps":[{"time":"03:46","source":"新浪7×24","region":"cn","title":"美联储主席沃什：始终对美国总统特朗普的观点感兴趣，与他沟通时感到十分安心。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqww9856331.d.html"},{"time":"03:45","source":"新浪7×24","region":"cn","title":"美联储主席沃什：他们均未将该邮件视为具有如此重大的影响。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6122870.d.html"},{"time":"03:38","source":"Telegram","region":"global","title":"Fed's Chair Warsh: we at Fed are working to do something about inflation","url":"https://t.me/FinancialJuice/152555"}]},{"name":"AI算力/光模块","heat":65.3,"count":20,"cn":11,"overseas":9,"resonance":true,"cross":4,"keywords":["GPU","anthropic","data center","nvidia","openai","光模块"],"stocks":["并行科技","曙光数创"],"reps":[{"time":"03:07","source":"新浪7×24","region":"cn","title":"英伟达发言人：威胁行为者所披露的公司信息大部分为第三方供应商环境中的技术信息。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3816780.d.html"},{"time":"03:07","source":"新浪7×24","region":"cn","title":"英伟达发言人：目前没有迹象表明威胁行为者掌握了英伟达的客户或员工数据。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3816728.d.html"},{"time":"03:33","source":"美股RSS","region":"global","title":"CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang","url":"https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/?.tsrc=rss"}]},{"name":"黄金/有色","heat":45.0,"count":7,"cn":6,"overseas":1,"resonance":true,"cross":3,"keywords":["gold","silver","白银","金价","钴","铝"],"stocks":[],"reps":[{"time":"03:17","source":"新浪7×24","region":"cn","title":"现货黄金失守3720美元/盎司，日内跌1.04%。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwy6625736.d.html"},{"time":"03:10","source":"新浪7×24","region":"cn","title":"现货黄金日内跌1%，现报3720.27美元/盎司。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110517.d.html"},{"time":"03:01","source":"美股RSS","region":"global","title":"Comex Gold, Silver Settle Lower","url":"https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"}]},{"name":"银行/利率","heat":44.6,"count":8,"cn":8,"overseas":0,"resonance":false,"cross":2,"keywords":["存款利率","逆回购","降息"],"stocks":[],"reps":[{"time":"03:10","source":"新浪7×24","region":"cn","title":"沙特中央银行将逆回购利率上调25个基点，将回购利率上调25个基点。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110381.d.html"},{"time":"03:09","source":"新浪7×24","region":"cn","title":"卡塔尔央行将存款利率上调25个基点，将贷款利率上调25个基点，将回购利率上调25个基点。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwy6623290.d.html"}]},{"name":"业绩/财报","heat":43.6,"count":7,"cn":2,"overseas":5,"resonance":true,"cross":2,"keywords":["earnings","营收"],"stocks":[],"reps":[{"time":"03:10","source":"美股RSS","region":"global","title":"Super Micro Computer (SMCI) Stock Still Looks Cheap On Earnings","url":"https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-stock-191027270.html?.tsrc=rss"},{"time":"21:56","source":"同花顺要闻","region":"cn","title":"1435%溢价买4880万营收 光模块缺芯叙事漏算了验证账","url":"http://news.10jqka.com.cn/20261209/c682718485.shtml"},{"time":"21:23","source":"同花顺要闻","region":"cn","title":"国晟科技单季营收负0.18亿 三家光伏子公司停产满三月","url":"http://news.10jqka.com.cn/20261209/c682718046.shtml"}]},{"name":"量子科技/密码","heat":42.4,"count":5,"cn":2,"overseas":3,"resonance":true,"cross":3,"keywords":["quantum","密码","量子","量子计算"],"stocks":[],"reps":[{"time":"02:46","source":"美股RSS","region":"global","title":"Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams","url":"https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"},{"time":"01:38","source":"东财快讯","region":"cn","title":"惠誉评级称：人工智能与量子技术的进步加大密码技术转型风险","url":"https://finance.eastmoney.com/a/202612103951551620.html"},{"time":"21:39","source":"同花顺要闻","region":"cn","title":"量子计算整机订单等云厂商 资本开支节奏卡住交付","url":"http://news.10jqka.com.cn/20261209/c682718264.shtml"}]},{"name":"并购重组","heat":41.2,"count":5,"cn":2,"overseas":3,"resonance":true,"cross":4,"keywords":["merger","takeover","收购"],"stocks":[],"reps":[{"time":"02:02","source":"东财快讯","region":"cn","title":"西门子6.65亿加元收购PSCAD软件业务","url":"https://finance.eastmoney.com/a/202612103951557091.html"},{"time":"03:32","source":"美股RSS","region":"global","title":"Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage","url":"https://seekingalpha.com/article/4976407-your-guide-to-navigating-the-lumentum-marvell-merger-arbitrage?source=feed_all_articles"},{"time":"22:38","source":"同花顺要闻","region":"cn","title":"证监会批复同意！东吴收购东海，新进展！","url":"http://news.10jqka.com.cn/20261209/c682718780.shtml"}]},{"name":"煤炭石油","heat":40.4,"count":7,"cn":4,"overseas":3,"resonance":true,"cross":3,"keywords":["crude","natural gas","wti","原油","天然气","油气"],"stocks":[],"reps":[{"time":"03:31","source":"新浪7×24","region":"cn","title":"WTI 1月原油期货收报82.01美元/桶。NYMEX 1月天然气期货收报3.6480美元/百万英热单位。NYMEX 1月汽油期货收报2.4896美元/加仑，NYMEX 1月取暖油期货收报3.3687","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6117041.d.html"},{"time":"03:21","source":"新浪7×24","region":"cn","title":"委内瑞拉政府拒绝圭亚那政府恢复在罗赖马区块开展碳氢化合物勘探活动的意图。委内瑞拉警告称，任何在尚未划定的海域进行的单方面油气勘探或开发活动都将侵犯其根据国际法享有的权利。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6114262.d.html"},{"time":"22:05","source":"美股RSS","region":"global","title":"Natural Gas Falls on Shifting Weather Forecasts","url":"https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"}]},{"name":"政策/监管","heat":38.6,"count":4,"cn":4,"overseas":0,"resonance":false,"cross":3,"keywords":["IPO","政治局","监管","证监会"],"stocks":[],"reps":[{"time":"02:31","source":"新浪7×24","region":"cn","title":"墨西哥央行：墨西哥银行体系的资本和流动性水平保持在监管最低水平之上。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqkqv6226486.d.html"},{"time":"03:03","source":"东财快讯","region":"cn","title":"美国联邦公开市场委员会12月9日会议声明全文","url":"https://forex.eastmoney.com/a/202612103951569493.html"}]},{"name":"出海/关税","heat":38.0,"count":7,"cn":5,"overseas":2,"resonance":true,"cross":3,"keywords":["sanctions","tariff","关税","出口","出海"],"stocks":[],"reps":[{"time":"02:52","source":"新浪7×24","region":"cn","title":"美国共和党参议员莫雷诺表示，奥迪已收到美国拟议关税减免的细节，以建设新的40亿美元工厂。","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqww9840743.d.html"},{"time":"02:48","source":"新浪7×24","region":"cn","title":"【出口飙涨超1300%！国产爆款，全球下单】今年前10个月，深圳各类单独列名的机器人出口总额达151.5亿元，同比增长13倍以上，产品销往全球120余个国家和地区，产业出海跑出加速度。(央视新闻)","url":"https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6102494.d.html"},{"time":"01:20","source":"美股RSS","region":"global","title":"Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat","url":"https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"}]}],"mentioned":[{"name":"兴业银行","count":5,"pct":null,"themes":["宏观/美联储"]},{"name":"并行科技","count":2,"pct":null,"themes":["AI算力/光模块","宏观/美联储"]},{"name":"迈威生物","count":2,"pct":null,"themes":[]},{"name":"太平洋","count":1,"pct":null,"themes":["宏观/美联储"]},{"name":"驱动力","count":1,"pct":null,"themes":["宏观/美联储"]},{"name":"欧康医药","count":1,"pct":null,"themes":["创新药/医药"]},{"name":"丰光精密","count":1,"pct":null,"themes":[]},{"name":"曙光数创","count":1,"pct":4.695,"themes":["AI算力/光模块"]},{"name":"利通科技","count":1,"pct":null,"themes":[]},{"name":"中诚咨询","count":1,"pct":null,"themes":[]},{"name":"华维设计","count":1,"pct":null,"themes":[]},{"name":"杰锋动力","count":1,"pct":null,"themes":["智能驾驶/汽车"]},{"name":"*ST田野","count":1,"pct":null,"themes":[]},{"name":"极米科技","count":1,"pct":null,"themes":[]},{"name":"剑桥科技","count":1,"pct":null,"themes":[]}],"cross":[],"gainers":[{"name":"伟创电气","code":"688698","pct":20.0},{"name":"电科院","code":"300215","pct":20.0},{"name":"同星科技","code":"301252","pct":19.995},{"name":"飞天诚信","code":"300386","pct":19.966},{"name":"兆丰股份","code":"300695","pct":13.935},{"name":"菲沃泰","code":"688371","pct":13.041},{"name":"ST信安","code":"688201","pct":12.403},{"name":"瑞迪智驱","code":"301596","pct":12.131},{"name":"同有科技","code":"300302","pct":12.022},{"name":"慧博云通","code":"301316","pct":11.998}],"hot":[{"title":"美联储正在重演1996年那一幕","heat":2.0},{"title":"茶楼伤人案致9死警情通报系伪造","heat":1.4},{"title":"谁在悄悄抄底中国股票","heat":1.14},{"title":"四家国有大行合计A股派现549.45亿元","heat":0.03}],"overseas":[{"time":"03:44","text":"Fed Chair Warsh: Haven't over-read signals from recent labor readings","url":"https://t.me/FinancialJuice/152574"},{"time":"03:44","text":"Fed Chair Warsh: Prepared to do what we have to about inflation","url":"https://t.me/FinancialJuice/152573"},{"time":"03:44","text":"US 2-year yield exceeds 5-year for first time since July 2025","url":"https://t.me/FinancialJuice/152572"},{"time":"03:44","text":"Fed's Chair Warsh: Economy strong, labor markets largely in balance","url":"https://t.me/FinancialJuice/152571"},{"time":"03:43","text":"Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve","url":"https://t.me/FinancialJuice/152570"},{"time":"03:43","text":"Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces ","url":"https://t.me/FinancialJuice/152569"},{"time":"03:43","text":"Fed Chair Warsh: Will start receiving task-force findings in coming weeks","url":"https://t.me/FinancialJuice/152568"},{"time":"03:43","text":"Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the ","url":"https://t.me/FinancialJuice/152567"},{"time":"03:42","text":"Fed Chair Warsh: Today we removed a second dose of accommodation","url":"https://t.me/FinancialJuice/152566"},{"time":"03:42","text":"Fed Chair Warsh: Our aim is to make the period of expansion longer, durable and far reaching","url":"https://t.me/FinancialJuice/152565"},{"time":"03:42","text":"Fed Chair Warsh: Trends going into today's meeting showed further action was needed","url":"https://t.me/FinancialJuice/152564"},{"time":"03:42","text":"Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at suffici","url":"https://t.me/FinancialJuice/152563"},{"time":"03:42","text":"Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive","url":"https://t.me/FinancialJuice/152562"},{"time":"03:41","text":"Fed's Chair Warsh: No escaping uncertainties","url":"https://t.me/FinancialJuice/152561"},{"time":"03:41","text":"Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction","url":"https://t.me/FinancialJuice/152560"},{"time":"03:40","text":"Fed's Chair Warsh: Hard-pressed to characterize overall financial conditions as tight","url":"https://t.me/FinancialJuice/152559"},{"time":"03:40","text":"Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation","url":"https://t.me/FinancialJuice/152558"},{"time":"03:39","text":"Fed's Chair Warsh: six-month PCE measure has shown a bit of improvement","url":"https://t.me/FinancialJuice/152557"}]};</script>
+<script>
+(function () {
+  var D = window.RADAR_DATA || {};
+  var themes = D.themes || [];
+  var maxHeat = Math.max.apply(null, themes.map(function (t) { return t.heat; }).concat([1]));
+
+  var state = { theme: null, q: '' };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function pctText(v) {
+    if (v == null || isNaN(v)) return '—';
+    return (v > 0 ? '+' : '') + Number(v).toFixed(2) + '%';
+  }
+
+  function pctClass(v) {
+    if (v == null || isNaN(v)) return '';
+    return v >= 0 ? 'up' : 'down';
+  }
+
+  /* ---------- 顶部信息 ---------- */
+  var pageDate = document.body.dataset.date || (D.generated_at || '').slice(0, 10);
+  var stamp = D.generated_at || '—';
+  document.getElementById('genAt').textContent = '数据截至 ' + stamp;
+  document.getElementById('liveTxt').textContent = pageDate + ' 复盘';
+  var pnoteEl = document.getElementById('pnote');
+  if (pnoteEl) pnoteEl.innerHTML =
+    '本页归档 <b>' + esc(pageDate) + '</b> 的消息面（含次日凌晨至开盘前的消息），数据截至 <b>' +
+    esc(stamp) + '</b>。每天凌晨自动更新，<b>归档的是前一天</b> —— 所以最新一页永远是「昨天的复盘」，' +
+    '不是当天的实时行情。';
+
+  var resonance = themes.filter(function (t) { return t.resonance; }).length;
+  var kpis = [
+    { k: '题材', v: themes.length },
+    { k: '共振题材', v: resonance, e: '/ ' + themes.length },
+    { k: '去重消息', v: D.unique_items || 0, e: '抓取 ' + (D.raw_items || 0) },
+    { k: '命中个股', v: (D.mentioned || []).length },
+    { k: '消息×异动', v: (D.cross || []).length }
+  ];
+  document.getElementById('kpis').innerHTML = kpis.map(function (x) {
+    return '<div class="kpi"><div class="k">' + x.k + '</div>' +
+      '<div class="v">' + x.v + (x.e ? '<em>' + esc(x.e) + '</em>' : '') + '</div></div>';
+  }).join('');
+
+  document.getElementById('themeCount').textContent = themes.length + ' 个题材';
+  document.getElementById('crossCount').textContent = (D.cross || []).length + ' 只';
+  document.getElementById('footMeta').textContent =
+    '耗时 ' + (D.elapsed_sec != null ? D.elapsed_sec + 's' : '—') +
+    ' · ' + (D.raw_items || 0) + ' → ' + (D.unique_items || 0) + ' 条';
+
+  /* ---------- 数据源 ---------- */
+  var sc = D.source_counts || {};
+  document.getElementById('sources').innerHTML = Object.keys(sc).map(function (k) {
+    return '<span class="src-pill">' + esc(k) + ' <b>' + sc[k] + '</b></span>';
+  }).join('');
+
+  /* ---------- 题材热度榜 ---------- */
+  function renderThemes() {
+    document.getElementById('themeList').innerHTML = themes.map(function (t, i) {
+      var w = Math.max(3, (t.heat / maxHeat) * 100);
+      return '<div class="theme-row' + (state.theme === t.name ? ' active' : '') + '" data-theme="' + esc(t.name) + '">' +
+        '<div class="theme-name"><span class="txt">' + esc(t.name) + '</span>' +
+          (t.resonance ? '<span class="res" title="国内与海外同时提及">共振</span>' : '') +
+        '</div>' +
+        '<div class="theme-heat">' + Number(t.heat).toFixed(1) + '</div>' +
+        '<div class="bar"><i style="width:' + w + '%;animation-delay:' + (i * 40) + 'ms"></i></div>' +
+        '<div class="theme-meta"><span>' + t.count + ' 条</span><span>国内 ' + t.cn + ' / 海外 ' + t.overseas +
+          '</span><span>' + (t.cross || 0) + ' 源</span></div>' +
+      '</div>';
+    }).join('');
+
+    Array.prototype.forEach.call(document.querySelectorAll('.theme-row'), function (el) {
+      el.addEventListener('click', function () {
+        var name = el.getAttribute('data-theme');
+        state.theme = state.theme === name ? null : name;
+        renderThemes();
+        renderChips();
+        renderFeed();
+      });
+    });
+  }
+
+  /* ---------- 筛选 chip ---------- */
+  function renderChips() {
+    var all = '<button class="chip' + (state.theme ? '' : ' on') + '" data-t="">全部</button>';
+    document.getElementById('chips').innerHTML = all + themes.map(function (t) {
+      return '<button class="chip' + (state.theme === t.name ? ' on' : '') + '" data-t="' + esc(t.name) + '">' +
+        esc(t.name) + '</button>';
+    }).join('');
+
+    Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'), function (b) {
+      b.addEventListener('click', function () {
+        state.theme = b.getAttribute('data-t') || null;
+        renderThemes();
+        renderChips();
+        renderFeed();
+      });
+    });
+  }
+
+  /* ---------- 消息流 ---------- */
+  function flatItems() {
+    var out = [];
+    themes.forEach(function (t) {
+      if (state.theme && t.name !== state.theme) return;
+      (t.reps || []).forEach(function (r) {
+        out.push({ time: r.time, source: r.source, region: r.region, title: r.title, url: r.url, theme: t.name });
+      });
+    });
+    return out;
+  }
+
+  function renderFeed() {
+    var q = state.q.trim().toLowerCase();
+    var items = flatItems().filter(function (it) {
+      if (!q) return true;
+      return (it.title || '').toLowerCase().indexOf(q) >= 0 ||
+             (it.source || '').toLowerCase().indexOf(q) >= 0 ||
+             (it.theme || '').toLowerCase().indexOf(q) >= 0;
+    });
+
+    items.sort(function (a, b) { return (b.time || '').localeCompare(a.time || ''); });
+
+    document.getElementById('feedCount').textContent = items.length + ' 条';
+
+    if (!items.length) {
+      document.getElementById('feed').innerHTML = '<div class="empty">没有匹配的消息，换个关键词试试</div>';
+      return;
+    }
+
+    document.getElementById('feed').innerHTML = items.map(function (it) {
+      var ov = it.region === 'global';
+      return '<a class="item" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
+        '<div class="t">' + esc(it.time) + '</div>' +
+        '<div class="body">' +
+          '<div class="title">' + esc(it.title) + '</div>' +
+          '<div class="meta">' +
+            '<span class="src' + (ov ? ' overseas' : '') + '">' + esc(it.source) + '</span>' +
+            (state.theme ? '' : '<span class="theme-tag">' + esc(it.theme) + '</span>') +
+            (ov ? '<span>海外</span>' : '') +
+          '</div>' +
+        '</div>' +
+      '</a>';
+    }).join('');
+  }
+
+  /* ---------- 消息 × 异动 ---------- */
+  function renderCross() {
+    var list = D.cross || [];
+    document.getElementById('crossList').innerHTML = list.map(function (m) {
+      return '<div class="mover">' +
+        '<div>' +
+          '<div class="nm">' + esc(m.name) + ' <span class="cd">' + esc(m.code || '') + '</span></div>' +
+          '<div class="note">' + esc(m.note || '') + '</div>' +
+        '</div>' +
+        '<div class="pct ' + pctClass(m.pct) + '">' + pctText(m.pct) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* ---------- 海外快讯 ---------- */
+  function renderOverseas() {
+    var list = (D.overseas || []).slice(0, 12);
+    document.getElementById('overseas').innerHTML = list.map(function (o) {
+      return '<a class="brief" href="' + esc(o.url) + '" target="_blank" rel="noopener">' +
+        '<div class="t">' + esc(o.time) + '</div>' +
+        '<div class="tx">' + esc(o.text) + '</div>' +
+      '</a>';
+    }).join('');
+  }
+
+  /* ---------- 热榜 + 涨幅榜 ---------- */
+  function renderHot() {
+    document.getElementById('hotList').innerHTML = (D.hot || []).map(function (h, i) {
+      return '<div class="hot">' +
+        '<div class="rank">' + (i + 1) + '</div>' +
+        '<div class="tx">' + esc(h.title) + '</div>' +
+        '<div class="h">' + Number(h.heat).toFixed(2) + '</div>' +
+      '</div>';
+    }).join('');
+
+    document.getElementById('gainers').innerHTML = (D.gainers || []).map(function (g) {
+      return '<div class="mover">' +
+        '<div>' +
+          '<div class="nm">' + esc(g.name) + ' <span class="cd">' + esc(g.code) + '</span></div>' +
+        '</div>' +
+        '<div class="pct ' + pctClass(g.pct) + '">' + pctText(g.pct) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* ---------- 搜索 ---------- */
+  var input = document.getElementById('q');
+  input.addEventListener('input', function () {
+    state.q = input.value;
+    renderFeed();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== input) {
+      e.preventDefault();
+      input.focus();
+    }
+    if (e.key === 'Escape' && document.activeElement === input) {
+      input.value = '';
+      state.q = '';
+      input.blur();
+      renderFeed();
+    }
+  });
+
+  /* ---------- 启动 ---------- */
+  renderThemes();
+  renderChips();
+  renderFeed();
+  renderCross();
+  renderOverseas();
+  renderHot();
+})();
+</script>
+
+<!-- 点击量：不蒜子（无需注册，按 URL 计数） -->
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>

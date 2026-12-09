@@ -1,0 +1,676 @@
+{
+  "generated_at": "2026-12-10 03:46",
+  "raw_items": 489,
+  "unique_items": 483,
+  "elapsed_sec": 5.8,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 99
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 99.0,
+      "count": 151,
+      "cn": 123,
+      "overseas": 28,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "fed",
+        "fomc",
+        "inflation",
+        "rate hike",
+        "人民币",
+        "国债"
+      ],
+      "stocks": [
+        "兴业银行",
+        "太平洋",
+        "并行科技",
+        "驱动力"
+      ],
+      "reps": [
+        {
+          "time": "03:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美联储主席沃什：始终对美国总统特朗普的观点感兴趣，与他沟通时感到十分安心。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqww9856331.d.html"
+        },
+        {
+          "time": "03:45",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美联储主席沃什：他们均未将该邮件视为具有如此重大的影响。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6122870.d.html"
+        },
+        {
+          "time": "03:38",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Fed's Chair Warsh: we at Fed are working to do something about inflation",
+          "url": "https://t.me/FinancialJuice/152555"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 65.3,
+      "count": 20,
+      "cn": 11,
+      "overseas": 9,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "GPU",
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai",
+        "光模块"
+      ],
+      "stocks": [
+        "并行科技",
+        "曙光数创"
+      ],
+      "reps": [
+        {
+          "time": "03:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英伟达发言人：威胁行为者所披露的公司信息大部分为第三方供应商环境中的技术信息。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3816780.d.html"
+        },
+        {
+          "time": "03:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英伟达发言人：目前没有迹象表明威胁行为者掌握了英伟达的客户或员工数据。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3816728.d.html"
+        },
+        {
+          "time": "03:33",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
+          "url": "https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 45.0,
+      "count": 7,
+      "cn": 6,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "钴",
+        "铝"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "03:17",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "现货黄金失守3720美元/盎司，日内跌1.04%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwy6625736.d.html"
+        },
+        {
+          "time": "03:10",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "现货黄金日内跌1%，现报3720.27美元/盎司。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110517.d.html"
+        },
+        {
+          "time": "03:01",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Comex Gold, Silver Settle Lower",
+          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "银行/利率",
+      "heat": 44.6,
+      "count": 8,
+      "cn": 8,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "存款利率",
+        "逆回购",
+        "降息"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "03:10",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "沙特中央银行将逆回购利率上调25个基点，将回购利率上调25个基点。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110381.d.html"
+        },
+        {
+          "time": "03:09",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "卡塔尔央行将存款利率上调25个基点，将贷款利率上调25个基点，将回购利率上调25个基点。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwy6623290.d.html"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 43.6,
+      "count": 7,
+      "cn": 2,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 2,
+      "keywords": [
+        "earnings",
+        "营收"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "03:10",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Super Micro Computer (SMCI) Stock Still Looks Cheap On Earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-stock-191027270.html?.tsrc=rss"
+        },
+        {
+          "time": "21:56",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "1435%溢价买4880万营收 光模块缺芯叙事漏算了验证账",
+          "url": "http://news.10jqka.com.cn/20261209/c682718485.shtml"
+        },
+        {
+          "time": "21:23",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "国晟科技单季营收负0.18亿 三家光伏子公司停产满三月",
+          "url": "http://news.10jqka.com.cn/20261209/c682718046.shtml"
+        }
+      ]
+    },
+    {
+      "name": "量子科技/密码",
+      "heat": 42.4,
+      "count": 5,
+      "cn": 2,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "quantum",
+        "密码",
+        "量子",
+        "量子计算"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:46",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+          "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
+        },
+        {
+          "time": "01:38",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "惠誉评级称：人工智能与量子技术的进步加大密码技术转型风险",
+          "url": "https://finance.eastmoney.com/a/202612103951551620.html"
+        },
+        {
+          "time": "21:39",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "量子计算整机订单等云厂商 资本开支节奏卡住交付",
+          "url": "http://news.10jqka.com.cn/20261209/c682718264.shtml"
+        }
+      ]
+    },
+    {
+      "name": "并购重组",
+      "heat": 41.2,
+      "count": 5,
+      "cn": 2,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "merger",
+        "takeover",
+        "收购"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:02",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "西门子6.65亿加元收购PSCAD软件业务",
+          "url": "https://finance.eastmoney.com/a/202612103951557091.html"
+        },
+        {
+          "time": "03:32",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage",
+          "url": "https://seekingalpha.com/article/4976407-your-guide-to-navigating-the-lumentum-marvell-merger-arbitrage?source=feed_all_articles"
+        },
+        {
+          "time": "22:38",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "证监会批复同意！东吴收购东海，新进展！",
+          "url": "http://news.10jqka.com.cn/20261209/c682718780.shtml"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 40.4,
+      "count": 7,
+      "cn": 4,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气",
+        "油气"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "03:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "WTI 1月原油期货收报82.01美元/桶。NYMEX 1月天然气期货收报3.6480美元/百万英热单位。NYMEX 1月汽油期货收报2.4896美元/加仑，NYMEX 1月取暖油期货收报3.3687",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6117041.d.html"
+        },
+        {
+          "time": "03:21",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "委内瑞拉政府拒绝圭亚那政府恢复在罗赖马区块开展碳氢化合物勘探活动的意图。委内瑞拉警告称，任何在尚未划定的海域进行的单方面油气勘探或开发活动都将侵犯其根据国际法享有的权利。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6114262.d.html"
+        },
+        {
+          "time": "22:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Natural Gas Falls on Shifting Weather Forecasts",
+          "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 38.6,
+      "count": 4,
+      "cn": 4,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "IPO",
+        "政治局",
+        "监管",
+        "证监会"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "墨西哥央行：墨西哥银行体系的资本和流动性水平保持在监管最低水平之上。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqkqv6226486.d.html"
+        },
+        {
+          "time": "03:03",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "美国联邦公开市场委员会12月9日会议声明全文",
+          "url": "https://forex.eastmoney.com/a/202612103951569493.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 38.0,
+      "count": 7,
+      "cn": 5,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口",
+        "出海"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:52",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国共和党参议员莫雷诺表示，奥迪已收到美国拟议关税减免的细节，以建设新的40亿美元工厂。",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqww9840743.d.html"
+        },
+        {
+          "time": "02:48",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【出口飙涨超1300%！国产爆款，全球下单】今年前10个月，深圳各类单独列名的机器人出口总额达151.5亿元，同比增长13倍以上，产品销往全球120余个国家和地区，产业出海跑出加速度。(央视新闻)",
+          "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6102494.d.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "兴业银行",
+      "count": 5,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "并行科技",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "迈威生物",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "太平洋",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "驱动力",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "欧康医药",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "创新药/医药"
+      ]
+    },
+    {
+      "name": "丰光精密",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "曙光数创",
+      "count": 1,
+      "pct": 4.695,
+      "themes": [
+        "AI算力/光模块"
+      ]
+    },
+    {
+      "name": "利通科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中诚咨询",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "华维设计",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "杰锋动力",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "智能驾驶/汽车"
+      ]
+    },
+    {
+      "name": "*ST田野",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "极米科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "剑桥科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    }
+  ],
+  "cross": [],
+  "gainers": [
+    {
+      "name": "伟创电气",
+      "code": "688698",
+      "pct": 20.0
+    },
+    {
+      "name": "电科院",
+      "code": "300215",
+      "pct": 20.0
+    },
+    {
+      "name": "同星科技",
+      "code": "301252",
+      "pct": 19.995
+    },
+    {
+      "name": "飞天诚信",
+      "code": "300386",
+      "pct": 19.966
+    },
+    {
+      "name": "兆丰股份",
+      "code": "300695",
+      "pct": 13.935
+    },
+    {
+      "name": "菲沃泰",
+      "code": "688371",
+      "pct": 13.041
+    },
+    {
+      "name": "ST信安",
+      "code": "688201",
+      "pct": 12.403
+    },
+    {
+      "name": "瑞迪智驱",
+      "code": "301596",
+      "pct": 12.131
+    },
+    {
+      "name": "同有科技",
+      "code": "300302",
+      "pct": 12.022
+    },
+    {
+      "name": "慧博云通",
+      "code": "301316",
+      "pct": 11.998
+    }
+  ],
+  "hot": [
+    {
+      "title": "美联储正在重演1996年那一幕",
+      "heat": 2.0
+    },
+    {
+      "title": "茶楼伤人案致9死警情通报系伪造",
+      "heat": 1.4
+    },
+    {
+      "title": "谁在悄悄抄底中国股票",
+      "heat": 1.14
+    },
+    {
+      "title": "四家国有大行合计A股派现549.45亿元",
+      "heat": 0.03
+    }
+  ],
+  "overseas": [
+    {
+      "time": "03:44",
+      "text": "Fed Chair Warsh: Haven't over-read signals from recent labor readings",
+      "url": "https://t.me/FinancialJuice/152574"
+    },
+    {
+      "time": "03:44",
+      "text": "Fed Chair Warsh: Prepared to do what we have to about inflation",
+      "url": "https://t.me/FinancialJuice/152573"
+    },
+    {
+      "time": "03:44",
+      "text": "US 2-year yield exceeds 5-year for first time since July 2025",
+      "url": "https://t.me/FinancialJuice/152572"
+    },
+    {
+      "time": "03:44",
+      "text": "Fed's Chair Warsh: Economy strong, labor markets largely in balance",
+      "url": "https://t.me/FinancialJuice/152571"
+    },
+    {
+      "time": "03:43",
+      "text": "Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve",
+      "url": "https://t.me/FinancialJuice/152570"
+    },
+    {
+      "time": "03:43",
+      "text": "Fed Chair Warsh: Will consider more changes to improve conduct of monetary policy with results of task forces ",
+      "url": "https://t.me/FinancialJuice/152569"
+    },
+    {
+      "time": "03:43",
+      "text": "Fed Chair Warsh: Will start receiving task-force findings in coming weeks",
+      "url": "https://t.me/FinancialJuice/152568"
+    },
+    {
+      "time": "03:43",
+      "text": "Fed Chair Warsh: Other central banks are making similar judgments; inflation is a problem not confined to the ",
+      "url": "https://t.me/FinancialJuice/152567"
+    },
+    {
+      "time": "03:42",
+      "text": "Fed Chair Warsh: Today we removed a second dose of accommodation",
+      "url": "https://t.me/FinancialJuice/152566"
+    },
+    {
+      "time": "03:42",
+      "text": "Fed Chair Warsh: Our aim is to make the period of expansion longer, durable and far reaching",
+      "url": "https://t.me/FinancialJuice/152565"
+    },
+    {
+      "time": "03:42",
+      "text": "Fed Chair Warsh: Trends going into today's meeting showed further action was needed",
+      "url": "https://t.me/FinancialJuice/152564"
+    },
+    {
+      "time": "03:42",
+      "text": "Fed Chair Warsh: Have to be confident that underlying inflation is moving to objective clearly, and at suffici",
+      "url": "https://t.me/FinancialJuice/152563"
+    },
+    {
+      "time": "03:42",
+      "text": "Fed's Chair Warsh: The fed must be serious, steady, deliberative, decisive",
+      "url": "https://t.me/FinancialJuice/152562"
+    },
+    {
+      "time": "03:41",
+      "text": "Fed's Chair Warsh: No escaping uncertainties",
+      "url": "https://t.me/FinancialJuice/152561"
+    },
+    {
+      "time": "03:41",
+      "text": "Fed Chair Warsh: Forward-looking market-based measures of inflation have moved in the right direction",
+      "url": "https://t.me/FinancialJuice/152560"
+    },
+    {
+      "time": "03:40",
+      "text": "Fed's Chair Warsh: Hard-pressed to characterize overall financial conditions as tight",
+      "url": "https://t.me/FinancialJuice/152559"
+    },
+    {
+      "time": "03:40",
+      "text": "Fed Chair Warsh: Dollar's appreciation since September rate hike has put downward pressure on inflation",
+      "url": "https://t.me/FinancialJuice/152558"
+    },
+    {
+      "time": "03:39",
+      "text": "Fed's Chair Warsh: six-month PCE measure has shown a bit of improvement",
+      "url": "https://t.me/FinancialJuice/152557"
+    }
+  ]
+}

@@ -168,6 +168,23 @@
     font-weight: 500;
   }
 
+  .pnote {
+    margin: -8px 0 20px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--muted);
+    background: rgba(180, 83, 9, .05);
+    border: 1px solid rgba(180, 83, 9, .16);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+  }
+
+  .pnote b {
+    color: var(--text);
+    font-weight: 600;
+  }
+
   /* ---------------- 布局 ---------------- */
   .grid {
     display: grid;
@@ -620,6 +637,8 @@
 
   <div class="kpis" id="kpis"></div>
 
+  <p class="pnote" id="pnote"></p>
+
   <div class="grid">
     <!-- 题材热度榜 -->
     <section class="panel">
@@ -724,8 +743,15 @@
   }
 
   /* ---------- 顶部信息 ---------- */
-  document.getElementById('genAt').textContent = '生成 ' + (D.generated_at || '—');
-  document.getElementById('liveTxt').textContent = '快照 · ' + (D.generated_at || '').slice(0, 10);
+  var pageDate = document.body.dataset.date || (D.generated_at || '').slice(0, 10);
+  var stamp = D.generated_at || '—';
+  document.getElementById('genAt').textContent = '数据截至 ' + stamp;
+  document.getElementById('liveTxt').textContent = pageDate + ' 复盘';
+  var pnoteEl = document.getElementById('pnote');
+  if (pnoteEl) pnoteEl.innerHTML =
+    '本页归档 <b>' + esc(pageDate) + '</b> 的消息面（含次日凌晨的盘后消息），数据截至 <b>' +
+    esc(stamp) + '</b>。每天凌晨自动更新，<b>归档的是前一天</b> —— 所以最新一页永远是「昨天的复盘」，' +
+    '不是当天的实时行情。';
 
   var resonance = themes.filter(function (t) { return t.resonance; }).length;
   var kpis = [

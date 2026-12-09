@@ -53,8 +53,9 @@ ARCHIVE = """<!doctype html>
   .row:hover{border-color:#cbd3df;transform:translateY(-2px)}
   .d{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
   .m{font-size:12.5px;color:var(--muted)}
+  .m.ts{font-size:11.5px;color:var(--muted-2)}
   .tags{font-size:12px;color:var(--accent);margin-top:2px}
-  .go{grid-column:2;grid-row:1 / span 3;color:var(--muted-2);font-size:13px}
+  .go{grid-column:2;grid-row:1 / span 4;color:var(--muted-2);font-size:13px}
   .row:hover .go{color:var(--accent)}
   footer{border-top:1px solid var(--line);padding:18px 0 34px;color:var(--muted-2);font-size:11.5px;
     display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -65,7 +66,8 @@ ARCHIVE = """<!doctype html>
 <header><div class="wrap bar"><span class="mark">R</span><span>A股热点雷达</span><small>xinwen</small></div></header>
 <main class="wrap">
   <h1>每日归档</h1>
-  <p class="sub">每天一份快照 · 点击查看当天完整看板</p>
+  <p class="sub">每天一份快照 · 点击查看当天完整看板<br>
+  最近更新：{{LATEST}}（北京时间）· 页面归档的是前一天的消息面，不是实时行情</p>
   <div class="list">
 {{ROWS}}
   </div>
@@ -139,7 +141,8 @@ def render_page(data: dict, date: str) -> str:
 
     tpl = tpl.replace('<script src="data.js"></script>',
                       f'<script>window.RADAR_DATA = {payload};</script>')
-    tpl = tpl.replace("<title>A股热点雷达 · 看板</title>", f"<title>A股热点雷达 · {date}</title>")
+    tpl = tpl.replace("<body>", f'<body data-date="{date}">', 1)
+    tpl = tpl.replace("<title>A股热点雷达 · 看板</title>", f"<title>A股热点雷达 · {date} 复盘</title>")
     tpl = re.sub(
         r'<div class="logo">\s*<span class="mark">R</span>\s*<span>A股热点雷达</span>\s*<small>Radar</small>\s*</div>',
         '<a class="logo" href="./index.html"><span class="mark">R</span><span>A股热点雷达</span>'
@@ -152,6 +155,7 @@ def render_page(data: dict, date: str) -> str:
 
 def render_archive(root: Path) -> str:
     rows = []
+    latest = ""
     files = sorted((root / "data").glob("*.json"), reverse=True)
     for f in files:
         try:
@@ -160,17 +164,21 @@ def render_archive(root: Path) -> str:
             continue
         themes = d.get("themes") or []
         res = sum(1 for t in themes if t.get("resonance"))
+        stamp = d.get("generated_at") or "—"
+        if not latest:
+            latest = stamp
         top = " · ".join(t.get("name", "") for t in
                          sorted(themes, key=lambda x: -(x.get("heat") or 0))[:3])
         rows.append(
             f'    <a class="row" href="./{f.stem}.html">\n'
             f'      <div class="d">{f.stem}</div>\n'
             f'      <div class="m">{len(themes)} 个题材 · {res} 个共振 · {d.get("unique_items", 0)} 条消息</div>\n'
+            f'      <div class="m ts">数据截至 {stamp}</div>\n'
             f'      <div class="tags">{top}</div>\n'
             f'      <div class="go">查看 →</div>\n'
             f'    </a>'
         )
-    return ARCHIVE.replace("{{ROWS}}", "\n".join(rows))
+    return ARCHIVE.replace("{{ROWS}}", "\n".join(rows)).replace("{{LATEST}}", latest or "—")
 
 
 def write_site(root: Path, data: dict, date: str) -> None:

@@ -745,7 +745,7 @@
   document.getElementById('liveTxt').textContent = pageDate + ' 复盘';
   var pnoteEl = document.getElementById('pnote');
   if (pnoteEl) pnoteEl.innerHTML =
-    '本页归档 <b>' + esc(pageDate) + '</b> 的消息面（含次日凌晨的盘后消息），数据截至 <b>' +
+    '本页归档 <b>' + esc(pageDate) + '</b> 的消息面（含次日凌晨至开盘前的消息），数据截至 <b>' +
     esc(stamp) + '</b>。每天凌晨自动更新，<b>归档的是前一天</b> —— 所以最新一页永远是「昨天的复盘」，' +
     '不是当天的实时行情。';
 

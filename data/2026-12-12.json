@@ -1,0 +1,688 @@
+{
+  "generated_at": "2026-12-12 15:57",
+  "raw_items": 488,
+  "unique_items": 467,
+  "elapsed_sec": 15.5,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 98
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 77.0,
+      "count": 39,
+      "cn": 35,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "CPI",
+        "fed",
+        "inflation",
+        "treasury yield",
+        "人民币",
+        "国债"
+      ],
+      "stocks": [
+        "中信证券"
+      ],
+      "reps": [
+        {
+          "time": "15:45",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【新政府上台后，以色列驻美大使宣布辞职】据法新社12月11日报道，以色列驻美国大使耶希埃尔·莱特11日在以色列新政府上台后宣布辞职。他是以色列前总理内塔尼亚胡的长期盟友。 报道称，莱特是在特朗普202",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqk5404563.d.html"
+        },
+        {
+          "time": "15:29",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【古巴批驳《纽约时报》捏造涉古领导人谣言】据欧洲新闻社12月11日报道，古巴外交部副部长卡洛斯·费尔南德斯·德科西奥11日针对《纽约时报》的报道作出回应，否认有关古巴领导人准备撤离本国的说法。《纽约时",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqr5872807.d.html"
+        },
+        {
+          "time": "15:00",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+          "url": "https://seekingalpha.com/article/4977324-week-in-review-dec-11-2026-fed-hikes-oil-cracks-chips-bounce?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 75.3,
+      "count": 37,
+      "cn": 23,
+      "overseas": 14,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "ai capex",
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai",
+        "数据中心"
+      ],
+      "stocks": [
+        "中信证券",
+        "中国建筑"
+      ],
+      "reps": [
+        {
+          "time": "14:18",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "OpenAI Codex负责人Tibo：新模型GPT‑6.3 Astra对时间限制指令响应效果良好。你可以试着对它说：“快点，我两分钟内就要”，或者“这个你可以花二十分钟，不急，我希望成品打磨得很完善",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqf2874356.d.html"
+        },
+        {
+          "time": "14:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【Anthropic遭早期投资者指责：将利润置于安全之上】Anthropic的首位主要投资者指责这家估值达万亿的企业以及其他头部人工智能实验室，任由市场压力凌驾于安全考量之上，同时呼吁暂停训练新模型。",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqr5825474.d.html"
+        },
+        {
+          "time": "15:09",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-bull-jensen-huang-return-cemend-nvidia-ai-lead/cN5q77QR9z7?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 66.5,
+      "count": 25,
+      "cn": 25,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "IPO",
+        "中央经济工作会议",
+        "工信部",
+        "监管",
+        "退市"
+      ],
+      "stocks": [
+        "中信证券",
+        "中国建筑",
+        "中国银河",
+        "兴业银行",
+        "华安证券",
+        "晶华微"
+      ],
+      "reps": [
+        {
+          "time": "14:44",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【媒体：2027国补还在，但有新变化】2027年的以旧换新，有新变化。中央经济工作会议提出“优化消费品以旧换新政策”。外界普遍认为，这意味着2027年“国补”将延续。不过，“优化”二字背后藏着重要变化",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqf2891174.d.html"
+        },
+        {
+          "time": "15:47",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记",
+          "url": "http://news.10jqka.com.cn/20261212/c682820205.shtml"
+        }
+      ]
+    },
+    {
+      "name": "创新药/医药",
+      "heat": 61.4,
+      "count": 26,
+      "cn": 25,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "fda",
+        "创新药",
+        "医保",
+        "医药",
+        "生物医药",
+        "集采"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "10:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【万斯：支持对把工作岗位外迁的企业提高税负】美国副总统万斯在最新采访中表示，希望共和党解决医疗和住房成本高企的问题，但没有给出太多具体方案。当被问及是否支持加税来支撑他的政策时，他表示支持对把工作岗位",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989357.d.html"
+        },
+        {
+          "time": "10:05",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "市场消息：万斯驳斥民主党的“全民医保”提案。",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtyq5483649.d.html"
+        },
+        {
+          "time": "05:43",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+          "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 52.5,
+      "count": 16,
+      "cn": 13,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "defense",
+        "卫星",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "15:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "官员称塞尔维亚国防工业设施爆炸致700人受伤，有人员死亡。",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqk5410998.d.html"
+        },
+        {
+          "time": "14:09",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "塞尔维亚一家国防工厂发生大规模爆炸，造成多人受伤。",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqp4364904.d.html"
+        },
+        {
+          "time": "15:56",
+          "source": "Telegram",
+          "region": "global",
+          "title": "700 injured in blast at Serbia's defense industry plant, official says",
+          "url": "https://t.me/FinancialJuice/153046"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 50.6,
+      "count": 11,
+      "cn": 10,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "EDA",
+        "memory",
+        "制程",
+        "半导体",
+        "存储",
+        "芯片"
+      ],
+      "stocks": [
+        "东芯股份",
+        "中信证券",
+        "中科蓝讯",
+        "乐鑫科技",
+        "兆易创新",
+        "炬芯科技"
+      ],
+      "reps": [
+        {
+          "time": "15:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华为徐直军：明后年华为终端可能遇到暂时困难】华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqk5381148.d.html"
+        },
+        {
+          "time": "15:05",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "华为徐直军：明后年华为终端可能遇到暂时困难",
+          "url": "https://finance.eastmoney.com/a/202612123954211566.html"
+        },
+        {
+          "time": "15:07",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
+          "url": "https://seekingalpha.com/article/4977312-netapp-memory-prices-are-doing-much-of-the-heavy-lifting?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 48.8,
+      "count": 11,
+      "cn": 11,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "保险",
+        "公募",
+        "平准基金",
+        "投行"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "14:58",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【印度国家农业和农村发展银行签署2亿美元贷款协议】一份声明称，印度国家农业和农村发展银行与亚洲基础设施投资银行签署2亿美元贷款协议，用于支持气候减缓及低碳基础设施相关投资。亚投行提供的资金预计将占每一",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqf2899159.d.html"
+        },
+        {
+          "time": "11:31",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "吴晓求：长线资金考核不能过于市场化 建议把考核周期拉长",
+          "url": "https://finance.eastmoney.com/a/202612123954189410.html"
+        }
+      ]
+    },
+    {
+      "name": "并购重组",
+      "heat": 46.0,
+      "count": 8,
+      "cn": 4,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "merger",
+        "takeover",
+        "并购",
+        "收购",
+        "重组"
+      ],
+      "stocks": [
+        "深圳瑞捷"
+      ],
+      "reps": [
+        {
+          "time": "12:48",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【软银已出售数据中心初创企业SkyVault】知情人士透露，软银在对一家数据中心企业SkyVault完成收购后，很快将其转手。知情人士称，孙正义从好友、英伟达首席执行官黄仁勋口中听闻SkyVault的",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvyhi2960893.d.html"
+        },
+        {
+          "time": "13:03",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "深圳瑞捷拟收购升达康 穿越北美AI资本开支周期的确定性逻辑",
+          "url": "http://news.10jqka.com.cn/20261212/c682819717.shtml"
+        },
+        {
+          "time": "11:35",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+          "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 44.7,
+      "count": 8,
+      "cn": 3,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "earnings",
+        "营收",
+        "财报"
+      ],
+      "stocks": [
+        "中信证券"
+      ],
+      "reps": [
+        {
+          "time": "10:13",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【中信证券：对于美股科技股持谨慎的观点】中信证券对于美股科技股持谨慎的观点。黄仁勋2026年11月12日离任、11月23日回归以及12月份的听证会标志美股科技股的定价逻辑由产业基本面转向“产业发展＋国",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtyt4502600.d.html"
+        },
+        {
+          "time": "10:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华为今年营收有望首次突破万亿元，昇腾发货量已超百万】12月12日，据来自华为官方“心声社区”的信息显示，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989285.d.html"
+        },
+        {
+          "time": "09:12",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "3 Founder Led Stocks With Earnings Growth Up To 38%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-011234788.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 44.2,
+      "count": 14,
+      "cn": 14,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "以旧换新",
+        "旅游",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "15:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华为徐直军：明后年华为终端可能遇到暂时困难】华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqk5381148.d.html"
+        },
+        {
+          "time": "14:44",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【媒体：2027国补还在，但有新变化】2027年的以旧换新，有新变化。中央经济工作会议提出“优化消费品以旧换新政策”。外界普遍认为，这意味着2027年“国补”将延续。不过，“优化”二字背后藏着重要变化",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcweqf2891174.d.html"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "中信证券",
+      "count": 10,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "业绩/财报"
+      ]
+    },
+    {
+      "name": "中国铁建",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "航天工程",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中国能建",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "翱捷科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "中科蓝讯",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "乐鑫科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "芯原股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "兆易创新",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "东芯股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "*ST岭南",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "广州港",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中国银河",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "中国建筑",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "万里扬",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    }
+  ],
+  "cross": [],
+  "gainers": [
+    {
+      "name": "N邦泽",
+      "code": "920113",
+      "pct": 35.517
+    },
+    {
+      "name": "康力源",
+      "code": "301287",
+      "pct": 20.005
+    },
+    {
+      "name": "艾为电子",
+      "code": "688798",
+      "pct": 20.0
+    },
+    {
+      "name": "天山生物",
+      "code": "300313",
+      "pct": 20.0
+    },
+    {
+      "name": "*ST开元",
+      "code": "300338",
+      "pct": 20.0
+    },
+    {
+      "name": "每日互动",
+      "code": "300766",
+      "pct": 20.0
+    },
+    {
+      "name": "开润股份",
+      "code": "300577",
+      "pct": 15.527
+    },
+    {
+      "name": "浙江恒威",
+      "code": "301222",
+      "pct": 14.367
+    },
+    {
+      "name": "华宝股份",
+      "code": "300741",
+      "pct": 11.954
+    },
+    {
+      "name": "欧圣电气",
+      "code": "301187",
+      "pct": 11.859
+    }
+  ],
+  "hot": [
+    {
+      "title": "国家医保局：已追回医保基金312亿",
+      "heat": 0.98
+    },
+    {
+      "title": "定调2027 中国经济这样干",
+      "heat": 0.8
+    }
+  ],
+  "overseas": [
+    {
+      "time": "15:56",
+      "text": "700 injured in blast at Serbia's defense industry plant, official says",
+      "url": "https://t.me/FinancialJuice/153046"
+    },
+    {
+      "time": "15:56",
+      "text": "Deaths reported in explosion at Serbia's defense industry facility, official says",
+      "url": "https://t.me/FinancialJuice/153047"
+    },
+    {
+      "time": "13:08",
+      "text": "USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Se",
+      "url": "https://t.me/FinancialJuice/153045"
+    },
+    {
+      "time": "12:58",
+      "text": "USTR on Mexico: to propose responsive measures in investigation at later date",
+      "url": "https://t.me/FinancialJuice/153044"
+    },
+    {
+      "time": "12:58",
+      "text": "USTR: releasing detailed report on Mexico's acts, policies, practices contributing to structural excess capaci",
+      "url": "https://t.me/FinancialJuice/153043"
+    },
+    {
+      "time": "12:57",
+      "text": "USTR makes rulings in Section 301 probe of Mexico on structural overcapacity and manufacturing output",
+      "url": "https://t.me/FinancialJuice/153042"
+    },
+    {
+      "time": "11:01",
+      "text": "Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western ",
+      "url": "https://t.me/FinancialJuice/153041"
+    },
+    {
+      "time": "09:56",
+      "text": "US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into",
+      "url": "https://t.me/FinancialJuice/153040"
+    },
+    {
+      "time": "09:50",
+      "text": "US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues",
+      "url": "https://t.me/FinancialJuice/153039"
+    },
+    {
+      "time": "08:52",
+      "text": "IMF: Pakistan allowed to draw around $1 billion and $205 million",
+      "url": "https://t.me/FinancialJuice/153038"
+    },
+    {
+      "time": "08:37",
+      "text": "US judge halts Trump administration rule ending housing aid for families with mixed immigration status",
+      "url": "https://t.me/FinancialJuice/153037"
+    },
+    {
+      "time": "08:32",
+      "text": "OpenAI won't disclose hardware device in 2026 as planned: Fortune",
+      "url": "https://t.me/FinancialJuice/153036"
+    },
+    {
+      "time": "08:27",
+      "text": "UKMTO: all crew reported safe and accounted for, no environmental impact reported",
+      "url": "https://t.me/FinancialJuice/153035"
+    },
+    {
+      "time": "08:27",
+      "text": "Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz",
+      "url": "https://t.me/FinancialJuice/153034"
+    },
+    {
+      "time": "08:26",
+      "text": "UKMTO: received delayed report of incident 15nm northeast of Khasab, Oman",
+      "url": "https://t.me/FinancialJuice/153033"
+    },
+    {
+      "time": "08:11",
+      "text": "❗ OpenAI trails Q4 business product revenue goal by 42% - WSJ",
+      "url": "https://t.me/FinancialJuice/153031"
+    },
+    {
+      "time": "07:06",
+      "text": "IMF: arrangement permits Egypt authorities to access roughly $2.3 billion",
+      "url": "https://t.me/FinancialJuice/153030"
+    },
+    {
+      "time": "07:05",
+      "text": "IMF: board finalizes select evaluations for Egypt",
+      "url": "https://t.me/FinancialJuice/153029"
+    }
+  ]
+}

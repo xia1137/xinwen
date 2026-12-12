@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12 20:07",
+  "generated_at": "2026-12-12 20:08",
   "raw_items": 490,
   "unique_items": 468,
-  "elapsed_sec": 0.7,
+  "elapsed_sec": 15.5,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,27 +15,27 @@
   "themes": [
     {
       "name": "AI算力/光模块",
-      "heat": 67.3,
-      "count": 24,
+      "heat": 67.0,
+      "count": 23,
       "cn": 15,
-      "overseas": 9,
+      "overseas": 8,
       "resonance": true,
       "cross": 5,
       "keywords": [
         "CPO",
         "anthropic",
-        "data center",
         "nvidia",
         "openai",
-        "光模块"
+        "光模块",
+        "数据中心"
       ],
       "stocks": [
-        "三环集团",
-        "世运电路",
         "中国建筑",
-        "奥比中光",
-        "拓荆科技",
-        "沪电股份"
+        "华峰测控",
+        "永鼎股份",
+        "沪电股份",
+        "生益电子",
+        "耐普矿机"
       ],
       "reps": [
         {
@@ -53,11 +53,11 @@
           "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2890006.d.html"
         },
         {
-          "time": "18:54",
+          "time": "19:20",
           "source": "美股RSS",
           "region": "global",
-          "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
-          "url": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/?.tsrc=rss"
+          "title": "Harsh: “Bringing Jensen Back Was a Bad Idea,” per Gil Luria. Nvidia’s Board Owns That Call",
+          "url": "https://www.tikr.com/blog/harsh-bringing-jensen-back-was-a-bad-idea-per-gil-luria-nvidias-board-owns-that-call?ref=yahoofinance&tlnk=yf-261212-999vjxg6&.tsrc=rss"
         }
       ]
     },
@@ -144,19 +144,19 @@
     },
     {
       "name": "宏观/美联储",
-      "heat": 57.7,
-      "count": 18,
+      "heat": 56.8,
+      "count": 17,
       "cn": 15,
-      "overseas": 3,
+      "overseas": 2,
       "resonance": true,
       "cross": 4,
       "keywords": [
-        "fed",
         "inflation",
         "treasury yield",
         "人民币",
         "国债",
-        "汇率"
+        "汇率",
+        "特朗普"
       ],
       "stocks": [],
       "reps": [
@@ -306,12 +306,12 @@
         "芯片"
       ],
       "stocks": [
-        "三环集团",
-        "世运电路",
-        "奥比中光",
+        "华峰测控",
         "屹唐股份",
-        "拓荆科技",
-        "沪电股份"
+        "永鼎股份",
+        "沪电股份",
+        "炬芯科技",
+        "生益电子"
       ],
       "reps": [
         {
@@ -352,12 +352,12 @@
         "投行"
       ],
       "stocks": [
-        "三环集团",
-        "世运电路",
-        "奥比中光",
-        "拓荆科技",
+        "华峰测控",
+        "永鼎股份",
         "沪电股份",
-        "鹏鼎控股"
+        "生益电子",
+        "耐普矿机",
+        "航天环宇"
       ],
       "reps": [
         {
@@ -441,6 +441,24 @@
       ]
     },
     {
+      "name": "航天环宇",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "耐普矿机",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
       "name": "沪电股份",
       "count": 1,
       "pct": null,
@@ -450,7 +468,7 @@
       ]
     },
     {
-      "name": "鹏鼎控股",
+      "name": "生益电子",
       "count": 1,
       "pct": null,
       "themes": [
@@ -459,7 +477,7 @@
       ]
     },
     {
-      "name": "奥比中光",
+      "name": "永鼎股份",
       "count": 1,
       "pct": null,
       "themes": [
@@ -468,25 +486,7 @@
       ]
     },
     {
-      "name": "三环集团",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "世运电路",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "拓荆科技",
+      "name": "华峰测控",
       "count": 1,
       "pct": null,
       "themes": [

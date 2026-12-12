@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12 19:59",
+  "generated_at": "2026-12-12 20:07",
   "raw_items": 490,
-  "unique_items": 466,
-  "elapsed_sec": 0.5,
+  "unique_items": 468,
+  "elapsed_sec": 0.7,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -30,12 +30,12 @@
         "光模块"
       ],
       "stocks": [
+        "三环集团",
         "世运电路",
         "中国建筑",
-        "晶合集成",
-        "杰瑞股份",
-        "沪电股份",
-        "耐普矿机"
+        "奥比中光",
+        "拓荆科技",
+        "沪电股份"
       ],
       "reps": [
         {
@@ -64,8 +64,8 @@
     {
       "name": "创新药/医药",
       "heat": 62.0,
-      "count": 19,
-      "cn": 17,
+      "count": 18,
+      "cn": 16,
       "overseas": 2,
       "resonance": true,
       "cross": 4,
@@ -104,9 +104,9 @@
     },
     {
       "name": "军工/航天",
-      "heat": 59.5,
-      "count": 29,
-      "cn": 23,
+      "heat": 61.5,
+      "count": 30,
+      "cn": 24,
       "overseas": 6,
       "resonance": true,
       "cross": 5,
@@ -144,9 +144,9 @@
     },
     {
       "name": "宏观/美联储",
-      "heat": 59.2,
-      "count": 19,
-      "cn": 16,
+      "heat": 57.7,
+      "count": 18,
+      "cn": 15,
       "overseas": 3,
       "resonance": true,
       "cross": 4,
@@ -185,7 +185,7 @@
     },
     {
       "name": "消费",
-      "heat": 53.4,
+      "heat": 54.8,
       "count": 16,
       "cn": 16,
       "overseas": 0,
@@ -218,8 +218,46 @@
       ]
     },
     {
+      "name": "电力/储能",
+      "heat": 52.8,
+      "count": 13,
+      "cn": 13,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "储能",
+        "特高压",
+        "电价",
+        "电力",
+        "电网"
+      ],
+      "stocks": [
+        "中国建筑",
+        "国仪公司",
+        "国金证券",
+        "建投能源"
+      ],
+      "reps": [
+        {
+          "time": "20:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【西柏坡电力四期工程7号机组通过168小时满负荷试运行】据建投能源消息，12月12日16时，西柏坡电力四期工程7号机组完成168小时满负荷试运行，通过安全、质量、经济、环保全方位考验，正式移交生产运行",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2817760.d.html"
+        },
+        {
+          "time": "19:00",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【聚焦电网行业应用场景 国仪公司发布四款量子电流传感器】12月12日下午，在2026量子科技和产业大会量子精密测量论坛上，国仪公司(688828)集中发布特高压量子电流传感器、量子泄漏电流传感器、三相",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwree5251759.d.html"
+        }
+      ]
+    },
+    {
       "name": "政策/监管",
-      "heat": 50.8,
+      "heat": 50.7,
       "count": 14,
       "cn": 14,
       "overseas": 0,
@@ -253,39 +291,49 @@
       ]
     },
     {
-      "name": "电力/储能",
-      "heat": 49.7,
-      "count": 12,
-      "cn": 12,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 4,
+      "name": "半导体/存储",
+      "heat": 47.6,
+      "count": 8,
+      "cn": 7,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
       "keywords": [
-        "储能",
-        "特高压",
-        "电价",
-        "电力",
-        "电网"
+        "chip",
+        "半导体",
+        "存储",
+        "晶圆",
+        "芯片"
       ],
       "stocks": [
-        "中国建筑",
-        "国仪公司",
-        "国金证券"
+        "三环集团",
+        "世运电路",
+        "奥比中光",
+        "屹唐股份",
+        "拓荆科技",
+        "沪电股份"
       ],
       "reps": [
         {
-          "time": "19:00",
+          "time": "20:00",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【聚焦电网行业应用场景 国仪公司发布四款量子电流传感器】12月12日下午，在2026量子科技和产业大会量子精密测量论坛上，国仪公司(688828)集中发布特高压量子电流传感器、量子泄漏电流传感器、三相",
-          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwree5251759.d.html"
+          "title": "本周大盘主力资金累计净流入-232.46亿元，半导体、汽车零部件板块净流入居前，个股长鑫科技、屹唐股份净流入最多。",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2816142.d.html"
         },
         {
-          "time": "18:17",
+          "time": "19:10",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【海辰储能王鹏程：预计AI数据中心储能方案将于2027年真正进入商业化阶段】第四届海辰储能生态日上，海辰储能联合创始人、总裁王鹏程在接受采访时表示，目前业内围绕AI数据中心（AIDC）的储能解决方案讨",
-          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2890006.d.html"
+          "title": "【不止DeepSeek 多家头部大模型厂商正与昇腾展开合作】12月12日，在2026昇腾开源软件大会期间，针对昇腾与CUDA生态之间的差距，华为昇腾发言人表示，尽管双方芯片架构、集群架构存在天然差异，",
+          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrem5748418.d.html"
+        },
+        {
+          "time": "18:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+          "url": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss"
         }
       ]
     },
@@ -304,12 +352,12 @@
         "投行"
       ],
       "stocks": [
+        "三环集团",
         "世运电路",
-        "晶合集成",
-        "杰瑞股份",
+        "奥比中光",
+        "拓荆科技",
         "沪电股份",
-        "耐普矿机",
-        "航天环宇"
+        "鹏鼎控股"
       ],
       "reps": [
         {
@@ -325,54 +373,6 @@
           "region": "cn",
           "title": "【2026年全国医疗保障工作会议在北京召开】2026年12月12日，全国医疗保障工作会议在北京召开。会议要求，扎实做好2027年医保重点工作，持续为人民健康、经济发展和科技进步注入医保新动能。一要健全",
           "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2846765.d.html"
-        }
-      ]
-    },
-    {
-      "name": "半导体/存储",
-      "heat": 44.6,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "chip",
-        "制程",
-        "半导体",
-        "存储",
-        "晶圆",
-        "芯片"
-      ],
-      "stocks": [
-        "世运电路",
-        "晶合集成",
-        "杰瑞股份",
-        "沪电股份",
-        "炬芯科技",
-        "耐普矿机"
-      ],
-      "reps": [
-        {
-          "time": "19:10",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【不止DeepSeek 多家头部大模型厂商正与昇腾展开合作】12月12日，在2026昇腾开源软件大会期间，针对昇腾与CUDA生态之间的差距，华为昇腾发言人表示，尽管双方芯片架构、集群架构存在天然差异，",
-          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrem5748418.d.html"
-        },
-        {
-          "time": "18:10",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【公募最新调仓路径聚焦CPO、半导体、高端装备三大主线】上市公司陆续发布回购公告，公募四季度以来调仓操作浮现。从现有披露情况来看，公募四季度调仓呈现三条主线：CPO、半导体、高端装备。在CPO上游材料",
-          "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2885283.d.html"
-        },
-        {
-          "time": "18:05",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-          "url": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss"
         }
       ]
     },
@@ -441,43 +441,34 @@
       ]
     },
     {
-      "name": "耐普矿机",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "杰瑞股份",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "航天环宇",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "晶合集成",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
       "name": "沪电股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "鹏鼎控股",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "奥比中光",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "三环集团",
       "count": 1,
       "pct": null,
       "themes": [
@@ -495,10 +486,43 @@
       ]
     },
     {
+      "name": "拓荆科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
       "name": "中国铁建",
       "count": 2,
       "pct": null,
       "themes": []
+    },
+    {
+      "name": "建投能源",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "电力/储能"
+      ]
+    },
+    {
+      "name": "屹唐股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "长鑫科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
     },
     {
       "name": "国仪公司",
@@ -514,28 +538,6 @@
       "count": 1,
       "pct": null,
       "themes": []
-    },
-    {
-      "name": "天玛智控",
-      "count": 1,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "民生银行",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "银行/利率"
-      ]
-    },
-    {
-      "name": "老百姓",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "消费"
-      ]
     }
   ],
   "cross": [
@@ -604,13 +606,14 @@
     {
       "title": "定调2027 中国经济这样干",
       "heat": 0.83
-    },
-    {
-      "title": "国家医保局：已追回医保基金312亿",
-      "heat": 0.01
     }
   ],
   "overseas": [
+    {
+      "time": "19:59",
+      "text": "14 Chinese citizens hospitalized after blast at Serbian ammunition plant: Chinese state media",
+      "url": "https://t.me/FinancialJuice/153053"
+    },
     {
       "time": "19:35",
       "text": "Germany's SPD party nominates eastern state premier Manuela Schwesig to co-lead party, SPD spokesperson says -",
@@ -695,11 +698,6 @@
       "time": "08:32",
       "text": "OpenAI won't disclose hardware device in 2026 as planned: Fortune",
       "url": "https://t.me/FinancialJuice/153036"
-    },
-    {
-      "time": "08:27",
-      "text": "UKMTO: all crew reported safe and accounted for, no environmental impact reported",
-      "url": "https://t.me/FinancialJuice/153035"
     }
   ]
 }

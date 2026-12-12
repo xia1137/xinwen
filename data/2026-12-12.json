@@ -2,7 +2,7 @@
   "generated_at": "2026-12-12 20:08",
   "raw_items": 490,
   "unique_items": 468,
-  "elapsed_sec": 15.5,
+  "elapsed_sec": 0.8,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,26 +15,26 @@
   "themes": [
     {
       "name": "AI算力/光模块",
-      "heat": 67.0,
-      "count": 23,
+      "heat": 67.3,
+      "count": 24,
       "cn": 15,
-      "overseas": 8,
+      "overseas": 9,
       "resonance": true,
       "cross": 5,
       "keywords": [
         "CPO",
         "anthropic",
+        "data center",
         "nvidia",
         "openai",
-        "光模块",
-        "数据中心"
+        "光模块"
       ],
       "stocks": [
+        "三环集团",
+        "世运电路",
         "中国建筑",
-        "华峰测控",
-        "永鼎股份",
         "沪电股份",
-        "生益电子",
+        "精测电子",
         "耐普矿机"
       ],
       "reps": [
@@ -53,11 +53,11 @@
           "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2890006.d.html"
         },
         {
-          "time": "19:20",
+          "time": "18:54",
           "source": "美股RSS",
           "region": "global",
-          "title": "Harsh: “Bringing Jensen Back Was a Bad Idea,” per Gil Luria. Nvidia’s Board Owns That Call",
-          "url": "https://www.tikr.com/blog/harsh-bringing-jensen-back-was-a-bad-idea-per-gil-luria-nvidias-board-owns-that-call?ref=yahoofinance&tlnk=yf-261212-999vjxg6&.tsrc=rss"
+          "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
+          "url": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/?.tsrc=rss"
         }
       ]
     },
@@ -104,7 +104,7 @@
     },
     {
       "name": "军工/航天",
-      "heat": 61.5,
+      "heat": 61.2,
       "count": 30,
       "cn": 24,
       "overseas": 6,
@@ -134,29 +134,29 @@
           "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2810802.d.html"
         },
         {
-          "time": "18:08",
-          "source": "美股RSS",
+          "time": "15:56",
+          "source": "Telegram",
           "region": "global",
-          "title": "Around 700 injured, others killed in Serbian defense facility blast",
-          "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html"
+          "title": "700 injured in blast at Serbia's defense industry plant, official says",
+          "url": "https://t.me/FinancialJuice/153046"
         }
       ]
     },
     {
       "name": "宏观/美联储",
-      "heat": 56.8,
-      "count": 17,
+      "heat": 57.7,
+      "count": 18,
       "cn": 15,
-      "overseas": 2,
+      "overseas": 3,
       "resonance": true,
       "cross": 4,
       "keywords": [
+        "fed",
         "inflation",
         "treasury yield",
         "人民币",
         "国债",
-        "汇率",
-        "特朗普"
+        "汇率"
       ],
       "stocks": [],
       "reps": [
@@ -306,12 +306,12 @@
         "芯片"
       ],
       "stocks": [
-        "华峰测控",
+        "三环集团",
+        "世运电路",
         "屹唐股份",
-        "永鼎股份",
         "沪电股份",
         "炬芯科技",
-        "生益电子"
+        "精测电子"
       ],
       "reps": [
         {
@@ -352,10 +352,10 @@
         "投行"
       ],
       "stocks": [
-        "华峰测控",
-        "永鼎股份",
+        "三环集团",
+        "世运电路",
         "沪电股份",
-        "生益电子",
+        "精测电子",
         "耐普矿机",
         "航天环宇"
       ],
@@ -441,24 +441,6 @@
       ]
     },
     {
-      "name": "航天环宇",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
-      "name": "耐普矿机",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "人形机器人"
-      ]
-    },
-    {
       "name": "沪电股份",
       "count": 1,
       "pct": null,
@@ -468,7 +450,7 @@
       ]
     },
     {
-      "name": "生益电子",
+      "name": "航天环宇",
       "count": 1,
       "pct": null,
       "themes": [
@@ -477,7 +459,7 @@
       ]
     },
     {
-      "name": "永鼎股份",
+      "name": "世运电路",
       "count": 1,
       "pct": null,
       "themes": [
@@ -486,7 +468,25 @@
       ]
     },
     {
-      "name": "华峰测控",
+      "name": "三环集团",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "精测电子",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "耐普矿机",
       "count": 1,
       "pct": null,
       "themes": [

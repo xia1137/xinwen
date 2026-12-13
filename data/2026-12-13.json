@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13 14:09",
+  "generated_at": "2026-12-14 07:00",
   "raw_items": 489,
-  "unique_items": 476,
-  "elapsed_sec": 7.9,
+  "unique_items": 485,
+  "elapsed_sec": 11.2,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,485 +15,519 @@
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 74.1,
-      "count": 37,
-      "cn": 33,
-      "overseas": 4,
+      "heat": 81.3,
+      "count": 50,
+      "cn": 43,
+      "overseas": 7,
       "resonance": true,
-      "cross": 4,
+      "cross": 6,
       "keywords": [
         "fed",
         "inflation",
+        "rate hike",
         "人民币",
         "国债",
-        "汇率",
-        "特朗普"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "13:04",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【多国领导人婉拒入住特朗普度假村】当地时间12月12日，据美国政治新闻网（Politico）报道，美国总统特朗普邀请各国领导人在G20峰会期间下榻其位于迈阿密以西的特朗普国家多拉尔度假村，但并非所有人",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2234816.d.html"
-        },
-        {
-          "time": "13:03",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【法官叫停特朗普对华盛顿一高尔夫球场的翻新计划】一名联邦地区法院法官周六下达初步禁令，叫停总统唐纳德・特朗普对华盛顿一处历史公共高尔夫球场的翻新计划。这是特朗普改造首都构想遭遇的又一次法律挫折。美国地",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5190239.d.html"
-        },
-        {
-          "time": "12:10",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Plunging Energy Prices Tame Inflation",
-          "url": "https://seekingalpha.com/article/4977420-plunging-energy-prices-tame-inflation?source=feed_all_articles"
-        }
-      ]
-    },
-    {
-      "name": "AI算力/光模块",
-      "heat": 61.9,
-      "count": 20,
-      "cn": 12,
-      "overseas": 8,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "anthropic",
-        "nvidia",
-        "openai",
-        "光模块",
-        "数据中心",
-        "算力"
+        "汇率"
       ],
       "stocks": [
-        "中国电信",
-        "宇树科技",
-        "迈信林",
-        "金科股份"
+        "博迈科",
+        "国盛证券"
       ],
       "reps": [
         {
-          "time": "13:46",
+          "time": "06:57",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国总统特朗普已启程前往迈阿密，他将在多拉度假村主办本周的G20峰会。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1711399.d.html"
+        },
+        {
+          "time": "05:02",
           "source": "东财快讯",
           "region": "cn",
-          "title": "OpenAI连发12篇数学研究手稿 涉及黎曼猜想新证法、abc猜想等",
-          "url": "https://finance.eastmoney.com/a/202612133954303838.html"
+          "title": "美联储紧缩预期“悬顶” 黄金仍存下行风险",
+          "url": "https://finance.eastmoney.com/a/202612143954407436.html"
         },
         {
-          "time": "11:54",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【“木头姐”再卖英伟达】在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycft5285957.d.html"
-        },
-        {
-          "time": "10:03",
+          "time": "06:07",
           "source": "美股RSS",
           "region": "global",
-          "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
-          "url": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "name": "消费",
-      "heat": 60.5,
-      "count": 26,
-      "cn": 26,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "以旧换新",
-        "免税",
-        "家电",
-        "旅游",
-        "消费",
-        "白酒"
-      ],
-      "stocks": [
-        "宇树科技",
-        "张家界"
-      ],
-      "reps": [
-        {
-          "time": "14:08",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【测测任永亮谈为什么做机器人：提高和用户交互的频率，应对老龄化和少子化趋势】2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。心言集团（测",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5219885.d.html"
-        },
-        {
-          "time": "14:08",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【李光斗：AI时代是做品牌最好的时候】2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。著名品牌战略专家、央视品牌顾问中国十大经济年度人物",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5219622.d.html"
+          "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
+          "url": "https://247wallst.com/investing/2026/12/13/chamath-palihapitiya-warns-mortgage-rates-could-hit-9-if-the-fed-keeps-raising-rates/?.tsrc=rss"
         }
       ]
     },
     {
       "name": "军工/航天",
-      "heat": 59.5,
-      "count": 23,
-      "cn": 22,
-      "overseas": 1,
+      "heat": 61.3,
+      "count": 32,
+      "cn": 29,
+      "overseas": 3,
       "resonance": true,
-      "cross": 4,
+      "cross": 5,
       "keywords": [
         "defense",
         "军工",
+        "商业航天",
         "国防",
         "导弹",
         "无人机"
       ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【乌无人机袭击俄沃罗涅日合成橡胶厂引发大火】乌克兰无人机袭击引发俄罗斯沃罗涅日地区沃罗涅日合成橡胶厂大火，该厂是俄罗斯主要合成橡胶生产商之一。乌克兰方面消息称，这家工厂产品属于军民两用，包括军用车辆轮",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqx4783385.d.html"
+        },
+        {
+          "time": "06:12",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【联合国秘书长就塞尔维亚军工厂爆炸事故发表声明】当地时间12月13日，联合国秘书长古特雷斯通过发言人迪雅里克就塞尔维亚军工厂爆炸事件发表声明。古特雷斯向遇难者家属以及塞尔维亚人民和政府致以深切慰问，祝",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqv3194990.d.html"
+        },
+        {
+          "time": "00:03",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+          "url": "https://t.me/FinancialJuice/153097"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 57.6,
+      "count": 12,
+      "cn": 10,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "retail sales",
+        "家电",
+        "旅游",
+        "消费",
+        "白酒",
+        "零售"
+      ],
       "stocks": [
-        "太阳能"
+        "中信建投",
+        "贵州茅台",
+        "连云港"
       ],
       "reps": [
         {
-          "time": "13:46",
+          "time": "06:12",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【6000余个国内外优新品种亮相广东种业博览会】第二十五届广东种业博览会和广东省现代农机装备展示对接活动12日在广州开幕，集中示范展示6000余个国内外优新品种及配套绿色高效栽培技术模式。本届广东种博",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2254536.d.html"
+          "title": "巴林外交大臣：伊朗对商船的袭击不断升级，推高了航运和保险成本，影响到欧洲和波斯湾国家的消费者。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqx4780183.d.html"
         },
         {
-          "time": "13:13",
-          "source": "新浪7×24",
+          "time": "05:06",
+          "source": "同花顺要闻",
           "region": "cn",
-          "title": "【沙特主导联军称拦截并摧毁一架无人机】当地时间12月13日早间，沙特阿拉伯主导的多国联军发言人马利基发表声明称，防空部队拦截并摧毁了也门胡塞武装向沙特利雅得地区发射的一架无人机。（央视）",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2238277.d.html"
+          "title": "烟火气里显活力 金融服务畅通链路促消费",
+          "url": "http://news.10jqka.com.cn/20261214/c682825260.shtml"
         },
         {
-          "time": "21:31",
+          "time": "05:45",
           "source": "Telegram",
           "region": "global",
-          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
-          "url": "https://t.me/BusinessInsider/1006"
+          "title": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+          "url": "https://t.me/FinancialJuice/153107"
         }
       ]
     },
     {
       "name": "政策/监管",
-      "heat": 56.2,
-      "count": 14,
-      "cn": 14,
+      "heat": 56.6,
+      "count": 16,
+      "cn": 16,
       "overseas": 0,
       "resonance": false,
-      "cross": 3,
+      "cross": 2,
       "keywords": [
         "IPO",
         "中央经济工作会议",
-        "国常会",
         "政治局",
         "监管",
+        "证监会",
         "退市"
       ],
       "stocks": [
-        "中国电信",
-        "张家界",
-        "晶华微"
+        "*ST瑞茂",
+        "冀中能源",
+        "国泰海通"
       ],
       "reps": [
         {
-          "time": "12:16",
+          "time": "04:14",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【自然资源部党组召开会议 深入学习习近平总书记关于自然资源工作重要论述 传达学习中央经济工作会议精神 研究贯彻落实工作】会议强调，习近平总书记在中央经济工作会议上的重要讲话，全面总结2026年经济工作",
-          "url": "https://finance.sina.com.cn/7x24/"
+          "title": "【日本最高金融监管机构将启用“AI检查员”】日本金融厅将把人工智能全面应用于对金融机构的检查与监管工作，旨在改革人力密集型业务流程，更高效地利用该机构有限的人力资源。该技术预计助力对金融机构与金融市场",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczrhr1912443.d.html"
         },
         {
-          "time": "14:00",
+          "time": "04:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "日本最高金融监管机构将启用“AI检查员”。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczrhz4865678.d.html"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 55.4,
+      "count": 14,
+      "cn": 7,
+      "overseas": 7,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "anthropic",
+        "nvidia",
+        "openai",
+        "数据中心",
+        "算力",
+        "英伟达"
+      ],
+      "stocks": [
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "06:20",
           "source": "东财快讯",
           "region": "cn",
-          "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
-          "url": "https://finance.eastmoney.com/a/202612133954304639.html"
+          "title": "“算力金属”价格涨跌不一 多因素影响未来走势",
+          "url": "https://finance.eastmoney.com/a/202612143954407578.html"
+        },
+        {
+          "time": "06:30",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+          "url": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/?.tsrc=rss"
+        },
+        {
+          "time": "00:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【民主党众议员将索取鲁比奥有关黄仁勋的机密备忘录 必要时将发传票】美国民主党众议员Jim Himes表示，他将要求获取国务卿鲁比奥此前传阅的一份机密情报备忘录，该备忘录曾就英伟达首席执行官黄仁勋发出警",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczkzc4899406.d.html"
         }
       ]
     },
     {
       "name": "券商/非银",
-      "heat": 50.8,
-      "count": 9,
-      "cn": 9,
-      "overseas": 0,
-      "resonance": false,
+      "heat": 54.8,
+      "count": 15,
+      "cn": 13,
+      "overseas": 2,
+      "resonance": true,
       "cross": 3,
       "keywords": [
         "ETF",
         "两融",
         "保险",
-        "券商",
-        "平准基金",
-        "投行"
+        "公募",
+        "券商"
       ],
       "stocks": [
+        "中信建投",
         "中信证券",
-        "兴业银行",
-        "海量数据"
+        "中国银河",
+        "华电能源",
+        "国信证券",
+        "大唐电信"
       ],
       "reps": [
         {
-          "time": "13:46",
+          "time": "06:12",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【马斯克：手动驾驶燃油车就像骑马时用翻盖手机】有博主表示，“大多数人都不知道即将发生什么，而且来得很快。Cybercab将让拥有私家车这件事显得很不划算。无需车贷，不用保险，不用加油，不用找车位，无需",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2254310.d.html"
+          "title": "巴林外交大臣：伊朗对商船的袭击不断升级，推高了航运和保险成本，影响到欧洲和波斯湾国家的消费者。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqx4780183.d.html"
         },
         {
-          "time": "14:00",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
-          "url": "https://finance.eastmoney.com/a/202612133954304639.html"
-        }
-      ]
-    },
-    {
-      "name": "固态电池",
-      "heat": 47.7,
-      "count": 6,
-      "cn": 6,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "锂电"
-      ],
-      "stocks": [
-        "中国铁建",
-        "亿纬锂能"
-      ],
-      "reps": [
-        {
-          "time": "12:40",
+          "time": "04:46",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【中国铁建电池包批量下线 年产能200万千瓦时】据中国铁建消息，12月11日，中铁二十局苏州绿兴动力有限公司生产车间内，江苏首条年产百万千瓦时级多元复合锂智能产线电池包产能持续提升，140个多元复合锂",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2223153.d.html"
+          "title": "【风水轮流转 多只消费基金下半年涨超20%】Wind数据显示，今年下半年以来，食品饮料（申万）指数收益率为21.26%，在全部31个申万一级行业中排名第一，甚至小幅领先银行（申万）指数。此前，白酒指数",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqp1793459.d.html"
         },
         {
-          "time": "12:19",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【亿纬锂能与千航锂电达成战略合作】12月13日，据亿纬锂能消息，亿纬锂能与安徽千航新能源科技股份有限公司于近日在惠州正式签署战略合作协议，双方将聚焦工业工程、商用车领域，开展1GWh动力电芯深度合作。",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycfi2343780.d.html"
-        }
-      ]
-    },
-    {
-      "name": "人形机器人",
-      "heat": 47.6,
-      "count": 11,
-      "cn": 11,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "具身智能",
-        "宇树",
-        "机器人"
-      ],
-      "stocks": [
-        "中国铁建",
-        "宇树科技",
-        "海康威视"
-      ],
-      "reps": [
-        {
-          "time": "14:08",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【测测任永亮谈为什么做机器人：提高和用户交互的频率，应对老龄化和少子化趋势】2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。心言集团（测",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5219885.d.html"
-        },
-        {
-          "time": "13:46",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【6000余个国内外优新品种亮相广东种业博览会】第二十五届广东种业博览会和广东省现代农机装备展示对接活动12日在广州开幕，集中示范展示6000余个国内外优新品种及配套绿色高效栽培技术模式。本届广东种博",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2254536.d.html"
-        }
-      ]
-    },
-    {
-      "name": "业绩/财报",
-      "heat": 44.7,
-      "count": 10,
-      "cn": 5,
-      "overseas": 5,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "earnings",
-        "净利润",
-        "营收",
-        "财报"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "13:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【三星与SK海力士的全球HBM市场份额差距进一步缩小】数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoin",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5205359.d.html"
-        },
-        {
-          "time": "13:34",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【注资60亿元 海南生态软件园重组落地】据海南自贸港生态软件园消息，海南生态软件园投资控股有限公司投资协议签约仪式暨软件园联席会12日在海南省澄迈县政府举行。澄迈县属国资平台与海南生态软件园集团等完成",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipk4651776.d.html"
-        },
-        {
-          "time": "07:08",
+          "time": "04:32",
           "source": "美股RSS",
           "region": "global",
-          "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
-          "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation?source=feed_all_articles"
+          "title": "TCW Core Plus Bond ETF Q3 2026 Commentary",
+          "url": "https://seekingalpha.com/article/4977470-tcw-core-plus-bond-etf-q3-2026-commentary?source=feed_all_articles"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 42.5,
+      "heat": 51.1,
       "count": 10,
       "cn": 9,
       "overseas": 1,
       "resonance": true,
       "cross": 3,
       "keywords": [
-        "HBM",
-        "memory",
-        "制程",
+        "chip",
+        "semiconductor",
         "半导体",
-        "晶圆",
+        "存储",
         "芯片"
       ],
       "stocks": [
-        "新开源"
+        "东微半导"
       ],
       "reps": [
         {
-          "time": "13:56",
-          "source": "新浪7×24",
+          "time": "06:51",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【美银：到2032年台积电亚利桑那五厂将拉动美国2纳米及以下制程产能占比升至15%】美国银行预计，到2032年，台积电在亚利桑那州的五座晶圆厂可能将其在美国的已安装产能提升至每月12万至13万片晶圆，",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5214625.d.html"
+          "title": "新型超导芯片设备能产生相干太赫兹辐射",
+          "url": "https://finance.eastmoney.com/a/202612143954421818.html"
         },
         {
-          "time": "13:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【三星与SK海力士的全球HBM市场份额差距进一步缩小】数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoin",
-          "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5205359.d.html"
-        },
-        {
-          "time": "08:28",
+          "time": "06:10",
           "source": "美股RSS",
           "region": "global",
-          "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-          "url": "https://www.fool.com/investing/2026/12/12/will-micron-be-the-next-memory-stock-to-split-its-shares/?.tsrc=rss"
+          "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+          "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/?.tsrc=rss"
+        },
+        {
+          "time": "04:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "微软就 Azure 存储故障表态：初步分析未发现网络安全事件迹象。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqv3170719.d.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 49.6,
+      "count": 8,
+      "cn": 6,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "copper",
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "黄金"
+      ],
+      "stocks": [
+        "ST中珠"
+      ],
+      "reps": [
+        {
+          "time": "05:27",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "中国地震台网正式测定：12月14日05时13分在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10千米。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqv3180753.d.html"
+        },
+        {
+          "time": "05:31",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "正式测定：甘肃白银市会宁县发生5.8级地震 震源深度10千米",
+          "url": "https://finance.eastmoney.com/a/202612143954414081.html"
+        },
+        {
+          "time": "04:06",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "EPU: Copper Hits Twice, Directly And Through The Sol",
+          "url": "https://seekingalpha.com/article/4977466-epu-copper-hits-twice-directly-and-through-the-sol?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 39.4,
+      "count": 13,
+      "cn": 10,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "crude",
+        "natural gas",
+        "原油",
+        "天然气",
+        "油价",
+        "油气"
+      ],
+      "stocks": [
+        "博迈科"
+      ],
+      "reps": [
+        {
+          "time": "06:55",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "欧洲天然气交易开盘下跌2.9%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwq4065249.d.html"
+        },
+        {
+          "time": "03:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【英国石油旗下公司与阿塞拜疆国家石油公司达成美国天然气开发协议】英国石油表示，旗下BPX Energy与阿塞拜疆国家石油公司（SOCAR）达成美国天然气开发协议。协议标的为BPX Energy持有的北",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczrhr1891669.d.html"
+        },
+        {
+          "time": "22:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Natural Gas Falls on Shifting Weather Forecasts",
+          "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "并购重组",
+      "heat": 38.7,
+      "count": 7,
+      "cn": 4,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "takeover",
+        "收购",
+        "重组"
+      ],
+      "stocks": [
+        "华升股份"
+      ],
+      "reps": [
+        {
+          "time": "04:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "阿斯利康接近达成以每股约130美元收购Rhythm的交易，交易总额可能超过105亿美元。该收购交易可能于本周宣布。",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqx4744002.d.html"
+        },
+        {
+          "time": "03:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【英国石油旗下公司与阿塞拜疆国家石油公司达成美国天然气开发协议】英国石油表示，旗下BPX Energy与阿塞拜疆国家石油公司（SOCAR）达成美国天然气开发协议。协议标的为BPX Energy持有的北",
+          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczrhr1891669.d.html"
+        },
+        {
+          "time": "14:00",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+          "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
         }
       ]
     }
   ],
   "mentioned": [
     {
-      "name": "亿纬锂能",
-      "count": 3,
-      "pct": null,
-      "themes": [
-        "固态电池"
-      ]
-    },
-    {
-      "name": "宏桥控股",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "东方钽业",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "冰轮环境",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "江丰电子",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "铜冠铜箔",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "长川科技",
-      "count": 3,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "中国铁建",
+      "name": "冀中能源",
       "count": 2,
       "pct": null,
       "themes": [
-        "人形机器人",
-        "固态电池"
+        "政策/监管",
+        "风险事件"
       ]
     },
     {
-      "name": "金山办公",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "用友网络",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "中国电信",
+      "name": "中信建投",
       "count": 2,
       "pct": null,
       "themes": [
         "AI算力/光模块",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "金丹科技",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "化工/涨价"
+      ]
+    },
+    {
+      "name": "国泰海通",
+      "count": 1,
+      "pct": null,
+      "themes": [
         "政策/监管"
       ]
     },
     {
-      "name": "连云港",
+      "name": "工商银行",
       "count": 2,
       "pct": null,
       "themes": []
     },
     {
-      "name": "比亚迪",
+      "name": "山西焦煤",
       "count": 1,
       "pct": null,
       "themes": []
     },
     {
-      "name": "中信证券",
+      "name": "贵州茅台",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "消费"
+      ]
+    },
+    {
+      "name": "ST中珠",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "黄金/有色"
+      ]
+    },
+    {
+      "name": "爱尔眼科",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "创新药/医药"
+      ]
+    },
+    {
+      "name": "白云山",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "国盛证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "大唐电信",
       "count": 1,
       "pct": null,
       "themes": [
@@ -501,16 +535,49 @@
       ]
     },
     {
-      "name": "宇树科技",
+      "name": "华电能源",
+      "count": 1,
+      "pct": 5.823,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "安克创新",
       "count": 1,
       "pct": null,
       "themes": [
-        "AI算力/光模块",
-        "人形机器人"
+        "业绩/财报"
+      ]
+    },
+    {
+      "name": "博迈科",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储",
+        "煤炭石油"
       ]
     }
   ],
-  "cross": [],
+  "cross": [
+    {
+      "name": "百洋股份",
+      "code": "002696",
+      "pct": 10.057,
+      "note": "4天3板、2连板“牛股”双双提示风险！什么情况？",
+      "time": "00:16",
+      "source": "东财快讯"
+    },
+    {
+      "name": "冰山冷热",
+      "code": "000530",
+      "pct": 9.983,
+      "note": "4天3板、2连板“牛股”双双提示风险！什么情况？",
+      "time": "00:16",
+      "source": "东财快讯"
+    }
+  ],
   "gainers": [
     {
       "name": "N邦泽",
@@ -565,11 +632,94 @@
   ],
   "hot": [
     {
-      "title": "把准六大问题 抓好明年经济",
+      "title": "多项举措推动经济持续向新向优向好",
       "heat": 2.0
+    },
+    {
+      "title": "特朗普施压降息美联储为何不为所动",
+      "heat": 0.35
+    },
+    {
+      "title": "黄金何时迎来反转",
+      "heat": 0.09
     }
   ],
   "overseas": [
+    {
+      "time": "05:47",
+      "text": "Former Canadian Prime Minister Paul Martin has died: Canadian media reports",
+      "url": "https://t.me/FinancialJuice/153109"
+    },
+    {
+      "time": "05:45",
+      "text": "NZ actual electronic card retail sales decline 3.3% in November from year earlier",
+      "url": "https://t.me/FinancialJuice/153108"
+    },
+    {
+      "time": "05:45",
+      "text": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+      "url": "https://t.me/FinancialJuice/153107"
+    },
+    {
+      "time": "05:20",
+      "text": "Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
+      "url": "https://t.me/FinancialJuice/153106"
+    },
+    {
+      "time": "04:59",
+      "text": "Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach",
+      "url": "https://t.me/FinancialJuice/153105"
+    },
+    {
+      "time": "03:42",
+      "text": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+      "url": "https://t.me/FinancialJuice/153104"
+    },
+    {
+      "time": "03:09",
+      "text": "Microsoft: Azure storage facing disruptions across several regions",
+      "url": "https://t.me/FinancialJuice/153103"
+    },
+    {
+      "time": "01:37",
+      "text": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+      "url": "https://t.me/FinancialJuice/153102"
+    },
+    {
+      "time": "01:35",
+      "text": "Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster",
+      "url": "https://t.me/FinancialJuice/153101"
+    },
+    {
+      "time": "00:28",
+      "text": "Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-stat",
+      "url": "https://t.me/FinancialJuice/153100"
+    },
+    {
+      "time": "00:20",
+      "text": "Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects",
+      "url": "https://t.me/FinancialJuice/153099"
+    },
+    {
+      "time": "00:19",
+      "text": "Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview",
+      "url": "https://t.me/FinancialJuice/153098"
+    },
+    {
+      "time": "00:03",
+      "text": "Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+      "url": "https://t.me/FinancialJuice/153097"
+    },
+    {
+      "time": "22:46",
+      "text": "Redlands Amazon employees launch Teamsters union drive",
+      "url": "https://t.me/FinancialJuice/153096"
+    },
+    {
+      "time": "22:28",
+      "text": "EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election",
+      "url": "https://t.me/FinancialJuice/153095"
+    },
     {
       "time": "06:10",
       "text": "India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030",
@@ -584,81 +734,6 @@
       "time": "06:07",
       "text": "Israel's PM Eisenkot has appointed Ron Prosor as Israel's next ambassador to US - Israel's Channel 14 News",
       "url": "https://t.me/FinancialJuice/153092"
-    },
-    {
-      "time": "05:46",
-      "text": "Tariffs on over 95% of Canada-India trade to be cut or removed: Carney",
-      "url": "https://t.me/FinancialJuice/153091"
-    },
-    {
-      "time": "05:46",
-      "text": "Canada's PM Carney: Canada and India conclude talks on broad free trade deal",
-      "url": "https://t.me/FinancialJuice/153090"
-    },
-    {
-      "time": "04:40",
-      "text": "no immediate Saudi confirmation of Houthi claim",
-      "url": "https://t.me/FinancialJuice/153089"
-    },
-    {
-      "time": "04:39",
-      "text": "Yemen's Houthis: attack on Gasco gas plant supplying Riyadh",
-      "url": "https://t.me/FinancialJuice/153088"
-    },
-    {
-      "time": "04:35",
-      "text": "Yemen's Houthis: Attack on financial hub in Saudi capital Riyadh",
-      "url": "https://t.me/FinancialJuice/153087"
-    },
-    {
-      "time": "04:34",
-      "text": "Yemen's Houthis: attack on Saudi Arabia's Jeddah port",
-      "url": "https://t.me/FinancialJuice/153086"
-    },
-    {
-      "time": "04:33",
-      "text": "Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline",
-      "url": "https://t.me/FinancialJuice/153085"
-    },
-    {
-      "time": "02:19",
-      "text": "Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation",
-      "url": "https://t.me/FinancialJuice/153084"
-    },
-    {
-      "time": "01:30",
-      "text": "Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows",
-      "url": "https://t.me/FinancialJuice/153083"
-    },
-    {
-      "time": "01:15",
-      "text": "US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute cal",
-      "url": "https://t.me/FinancialJuice/153082"
-    },
-    {
-      "time": "01:15",
-      "text": "Trump accuses Zelenskyy of blocking peace talks in tense call - FT",
-      "url": "https://t.me/FinancialJuice/153081"
-    },
-    {
-      "time": "00:38",
-      "text": "Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Frida",
-      "url": "https://t.me/FinancialJuice/153080"
-    },
-    {
-      "time": "00:00",
-      "text": "India permits duty-free raw sugar imports without quantity limits until July 31, 2027: government order",
-      "url": "https://t.me/FinancialJuice/153079"
-    },
-    {
-      "time": "23:59",
-      "text": "Indian importers need to obtain registration certificates for importing raw sugar duty-free: government order",
-      "url": "https://t.me/FinancialJuice/153078"
-    },
-    {
-      "time": "23:56",
-      "text": "India allows duty-free imports of raw sugar without quantity limits: government order",
-      "url": "https://t.me/FinancialJuice/153077"
     }
   ]
 }

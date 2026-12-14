@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 13:59",
-  "raw_items": 488,
-  "unique_items": 468,
-  "elapsed_sec": 26.9,
+  "generated_at": "2026-12-15 07:00",
+  "raw_items": 465,
+  "unique_items": 459,
+  "elapsed_sec": 6.4,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,428 +10,393 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 98
+    "美股RSS": 75
   },
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 76.3,
-      "count": 34,
-      "cn": 28,
-      "overseas": 6,
+      "heat": 91.6,
+      "count": 76,
+      "cn": 74,
+      "overseas": 2,
       "resonance": true,
       "cross": 5,
       "keywords": [
-        "CPI",
         "fed",
-        "inflation",
+        "fomc",
         "人民币",
         "国债",
-        "汇率"
+        "汇率",
+        "特朗普"
       ],
-      "stocks": [
-        "中国中铁"
-      ],
+      "stocks": [],
       "reps": [
         {
-          "time": "13:46",
+          "time": "06:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【国债期货拉升 30年期主力合约涨0.3%】国债期货拉升，30年期主力合约盘中涨0.30%，现报119.880元。10年期涨0.10%，现报110.67元。5年期涨0.06%，现报107.23元。2年",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1660254.d.html"
+          "title": "【12月15日隔夜要闻一览】 1、习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。 2、甲骨文周一盘后公布财报，在截至11月30日的财季，备受关注的云基础设施业务收入同比增长逾一倍，达到100",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevt2679253.d.html"
         },
         {
-          "time": "13:41",
+          "time": "06:51",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【光大期货：鹰派声浪中，黄金再现回调】上周海外超级央行周，伦敦现货黄金周度收跌约 1.7%。美联储加息落地、点阵图上调后续加息预期，随后 CPI 巩固鹰派定价，美元和美债收益率阶段性走强抬升持有贵金属",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh3967435.d.html"
+          "title": "【电解铜产业调研：国内库存处于低位，下游铜加工企业观望态度明显】机构最新数据显示，近期，国内铜库存创年内新低，同时也处于历史低位。受美联储加息等因素影响，金属铜自11月以来价格出现明显回调。多方调研了",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevv4418057.d.html"
         },
         {
-          "time": "11:24",
-          "source": "美股RSS",
+          "time": "05:00",
+          "source": "Telegram",
           "region": "global",
-          "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss"
+          "title": "Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers ",
+          "url": "https://t.me/FinancialJuice/153323"
         }
       ]
     },
     {
       "name": "AI算力/光模块",
-      "heat": 69.5,
-      "count": 24,
-      "cn": 16,
-      "overseas": 8,
+      "heat": 70.3,
+      "count": 41,
+      "cn": 35,
+      "overseas": 6,
       "resonance": true,
-      "cross": 4,
+      "cross": 3,
       "keywords": [
-        "AI服务器",
         "GPU",
         "anthropic",
-        "hyperscaler",
+        "data center",
         "nvidia",
-        "openai"
+        "openai",
+        "数据中心"
       ],
       "stocks": [
-        "中国长城",
-        "国泰海通",
-        "天奥电子",
-        "有研硅"
+        "祥鑫科技",
+        "科创新源",
+        "科森科技",
+        "远东股份",
+        "金富科技",
+        "领益智造"
       ],
       "reps": [
         {
-          "time": "13:36",
+          "time": "06:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【投行密集看多碰撞解禁期与安全争议 Anthropic夜盘承压回调】随着上市后静默期结束，华尔街投行正密集启动对人工智能巨头 Anthropic PBC的覆盖研究。BMO 资本市场首次覆盖 Anthr",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1652762.d.html"
+          "title": "【12月15日隔夜要闻一览】 1、习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。 2、甲骨文周一盘后公布财报，在截至11月30日的财季，备受关注的云基础设施业务收入同比增长逾一倍，达到100",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevt2679253.d.html"
         },
         {
-          "time": "13:12",
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "BMO资本市场首次覆盖Anthropic PBC A类股，给出“跑赢大市”评级，目标价定为150美元。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannk4081833.d.html"
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 09:30 中国11月70个大中城市商品住宅销售价格； ② 10:00 中国1至11月社会消费品零售总额、规模以上工业增加值、城镇固定资产投资、全国房",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2124444.d.html"
         },
         {
-          "time": "13:46",
+          "time": "06:44",
           "source": "美股RSS",
           "region": "global",
-          "title": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia",
-          "url": "https://www.tikr.com/blog/about-a-70-increase-in-hyperscaler-capex-means-1-6-trillion-per-morgan-stanley-thats-still-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-fc99qxjm&.tsrc=rss"
+          "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 68.3,
-      "count": 21,
-      "cn": 19,
-      "overseas": 2,
+      "heat": 56.8,
+      "count": 13,
+      "cn": 10,
+      "overseas": 3,
       "resonance": true,
       "cross": 3,
       "keywords": [
         "chip",
         "memory",
-        "制程",
-        "功率器件",
+        "semiconductor",
+        "光刻",
         "半导体",
-        "存储"
-      ],
-      "stocks": [
-        "国投智能",
-        "天奥电子",
-        "有研硅",
-        "蓝箭电子",
-        "行云科技",
-        "领益智造"
-      ],
-      "reps": [
-        {
-          "time": "13:50",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【行云科技在横琴成立科技公司，含集成电路芯片业务】企查查APP显示，近日，广东横琴行云华腾科技有限公司成立，法定代表人为刘桐，注册资本为1000万元，经营范围包含：集成电路芯片及产品销售；数据处理和存",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1663626.d.html"
-        },
-        {
-          "time": "13:47",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【三星和首尔大学联合突破铁电存储技术，两项成果入选IEDM 2026】由三星综合技术院和首尔大学工学院电气与信息工程系崔宇英教授及其团队合作完成的两篇关于铁电存储器的研究论文已被全球半导体技术会议“I",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh3971811.d.html"
-        },
-        {
-          "time": "13:46",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-          "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
-        }
-      ]
-    },
-    {
-      "name": "人形机器人",
-      "heat": 63.6,
-      "count": 17,
-      "cn": 17,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "丝杠",
-        "机器人",
-        "灵巧手"
-      ],
-      "stocks": [
-        "五洲新春",
-        "双汇发展",
-        "国投智能",
-        "国泰海通",
-        "天奥电子",
-        "神开股份"
-      ],
-      "reps": [
-        {
-          "time": "13:31",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【多家跨界车企退出造车】12月14日，两则标志性消息同日落地：法拉第未来（下称“FF公司”）宣布计划整体出售整车业务及相关资产，正式退出整车制造；恒大汽车（00708）上市地位于当日上午9时起被港交所",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1780138.d.html"
-        },
-        {
-          "time": "13:27",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【松延动力推出全新仿生机器人产品X-Head 1全身版】12月14日，松延动力推出全新仿生机器人产品X-Head 1全身版，并发布基于该产品打造的IP形象“默渊”。全新设计的骨架兼顾灵活性与稳定性，支",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannp3104610.d.html"
-        }
-      ]
-    },
-    {
-      "name": "出海/关税",
-      "heat": 56.0,
-      "count": 13,
-      "cn": 11,
-      "overseas": 2,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "sanctions",
-        "tariff",
-        "关税",
-        "出口",
-        "出海"
+        "芯片"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "13:37",
+          "time": "06:16",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "美国和越南定于周一签署一项贸易协议。根据该协议，越南将取消对美国工业品及几乎所有农产品的关税。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1653126.d.html"
+          "title": "【A股核心指数“含科量”跃升 重塑被动资金配置版图】2026年，A股核心指数完成年中与年末两次定期调样，沪深300、上证50、科创50等旗舰指数同步吐故纳新，半导体、光通信、算力硬件等新质生产力领域龙",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2100818.d.html"
         },
         {
-          "time": "13:26",
+          "time": "06:15",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【浙江宁波年内外贸出口首次突破万亿元】据宁波海关统计，今年1-11月，浙江省宁波市进出口1.48万亿元，比去年同期增长11.5%。其中，出口1.02万亿元，增长14.1%，年内出口首次突破万亿元大关，",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1777038.d.html"
+          "title": "【A股风险偏好有望逐步修复 机构建议保持均衡配置】12月14日，A股市场震荡，上证指数、深证成指、创业板指均小幅上涨。A股市场超3700只股票上涨，逾50只股票涨停，新能源整车、火电、特高压等板块表现",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevy7526096.d.html"
         },
         {
-          "time": "01:20",
+          "time": "06:05",
           "source": "美股RSS",
           "region": "global",
-          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
-          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+          "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+          "url": "https://www.fool.com/investing/2026/12/14/taiwan-semiconductor-manufacturing-vs-asml-which-ai-stock-will-outperform-in-2027/?.tsrc=rss"
         }
       ]
     },
     {
-      "name": "券商/非银",
-      "heat": 55.0,
+      "name": "业绩/财报",
+      "heat": 55.8,
+      "count": 15,
+      "cn": 8,
+      "overseas": 7,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "earnings",
+        "guidance",
+        "营收",
+        "财报"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:57",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【12月15日隔夜要闻一览】 1、习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。 2、甲骨文周一盘后公布财报，在截至11月30日的财季，备受关注的云基础设施业务收入同比增长逾一倍，达到100",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevt2679253.d.html"
+        },
+        {
+          "time": "06:04",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "甲骨文首席财务官：第二财季营收较指引高出近10亿美元。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevt2649096.d.html"
+        },
+        {
+          "time": "05:07",
+          "source": "Telegram",
+          "region": "global",
+          "title": "$ORCL Oracle Q2 Earnings & Q3/FY Guidance Adjusted Revenue $22.09B, est. $21.31B Adjusted EPS $2.04, est. $1.8",
+          "url": "https://t.me/FinancialJuice/153326"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 53.4,
+      "count": 15,
+      "cn": 12,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "钴",
+        "铜价"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:55",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【澳洲联储卖出约36吨黄金，略低于其持仓的一半】澳洲联储助理行长表示，澳大利亚央行已卖出约36吨黄金，略低于其持有量的一半，并将约72亿澳元（合46亿美元）的所得保留为外币。\"黄金仍是澳大利亚官方储备",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2127796.d.html"
+        },
+        {
+          "time": "06:51",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【电解铜产业调研：国内库存处于低位，下游铜加工企业观望态度明显】机构最新数据显示，近期，国内铜库存创年内新低，同时也处于历史低位。受美联储加息等因素影响，金属铜自11月以来价格出现明显回调。多方调研了",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevv4418057.d.html"
+        },
+        {
+          "time": "06:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold — just below half of its re",
+          "url": "https://t.me/FinancialJuice/153338"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 52.5,
       "count": 10,
       "cn": 10,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
       "keywords": [
-        "ETF",
-        "保险",
-        "券商",
-        "投行"
+        "IPO",
+        "中央经济工作会议",
+        "监管",
+        "证监会"
       ],
-      "stocks": [
-        "中际旭创",
-        "光大证券",
-        "招商银行",
-        "比亚迪",
-        "紫金矿业",
-        "美的集团"
-      ],
+      "stocks": [],
       "reps": [
         {
-          "time": "13:36",
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【投行密集看多碰撞解禁期与安全争议 Anthropic夜盘承压回调】随着上市后静默期结束，华尔街投行正密集启动对人工智能巨头 Anthropic PBC的覆盖研究。BMO 资本市场首次覆盖 Anthr",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1652762.d.html"
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 09:30 中国11月70个大中城市商品住宅销售价格； ② 10:00 中国1至11月社会消费品零售总额、规模以上工业增加值、城镇固定资产投资、全国房",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2124444.d.html"
         },
         {
-          "time": "12:41",
+          "time": "06:20",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【印加贸易协定谈判结束，印度纺织股走高】在印度于周六宣布完成与加拿大的全面贸易协定谈判后，印度纺织制造商的股价随之上涨。该协定将降低或取消95%双边贸易商品的关税。ICICI证券分析师表示，此举使印度",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4704451.d.html"
-        }
-      ]
-    },
-    {
-      "name": "量子科技/密码",
-      "heat": 54.6,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "quantum",
-        "密码",
-        "抗量子",
-        "量子"
-      ],
-      "stocks": [
-        "光华科技",
-        "吉大正元",
-        "天奥电子",
-        "长虹美菱"
-      ],
-      "reps": [
-        {
-          "time": "13:25",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "市场消息：美国正对关键量子和半导体商品实施全球范围出口许可要求。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1776924.d.html"
-        },
-        {
-          "time": "12:42",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【公司是否有量子技术相关的PCB产品？光华科技回应】有投资者向光华科技（002741.SZ）提问，公司有量子技术相关的PCB产品吗？12月14日，公司回答表示，没有该技术产品。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1749961.d.html"
-        },
-        {
-          "time": "14:02",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-          "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
-        }
-      ]
-    },
-    {
-      "name": "电力/储能",
-      "heat": 53.7,
-      "count": 8,
-      "cn": 8,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "储能",
-        "电价",
-        "电力",
-        "电网",
-        "绿电"
-      ],
-      "stocks": [
-        "中恒电气",
-        "乐山电力",
-        "华银电力",
-        "四方股份",
-        "广大特材",
-        "恩捷股份"
-      ],
-      "reps": [
-        {
-          "time": "13:20",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannp3101224.d.html"
-        },
-        {
-          "time": "12:32",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【广大特材：目前可控核聚变领域实现收入占公司整体收入比重较少】广大特材在2026年第三季度业绩说明会上表示，目前公司在可控核聚变领域主要开展低活化钢、线圈铠甲用CHSN01材料等相关材料研发及best",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1741955.d.html"
+          "title": "【超160家公司发起护盘式回购 逆周期稳市工具仍有优化空间】“为维护公司价值及股东权益所必需”而回购股份即为“护盘式回购”，此类回购情形越来越受到市场关注。 今年11月，中国证监会有关部门负责人答记者",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevy7528662.d.html"
         }
       ]
     },
     {
       "name": "消费",
-      "heat": 53.3,
-      "count": 12,
-      "cn": 12,
+      "heat": 51.4,
+      "count": 11,
+      "cn": 11,
       "overseas": 0,
       "resonance": false,
-      "cross": 2,
+      "cross": 4,
       "keywords": [
-        "家电",
-        "旅游",
         "消费",
         "零售",
-        "食品",
-        "餐饮"
+        "食品"
       ],
       "stocks": [
-        "中际旭创",
-        "光大证券",
-        "招商银行",
-        "紫金矿业",
-        "美的集团",
-        "贵州茅台"
+        "海正生材",
+        "金丹科技"
       ],
       "reps": [
         {
-          "time": "13:35",
+          "time": "06:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "印尼计划2027年通过零售债券筹集160万亿至170万亿印尼盾。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1652053.d.html"
+          "title": "【12月15日隔夜要闻一览】 1、习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。 2、甲骨文周一盘后公布财报，在截至11月30日的财季，备受关注的云基础设施业务收入同比增长逾一倍，达到100",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevt2679253.d.html"
         },
         {
-          "time": "13:08",
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "日本参议院通过法案，自2027年4月起将食品销售税从8%降至1%，为期两年。",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannk4079839.d.html"
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 09:30 中国11月70个大中城市商品住宅销售价格； ② 10:00 中国1至11月社会消费品零售总额、规模以上工业增加值、城镇固定资产投资、全国房",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2124444.d.html"
         }
       ]
     },
     {
-      "name": "军工/航天",
-      "heat": 52.0,
-      "count": 11,
-      "cn": 9,
-      "overseas": 2,
-      "resonance": true,
+      "name": "银行/利率",
+      "heat": 50.2,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
       "cross": 3,
       "keywords": [
-        "defense",
-        "军工",
-        "卫星",
-        "国防",
-        "导弹",
-        "无人机"
+        "净息差",
+        "存款利率",
+        "逆回购",
+        "银行股",
+        "降准",
+        "降息"
       ],
       "stocks": [
-        "天奥电子"
+        "建设银行"
       ],
       "reps": [
         {
-          "time": "13:26",
+          "time": "06:17",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【伊朗称摧毁美军在科威特一处无人机通信中心】伊朗伊斯兰革命卫队14日发表声明说，其航空航天部队使用导弹和无人机打击并摧毁了美军在科威特的一处无人机通信中心。声明说，美国和以色列方面13日夜间“侵犯伊朗",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannp3104202.d.html"
+          "title": "【护航跨年资金面 6个月期与14天期买断式逆回购同日操作】中国人民银行12月14日连发两条逆回购招标公告：12月15日，将开展5000亿元买断式逆回购操作，期限为6个月；将开展4000亿元14天期逆回",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevv4393965.d.html"
         },
         {
-          "time": "12:50",
+          "time": "06:13",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【卫星对比图显示塞尔维亚军工厂爆炸惊人破坏力】当地时间13日，塞尔维亚方面发布消息称，该国军工厂爆炸事故遇难人数已升至14人。目前事故现场正趋于稳定，灭火工作仍在继续。13日，媒体公布了一组塞尔维亚军",
-          "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannk4069596.d.html"
+          "title": "【23家A股上市银行已派发逾2600亿元分红大礼包】临近年末，上市银行2026年中期分红密集落地。近日，中国银行、邮储银行、交通银行、建设银行合计派发1217.43亿元。据Wind统计，截至12月14",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2099299.d.html"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 45.2,
+      "count": 6,
+      "cn": 6,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "公募",
+        "券商",
+        "平准基金",
+        "投行"
+      ],
+      "stocks": [
+        "兴业银行"
+      ],
+      "reps": [
+        {
+          "time": "06:16",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【长钱入市通道进一步打开 REITs市场频现积极信号】REITs市场积极信号频现。近期，基础设施REITs被社保基金纳入投资范围，长钱入市通道拓宽。有券商估算，社保资金的长期潜在配置规模或超过280亿",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevy7526511.d.html"
         },
         {
-          "time": "12:58",
-          "source": "Telegram",
+          "time": "06:25",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "头部公募研判2027年机遇：中国资产韧性强、估值低、前景广",
+          "url": "https://finance.eastmoney.com/a/202612153955050861.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 44.5,
+      "count": 10,
+      "cn": 6,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气",
+        "油价"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:53",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国贸易代表格里尔：印度已同意购买能源、飞机、技术和煤炭。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2126936.d.html"
+        },
+        {
+          "time": "05:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国天然气期货跌超4.00%，现报2.447美元/百万英热。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2089502.d.html"
+        },
+        {
+          "time": "06:00",
+          "source": "美股RSS",
           "region": "global",
-          "title": "Russia strikes logistics center in Ukraine's Dnipropetrovsk region: Russian newswires cite defense ministry",
-          "url": "https://t.me/FinancialJuice/153137"
+          "title": "The Crude Stalemate: Why Geopolitics Can't Lift Oil And Why Macro Won't Crash It",
+          "url": "https://seekingalpha.com/article/4977730-the-crude-stalemate-why-geopolitics-cant-lift-oil-and-why-macro-wont-crash-it?source=feed_all_articles"
         }
       ]
     }
@@ -439,224 +404,172 @@
   "mentioned": [
     {
       "name": "比亚迪",
-      "count": 4,
-      "pct": 5.248,
+      "count": 2,
+      "pct": null,
       "themes": [
-        "券商/非银",
-        "智能驾驶/汽车"
-      ]
-    },
-    {
-      "name": "西昌电力",
-      "count": 3,
-      "pct": 8.907,
-      "themes": [
+        "出海/关税",
         "电力/储能"
       ]
     },
     {
-      "name": "豫能控股",
-      "count": 3,
-      "pct": 9.977,
+      "name": "宁德时代",
+      "count": 1,
+      "pct": null,
       "themes": [
+        "出海/关税",
         "电力/储能"
+      ]
+    },
+    {
+      "name": "青岛港",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "出海/关税",
+        "电力/储能"
+      ]
+    },
+    {
+      "name": "建设银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "银行/利率"
+      ]
+    },
+    {
+      "name": "璞泰来",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "固态电池"
+      ]
+    },
+    {
+      "name": "驱动力",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中际旭创",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "金丹科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "化工/涨价",
+        "消费"
+      ]
+    },
+    {
+      "name": "海正生材",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "化工/涨价",
+        "消费"
+      ]
+    },
+    {
+      "name": "科森科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "并购重组"
       ]
     },
     {
       "name": "领益智造",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "半导体/存储",
-        "消费"
-      ]
-    },
-    {
-      "name": "中际旭创",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "券商/非银",
-        "消费"
-      ]
-    },
-    {
-      "name": "行云科技",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "郑州煤电",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "煤炭石油"
-      ]
-    },
-    {
-      "name": "安泰集团",
-      "count": 2,
-      "pct": 8.964,
-      "themes": [
-        "煤炭石油"
-      ]
-    },
-    {
-      "name": "华银电力",
-      "count": 2,
-      "pct": 7.331,
-      "themes": [
-        "电力/储能"
-      ]
-    },
-    {
-      "name": "乐山电力",
-      "count": 2,
-      "pct": 6.061,
-      "themes": [
-        "电力/储能"
-      ]
-    },
-    {
-      "name": "闽东电力",
-      "count": 2,
-      "pct": 9.966,
-      "themes": [
-        "电力/储能"
-      ]
-    },
-    {
-      "name": "杭州热电",
-      "count": 2,
-      "pct": 10.025,
-      "themes": [
-        "电力/储能"
-      ]
-    },
-    {
-      "name": "天奥电子",
-      "count": 2,
+      "count": 1,
       "pct": null,
       "themes": [
         "AI算力/光模块",
-        "人形机器人"
+        "并购重组"
       ]
     },
     {
-      "name": "长城汽车",
-      "count": 2,
-      "pct": 9.983,
-      "themes": []
-    },
-    {
-      "name": "有研硅",
-      "count": 2,
+      "name": "金富科技",
+      "count": 1,
       "pct": null,
       "themes": [
         "AI算力/光模块",
-        "光伏"
+        "并购重组"
+      ]
+    },
+    {
+      "name": "祥鑫科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "并购重组"
+      ]
+    },
+    {
+      "name": "远东股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "并购重组"
+      ]
+    },
+    {
+      "name": "科创新源",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "并购重组"
       ]
     }
   ],
   "cross": [
     {
-      "name": "大连热电",
-      "code": "600719",
-      "pct": 10.065,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "杭州热电",
-      "code": "605011",
-      "pct": 10.025,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "中恒电气",
-      "code": "002364",
-      "pct": 10.005,
-      "note": "午间涨跌停股分析：46只涨停股、12只跌停股，水电概念活跃，豫能控股、西昌电力涨停",
-      "time": "11:34",
+      "name": "康力源",
+      "code": "301287",
+      "pct": 20.0,
+      "note": "DeepSeek概念股两连板！航锦科技、康力源提示风险",
+      "time": "00:29",
       "source": "东财快讯"
     },
     {
-      "name": "五洲新春",
-      "code": "603667",
-      "pct": 10.002,
-      "note": "五洲新春 被九亿浮盈压低的PE 丝杠兑现前的豪赌",
-      "time": "13:38",
-      "source": "同花顺要闻"
-    },
-    {
-      "name": "望变电气",
-      "code": "603191",
-      "pct": 10.0,
-      "note": "午间涨跌停股分析：46只涨停股、12只跌停股，水电概念活跃，豫能控股、西昌电力涨停",
-      "time": "11:34",
+      "name": "华新精科",
+      "code": "603370",
+      "pct": 9.99,
+      "note": "4连板、3连板“牛股”双双提示风险！什么情况？",
+      "time": "00:23",
       "source": "东财快讯"
     },
     {
-      "name": "华电辽能",
-      "code": "600396",
-      "pct": 9.989,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "长城汽车",
-      "code": "601633",
-      "pct": 9.983,
-      "note": "瑞银：长城汽车海外税务政策补贴已落袋 维持H股“买入”评级",
-      "time": "13:17",
+      "name": "航锦科技",
+      "code": "000818",
+      "pct": 9.981,
+      "note": "DeepSeek概念股两连板！航锦科技、康力源提示风险",
+      "time": "00:29",
       "source": "东财快讯"
     },
     {
-      "name": "豫能控股",
-      "code": "001896",
-      "pct": 9.977,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
+      "name": "浙大网新",
+      "code": "600797",
+      "pct": 9.963,
+      "note": "4连板、3连板“牛股”双双提示风险！什么情况？",
+      "time": "00:23",
+      "source": "东财快讯"
     },
     {
-      "name": "闽东电力",
-      "code": "000993",
-      "pct": 9.966,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "安泰集团",
-      "code": "600408",
-      "pct": 8.964,
-      "note": "【煤炭开采加工板快走高，安泰集团触及涨停】煤炭开采加工板快走高，安泰集团触及涨停，新集能源、辽宁能源、郑州煤电、昊华能源、电投能源跟涨。",
-      "time": "13:28",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "西昌电力",
-      "code": "600505",
-      "pct": 8.907,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
-    },
-    {
-      "name": "华银电力",
-      "code": "600744",
-      "pct": 7.331,
-      "note": "【A股电力板块午后持续走高】闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5％。",
-      "time": "13:20",
-      "source": "新浪7×24"
+      "name": "帝奥微",
+      "code": "688381",
+      "pct": 8.849,
+      "note": "4家A股公司同日官宣！变更回购股份用途 拟注销减资",
+      "time": "00:30",
+      "source": "东财快讯"
     }
   ],
   "gainers": [
@@ -683,146 +596,134 @@
     {
       "name": "益坤电气",
       "code": "920222",
-      "pct": 18.116
-    },
-    {
-      "name": "盟升电子",
-      "code": "688311",
-      "pct": 15.588
-    },
-    {
-      "name": "广康生化",
-      "code": "300804",
-      "pct": 13.873
+      "pct": 17.781
     },
     {
       "name": "舜宇精工",
       "code": "920906",
-      "pct": 13.741
+      "pct": 17.712
+    },
+    {
+      "name": "盟升电子",
+      "code": "688311",
+      "pct": 17.304
+    },
+    {
+      "name": "君逸数码",
+      "code": "301172",
+      "pct": 15.167
+    },
+    {
+      "name": "广康生化",
+      "code": "300804",
+      "pct": 14.561
     },
     {
       "name": "双杰电气",
       "code": "300444",
-      "pct": 13.536
-    },
-    {
-      "name": "丰立智能",
-      "code": "301368",
-      "pct": 12.565
+      "pct": 13.674
     }
   ],
   "hot": [
     {
-      "title": "全球经济治理的中国答卷",
-      "heat": 2.0
-    },
-    {
-      "title": "多项举措推动经济持续向新向优向好",
-      "heat": 1.56
+      "title": "乌克兰经济到底发生了什么",
+      "heat": 0.68
     },
     {
       "title": "黄金为什么被抛售",
-      "heat": 0.14
-    },
-    {
-      "title": "特朗普想要降息为什么不能直接下令",
-      "heat": 0.04
-    },
-    {
-      "title": "韩国总统喊话买股票",
-      "heat": 0.03
+      "heat": 0.08
     }
   ],
   "overseas": [
     {
-      "time": "13:49",
-      "text": "Iran's navy: three tankers disabled after hitting naval mines east of Strait of Hormuz this morning - Tasnim",
-      "url": "https://t.me/FinancialJuice/153141"
+      "time": "06:55",
+      "text": "Rba's Kent: a$ provides useful cushion for economy, in line with long-term valuations",
+      "url": "https://t.me/FinancialJuice/153342"
     },
     {
-      "time": "13:30",
-      "text": "Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API",
-      "url": "https://t.me/FinancialJuice/153140"
+      "time": "06:51",
+      "text": "Turkey's Erdogan: pleased with positive progress in Turkey-US talks on Ankara's return to F-35 fighter jet pro",
+      "url": "https://t.me/FinancialJuice/153341"
     },
     {
-      "time": "13:17",
-      "text": "Microsoft on Azure storage issue: restored services after outage affected some customers",
-      "url": "https://t.me/FinancialJuice/153139"
+      "time": "06:32",
+      "text": "RBA's Kent: gold now has a benchmark allocation of 10% of unhedged portfolio",
+      "url": "https://t.me/FinancialJuice/153340"
     },
     {
-      "time": "13:08",
-      "text": "Japan's upper house approves bill to reduce food sales tax to 1% from 8% for two years starting April 2027",
-      "url": "https://t.me/FinancialJuice/153138"
+      "time": "06:32",
+      "text": "RBA’s Kent: decision upholds goal of keeping foreign reserves safe, liquid and diversified",
+      "url": "https://t.me/FinancialJuice/153339"
     },
     {
-      "time": "12:58",
-      "text": "Russia strikes logistics center in Ukraine's Dnipropetrovsk region: Russian newswires cite defense ministry",
-      "url": "https://t.me/FinancialJuice/153137"
+      "time": "06:31",
+      "text": "Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold — just below half of its re",
+      "url": "https://t.me/FinancialJuice/153338"
     },
     {
-      "time": "12:57",
-      "text": "Russia strikes four cargo ships in Black Sea used by Ukraine for military use, Russian newswires quote defence",
-      "url": "https://t.me/FinancialJuice/153136"
+      "time": "06:13",
+      "text": "Trump approval steady at 32% for sixth consecutive time: source Ipsos poll",
+      "url": "https://t.me/FinancialJuice/153337"
     },
     {
-      "time": "12:56",
-      "text": "Gansu earthquake death toll climbs to 59: China state media",
-      "url": "https://t.me/FinancialJuice/153135"
+      "time": "06:07",
+      "text": "Kodiak AL files prospectus to offer up to $350 million in securities: SEC filing",
+      "url": "https://t.me/FinancialJuice/153336"
     },
     {
-      "time": "12:39",
-      "text": "JAPANESE CAPACITY UTILIZATION MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 1.6%) $MACRO",
-      "url": "https://t.me/FinancialJuice/153134"
+      "time": "06:03",
+      "text": "US states sue to block new federal rules on prediction markets",
+      "url": "https://t.me/FinancialJuice/153335"
     },
     {
-      "time": "12:36",
-      "text": "Microsoft service health status: no Azure problems detected currently",
-      "url": "https://t.me/FinancialJuice/153133"
+      "time": "05:59",
+      "text": "Google and Broadcom approached Nscale last month - sources $GOOGL $AVGO",
+      "url": "https://t.me/FinancialJuice/153334"
     },
     {
-      "time": "12:18",
-      "text": "Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as ",
-      "url": "https://t.me/FinancialJuice/153132"
+      "time": "05:59",
+      "text": "Nscale explored merger with Ionic Digital",
+      "url": "https://t.me/FinancialJuice/153333"
     },
     {
-      "time": "08:54",
-      "text": "Killed in earthquake in China's Gansu: Xinhua",
-      "url": "https://t.me/FinancialJuice/153131"
+      "time": "05:21",
+      "text": "Trump ends remarks to reporters",
+      "url": "https://t.me/FinancialJuice/153332"
     },
     {
-      "time": "08:33",
-      "text": "Trump on Iran war: we may go offensive",
-      "url": "https://t.me/FinancialJuice/153130"
+      "time": "05:21",
+      "text": "Trump, asked on China trade extension: Good relation with Xi",
+      "url": "https://t.me/FinancialJuice/153331"
     },
     {
-      "time": "08:27",
-      "text": "China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate",
-      "url": "https://t.me/FinancialJuice/153129"
+      "time": "05:18",
+      "text": "Cloudflare's $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across",
+      "url": "https://t.me/FinancialJuice/153330"
     },
     {
-      "time": "08:03",
-      "text": "China's Xi meets German chancellor in Miami: CCTV reports",
-      "url": "https://t.me/FinancialJuice/153128"
+      "time": "05:18",
+      "text": "Cloudflare announces Cloudflare Everywhere, bringing its platform to customers' own data centers and private c",
+      "url": "https://t.me/FinancialJuice/153329"
     },
     {
-      "time": "07:53",
-      "text": "Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991",
-      "url": "https://t.me/FinancialJuice/153127"
+      "time": "05:11",
+      "text": "Oracle CFO removed some bookings due to new China rules $ORCL",
+      "url": "https://t.me/FinancialJuice/153328"
     },
     {
-      "time": "07:53",
-      "text": "BOJ Tankan: big non-manufacturers' confidence index reaches highest since June 2026",
-      "url": "https://t.me/FinancialJuice/153126"
+      "time": "05:10",
+      "text": "North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supp",
+      "url": "https://t.me/FinancialJuice/153327"
     },
     {
-      "time": "07:52",
-      "text": "BOJ Tankan: big makers’ sentiment index reaches highest since May 1991",
-      "url": "https://t.me/FinancialJuice/153125"
+      "time": "05:07",
+      "text": "$ORCL Oracle Q2 Earnings & Q3/FY Guidance Adjusted Revenue $22.09B, est. $21.31B Adjusted EPS $2.04, est. $1.8",
+      "url": "https://t.me/FinancialJuice/153326"
     },
     {
-      "time": "07:51",
-      "text": "‼ BREAKING: JAPANESE TANKAN BIG MFG INDEX ACTUAL 27 (FORECAST 26, PREVIOUS 24) $MACRO",
-      "url": "https://t.me/FinancialJuice/153124"
+      "time": "05:03",
+      "text": "Meta signs AI MoUs with Vietnam ministries in deal - White House $META",
+      "url": "https://t.me/FinancialJuice/153325"
     }
   ]
 }

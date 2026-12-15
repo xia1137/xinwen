@@ -1,0 +1,746 @@
+{
+  "generated_at": "2026-12-15 20:20",
+  "raw_items": 488,
+  "unique_items": 472,
+  "elapsed_sec": 19.0,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 98
+  },
+  "themes": [
+    {
+      "name": "AI算力/光模块",
+      "heat": 72.1,
+      "count": 27,
+      "cn": 16,
+      "overseas": 11,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "anthropic",
+        "nvidia",
+        "openai",
+        "数据中心",
+        "液冷",
+        "算力"
+      ],
+      "stocks": [
+        "三六零",
+        "捷荣技术",
+        "曙光数创"
+      ],
+      "reps": [
+        {
+          "time": "20:16",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【曙光数创发布超模块scalePod，AIDC完成建设仅需79天】12月15日，在光合组织2026人工智能创新大会（HAIC 2026）上，曙光数创发布超级模块化数据中心解决方案。面向AI算力基础设施",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4394332.d.html"
+        },
+        {
+          "time": "19:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【外资展望2027年中国资产：内需与投资支撑增长，AI投资转向盈利兑现】瑞银预计，2027年中国实际GDP增速或维持在4.6%左右。瑞银中国首席经济学家宋宇认为，未来出口、固定资产投资与消费之间可能出",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4361212.d.html"
+        },
+        {
+          "time": "18:24",
+          "source": "Telegram",
+          "region": "global",
+          "title": "French Regulator: Probe into Nvidia making good progress.",
+          "url": "https://t.me/FinancialJuice/153526"
+        }
+      ]
+    },
+    {
+      "name": "宏观/美联储",
+      "heat": 71.3,
+      "count": 25,
+      "cn": 23,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "fed",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普",
+        "美联储"
+      ],
+      "stocks": [
+        "中信证券",
+        "凯尔达",
+        "宇树科技",
+        "永兴材料",
+        "浦东建设"
+      ],
+      "reps": [
+        {
+          "time": "20:15",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【宇树科技：拟使用不超35亿元闲置募集资金进行阶段性现金管理】宇树科技公告，公司首次公开发行股票募投项目拟分二至三年投入，四个募投项目投资总额合计42.02亿元，拟全部使用募集资金。由于募投项目建设约",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4393796.d.html"
+        },
+        {
+          "time": "20:12",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【今日特朗普行程：出席G20全体会议 主持新闻发布会】 12月15日 19:00（北京时间，下同）：特朗普总统在迈阿密多拉特朗普国家高尔夫度假村接受随行记者团采访。 12月15日 21:00：特朗普总",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrm9602490.d.html"
+        },
+        {
+          "time": "19:15",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "The Fed's Money Printer Is Back In Business",
+          "url": "https://seekingalpha.com/article/4977886-the-feds-money-printer-is-back-in-business?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 69.8,
+      "count": 27,
+      "cn": 23,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "IPO",
+        "antitrust",
+        "regulator",
+        "中央经济工作会议",
+        "政治局",
+        "监管"
+      ],
+      "stocks": [
+        "*ST中基",
+        "中国人寿",
+        "协鑫能科",
+        "协鑫集成"
+      ],
+      "reps": [
+        {
+          "time": "20:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【京东集团：通过全资间接子公司收购CECONOMY AG股份】京东集团12月15日在港交所公告，京东集团股份有限公司今日发布要约文件，有关通过其一家全资间接子公司JINGDONG Holding Ge",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4389525.d.html"
+        },
+        {
+          "time": "20:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "叙利亚国家电视台报道，叙利亚电信监管机构已向SpaceX颁发许可证，允许其在叙利亚提供星链卫星互联网服务。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrk7363468.d.html"
+        },
+        {
+          "time": "18:24",
+          "source": "Telegram",
+          "region": "global",
+          "title": "French Regulator: Probe into Nvidia making good progress.",
+          "url": "https://t.me/FinancialJuice/153526"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 63.2,
+      "count": 14,
+      "cn": 12,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "chip",
+        "先进封装",
+        "光刻",
+        "半导体",
+        "存储",
+        "芯片"
+      ],
+      "stocks": [
+        "中旗新材",
+        "佳发教育",
+        "奥尼电子",
+        "移远通信"
+      ],
+      "reps": [
+        {
+          "time": "20:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【中旗新材：股价异动系控股股东发布光刻机研制信息，公司未开展半导体设备制造业务】中旗新材公告，公司股票于2026年12月14日、12月15日连续2个交易日收盘价格涨幅偏离值累计达到20.40%，属于股",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4387670.d.html"
+        },
+        {
+          "time": "19:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【电脑价格全线上涨，部分高端机型涨价超5000元】记者近日走访深圳电脑城了解到，市场上轻薄本的起步价已升至6000多元，过去一万多元能买到游戏本顶配机型，如今只能买到入门款。整体涨幅方面，据电脑城店员",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2087673.d.html"
+        },
+        {
+          "time": "19:48",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Nvidia Halts AI Chip Shipments to China as US Scrutiny Mounts",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-ai-chip-shipments-114807800.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 61.3,
+      "count": 16,
+      "cn": 9,
+      "overseas": 7,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "earnings",
+        "guidance",
+        "净利润",
+        "营收"
+      ],
+      "stocks": [
+        "三峡新材",
+        "中国核建",
+        "中旗新材",
+        "川仪股份",
+        "捷荣技术"
+      ],
+      "reps": [
+        {
+          "time": "20:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【中旗新材：股价异动系控股股东发布光刻机研制信息，公司未开展半导体设备制造业务】中旗新材公告，公司股票于2026年12月14日、12月15日连续2个交易日收盘价格涨幅偏离值累计达到20.40%，属于股",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4387670.d.html"
+        },
+        {
+          "time": "19:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "辉瑞公司预计，2027年因失去独家经营权将对营收造成50亿美元的负面影响。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2077397.d.html"
+        },
+        {
+          "time": "20:00",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Costco Remains A Favorite Dividend Growth Stock, Still A Sell At 46x Earnings",
+          "url": "https://seekingalpha.com/article/4977866-costco-remains-favorite-dividend-growth-stock-sell-at-46x-earnings?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "并购重组",
+      "heat": 59.8,
+      "count": 13,
+      "cn": 10,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "merger",
+        "takeover",
+        "并购",
+        "收购",
+        "重组"
+      ],
+      "stocks": [
+        "三峡新材",
+        "华升股份",
+        "建研院",
+        "高新兴"
+      ],
+      "reps": [
+        {
+          "time": "20:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【京东集团：通过全资间接子公司收购CECONOMY AG股份】京东集团12月15日在港交所公告，京东集团股份有限公司今日发布要约文件，有关通过其一家全资间接子公司JINGDONG Holding Ge",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4389525.d.html"
+        },
+        {
+          "time": "20:10",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "据悉，One Rock正在评估对Gerresheimer的潜在收购要约。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrm9601101.d.html"
+        },
+        {
+          "time": "07:29",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 58.7,
+      "count": 14,
+      "cn": 14,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "家电",
+        "消费",
+        "零售",
+        "食品"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "20:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "叙利亚国家电视台报道，叙利亚电信监管机构已向SpaceX颁发许可证，允许其在叙利亚提供星链卫星互联网服务。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrk7363468.d.html"
+        },
+        {
+          "time": "19:58",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【日本鸡蛋价格涨至有统计以来最高值】日本国内市场鸡蛋价格近期持续走高，再次创下有统计以来最高值。随着禽流感蔓延和节日消费旺季将至，蛋价恐继续升高。日本农林水产省12月15日发布的食品价格动向调查结果显",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2087014.d.html"
+        }
+      ]
+    },
+    {
+      "name": "人形机器人",
+      "heat": 55.7,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "具身智能",
+        "宇树",
+        "机器人"
+      ],
+      "stocks": [
+        "中信证券",
+        "华新精科",
+        "宇树科技",
+        "新产业",
+        "海天瑞声"
+      ],
+      "reps": [
+        {
+          "time": "20:15",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【宇树科技：拟使用不超35亿元闲置募集资金进行阶段性现金管理】宇树科技公告，公司首次公开发行股票募投项目拟分二至三年投入，四个募投项目投资总额合计42.02亿元，拟全部使用募集资金。由于募投项目建设约",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4393796.d.html"
+        },
+        {
+          "time": "19:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【华新精科：不从事机器人本体及核心零部件制造业务】华新精科公告，公司股票已连续五个交易日涨停，自2026年12月7日收盘以来累计涨幅约75.28%，同期上证A指累计涨幅约0.74%，股价短期涨幅已明显",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4380287.d.html"
+        }
+      ]
+    },
+    {
+      "name": "电力/储能",
+      "heat": 53.6,
+      "count": 10,
+      "cn": 10,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "储能",
+        "电力",
+        "电网",
+        "绿电",
+        "虚拟电厂"
+      ],
+      "stocks": [
+        "南网能源"
+      ],
+      "reps": [
+        {
+          "time": "20:18",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【布鲁克菲尔德：电力交付能力将成为能源投资下一阶段瓶颈】布鲁克菲尔德资产管理公司在2027年投资展望中指出，全球电力需求持续增长，但电网老化、审批周期较长、电网接入容量有限及设备供应受限，正成为新增电",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2103163.d.html"
+        },
+        {
+          "time": "20:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【南网能源：披露回购股份事项前十大股东持股情况】南网能源公告称，公司于2026年12月9日召开三届十次董事会会议审议通过回购股份方案，现将董事会公告回购股份决议的前一个交易日（2026年12月9日）登",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2094681.d.html"
+        }
+      ]
+    },
+    {
+      "name": "风险事件",
+      "heat": 53.2,
+      "count": 12,
+      "cn": 12,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "减持",
+        "处罚",
+        "立案",
+        "退市"
+      ],
+      "stocks": [
+        "*ST中基",
+        "华大九天",
+        "协鑫能科",
+        "协鑫集成",
+        "天元股份"
+      ],
+      "reps": [
+        {
+          "time": "20:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【京东集团：通过全资间接子公司收购CECONOMY AG股份】京东集团12月15日在港交所公告，京东集团股份有限公司今日发布要约文件，有关通过其一家全资间接子公司JINGDONG Holding Ge",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4389525.d.html"
+        },
+        {
+          "time": "20:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "京东宣布对CECONOMY AG进行公开退市收购要约。",
+          "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnri2093680.d.html"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "中信证券",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "人形机器人",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "佳发教育",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "华新精科",
+      "count": 2,
+      "pct": 10.015,
+      "themes": [
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "中旗新材",
+      "count": 2,
+      "pct": 9.996,
+      "themes": [
+        "业绩/财报",
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "三峡新材",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "业绩/财报",
+        "并购重组"
+      ]
+    },
+    {
+      "name": "凯尔达",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "协鑫能科",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "天准科技",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "*ST中基",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "捷荣技术",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "业绩/财报"
+      ]
+    },
+    {
+      "name": "比亚迪",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "赛诺医疗",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "宇树科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "人形机器人",
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "中国银行",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "海天瑞声",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "人形机器人"
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "name": "华新精科",
+      "code": "603370",
+      "pct": 10.015,
+      "note": "【华新精科：不从事机器人本体及核心零部件制造业务】华新精科公告，公司股票已连续五个交易日涨停，自2026年12月7日收盘以来累计涨幅约75.28%，同期上证A指累计涨幅约0.74%，股价短期涨幅已明显",
+      "time": "19:59",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "赛力斯",
+      "code": "601127",
+      "pct": 10.012,
+      "note": "赛力斯A股涨停",
+      "time": "--:--",
+      "source": "头条热榜"
+    },
+    {
+      "name": "中旗新材",
+      "code": "001212",
+      "pct": 9.996,
+      "note": "【中旗新材：股价异动系控股股东发布光刻机研制信息，公司未开展半导体设备制造业务】中旗新材公告，公司股票于2026年12月14日、12月15日连续2个交易日收盘价格涨幅偏离值累计达到20.40%，属于股",
+      "time": "20:08",
+      "source": "新浪7×24"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "华昌达",
+      "code": "300278",
+      "pct": 20.058
+    },
+    {
+      "name": "华阳智能",
+      "code": "301502",
+      "pct": 20.008
+    },
+    {
+      "name": "尚水智能",
+      "code": "301513",
+      "pct": 20.0
+    },
+    {
+      "name": "精测电子",
+      "code": "300567",
+      "pct": 15.177
+    },
+    {
+      "name": "纳百川",
+      "code": "301667",
+      "pct": 15.013
+    },
+    {
+      "name": "宏工科技",
+      "code": "301662",
+      "pct": 14.767
+    },
+    {
+      "name": "厦钨新能",
+      "code": "688778",
+      "pct": 14.24
+    },
+    {
+      "name": "猎奇智能",
+      "code": "301661",
+      "pct": 13.592
+    },
+    {
+      "name": "明冠新材",
+      "code": "688560",
+      "pct": 12.715
+    },
+    {
+      "name": "精锻科技",
+      "code": "300258",
+      "pct": 12.647
+    }
+  ],
+  "hot": [
+    {
+      "title": "全球黄金正在大换手",
+      "heat": 1.64
+    },
+    {
+      "title": "A股地量成交反映了哪些信号",
+      "heat": 0.74
+    },
+    {
+      "title": "坦博尔上市即破发",
+      "heat": 0.67
+    },
+    {
+      "title": "赛力斯A股涨停",
+      "heat": 0.49
+    },
+    {
+      "title": "A股缩量震荡 何时迎来变化",
+      "heat": 0.18
+    }
+  ],
+  "overseas": [
+    {
+      "time": "20:11",
+      "text": "JPMorgan cuts target price of ExxonMobil to $174 from $199",
+      "url": "https://t.me/FinancialJuice/153531"
+    },
+    {
+      "time": "20:01",
+      "text": "Apple begins Mac mini final assembly in Houston.",
+      "url": "https://t.me/FinancialJuice/153530"
+    },
+    {
+      "time": "18:44",
+      "text": "Iran's Acting Oil Minister Bovard: We have oil, we sell it and we have no problems - Tasnim",
+      "url": "https://t.me/FinancialJuice/153529"
+    },
+    {
+      "time": "18:38",
+      "text": "JP Morgan cuts 2027 year-end target for s&p 500 index to 7,700 from 8,200",
+      "url": "https://t.me/FinancialJuice/153528"
+    },
+    {
+      "time": "18:29",
+      "text": "Tesla: EU countries have voted to approve assisted driving across the continent",
+      "url": "https://t.me/FinancialJuice/153527"
+    },
+    {
+      "time": "18:24",
+      "text": "French Regulator: Probe into Nvidia making good progress.",
+      "url": "https://t.me/FinancialJuice/153526"
+    },
+    {
+      "time": "18:00",
+      "text": "EUROZONE INDUSTRIAL PRODUCTION YOY ACTUAL -0.2% (FORECAST -1.1%, PREVIOUS -1.5%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153524"
+    },
+    {
+      "time": "18:00",
+      "text": "❗ GERMAN ZEW ECONOMIC SENTIMENT ACTUAL 24 (FORECAST 31, PREVIOUS 35.6) $MACRO",
+      "url": "https://t.me/FinancialJuice/153523"
+    },
+    {
+      "time": "18:00",
+      "text": "EUROZONE ZEW SURVEY EXPECTATIONS ACTUAL 21.6 (FORECAST 23, PREVIOUS 26.5) $MACRO",
+      "url": "https://t.me/FinancialJuice/153522"
+    },
+    {
+      "time": "18:00",
+      "text": "❗ GERMAN ZEW CURRENT CONDITIONS ACTUAL -38.1 (FORECAST -36, PREVIOUS -33.2) $MACRO",
+      "url": "https://t.me/FinancialJuice/153521"
+    },
+    {
+      "time": "17:52",
+      "text": "Saudi-led coalition: Intercepted 3 drones launched by Yemen's Houthis towards the west of the kingdom",
+      "url": "https://t.me/FinancialJuice/153520"
+    },
+    {
+      "time": "17:52",
+      "text": "UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen",
+      "url": "https://t.me/FinancialJuice/153519"
+    },
+    {
+      "time": "17:32",
+      "text": "Iran IRGC claims 2 tankers hit mines in Hormuz overnight - Fars",
+      "url": "https://t.me/FinancialJuice/153518"
+    },
+    {
+      "time": "17:30",
+      "text": "Italy's general government debt grew to €3.253 trillion in October",
+      "url": "https://t.me/FinancialJuice/153517"
+    },
+    {
+      "time": "17:21",
+      "text": "EU's Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed",
+      "url": "https://t.me/FinancialJuice/153512"
+    },
+    {
+      "time": "23:29",
+      "text": "Russia may be behind a rise in jamming attacks on neighboring countries, a top general said. https://bit.ly/3u",
+      "url": "https://t.me/BusinessInsider/1017"
+    },
+    {
+      "time": "18:49",
+      "text": "The West froze $300 billion in Russian central-bank assets after Moscow invaded Ukraine in 2022. 👉 http://tiny",
+      "url": "https://t.me/BusinessInsider/1016"
+    },
+    {
+      "time": "20:34",
+      "text": "Residents of Riverbed Ranch are building their own small town from scratch. The goal? Survive if America colla",
+      "url": "https://t.me/BusinessInsider/1015"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17 06:49",
+  "generated_at": "2026-12-17 07:00",
   "raw_items": 488,
-  "unique_items": 475,
-  "elapsed_sec": 11.8,
+  "unique_items": 474,
+  "elapsed_sec": 5.5,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,10 +15,10 @@
   "themes": [
     {
       "name": "AI算力/光模块",
-      "heat": 79.6,
+      "heat": 79.7,
       "count": 38,
-      "cn": 26,
-      "overseas": 12,
+      "cn": 27,
+      "overseas": 11,
       "resonance": true,
       "cross": 6,
       "keywords": [
@@ -53,57 +53,20 @@
           "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1615357.d.html"
         },
         {
-          "time": "05:17",
+          "time": "06:36",
           "source": "Telegram",
           "region": "global",
-          "title": "OpenAI's latest funding round remains unfilled - Fortune",
-          "url": "https://t.me/FinancialJuice/154045"
-        }
-      ]
-    },
-    {
-      "name": "宏观/美联储",
-      "heat": 75.1,
-      "count": 34,
-      "cn": 34,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 5,
-      "keywords": [
-        "CPI",
-        "人民币",
-        "国债",
-        "汇率",
-        "特朗普",
-        "美联储"
-      ],
-      "stocks": [
-        "兆易创新",
-        "赛力斯"
-      ],
-      "reps": [
-        {
-          "time": "06:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【周四重要财经信息提醒（以下均为北京时间）】 ① 08:30 澳大利亚11月就业人口，失业率； ② 时间待定 赛力斯AIROB发布首款消费级四足机器人，2026兆易创新GD32 MCU生态开发者大会；",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektai7420990.d.html"
-        },
-        {
-          "time": "05:06",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "特朗普媒体与科技集团与TAE Technologies完成合并。",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1086032.d.html"
+          "title": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
+          "url": "https://t.me/FinancialJuice/154058"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 73.9,
-      "count": 29,
-      "cn": 25,
-      "overseas": 4,
+      "heat": 75.1,
+      "count": 31,
+      "cn": 26,
+      "overseas": 5,
       "resonance": true,
       "cross": 5,
       "keywords": [
@@ -111,8 +74,8 @@
         "NAND",
         "chip",
         "memory",
-        "半导体",
-        "存储"
+        "semiconductor",
+        "tsmc"
       ],
       "stocks": [
         "中兴通讯",
@@ -146,10 +109,47 @@
       ]
     },
     {
+      "name": "宏观/美联储",
+      "heat": 74.9,
+      "count": 33,
+      "cn": 33,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 5,
+      "keywords": [
+        "CPI",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普",
+        "美联储"
+      ],
+      "stocks": [
+        "兆易创新",
+        "赛力斯"
+      ],
+      "reps": [
+        {
+          "time": "06:37",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【周四重要财经信息提醒（以下均为北京时间）】 ① 08:30 澳大利亚11月就业人口，失业率； ② 时间待定 赛力斯AIROB发布首款消费级四足机器人，2026兆易创新GD32 MCU生态开发者大会；",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektai7420990.d.html"
+        },
+        {
+          "time": "05:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "特朗普媒体与科技集团与TAE Technologies完成合并。",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1086032.d.html"
+        }
+      ]
+    },
+    {
       "name": "政策/监管",
-      "heat": 54.4,
-      "count": 10,
-      "cn": 10,
+      "heat": 57.1,
+      "count": 12,
+      "cn": 12,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
@@ -160,35 +160,38 @@
         "证监会"
       ],
       "stocks": [
+        "中国人保",
+        "中国人寿",
+        "中国太保",
         "协鑫能科",
         "协鑫集成",
         "天普股份"
       ],
       "reps": [
         {
-          "time": "06:04",
+          "time": "06:58",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【协鑫集团董事长助理发布多张照片，显示朱共山在车间调研】12月17日消息，协鑫集团董事长助理王根荣今日凌晨发布多张照片，照片显示董事长朱共山正在车间调研。12月15日晚，“协鑫系”两家上市公司协鑫集成",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1593296.d.html"
+          "title": "白宫：哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa1030091.d.html"
         },
         {
-          "time": "04:42",
+          "time": "06:49",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【沃纳：计划开展为期60天的“AI冲刺”，制定监管规则】美国参议员马克·沃纳表示，在出任参议院情报委员会负责人后，他计划开展“为期60天的密集听证会、情况通报，并联合专家，制定切实可行的AI监管约束规",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1074931.d.html"
+          "title": "【头部险企透露2027年布局主线：向“新”发力，向“安”聚焦，向“老”深耕】时至年末，头部险企积极布局2027年工作。近日，中国太平集团、中国人寿集团、中国人保集团、中国太保等头部险企纷纷召开会议，传",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1623149.d.html"
         }
       ]
     },
     {
       "name": "消费",
-      "heat": 51.3,
-      "count": 7,
-      "cn": 7,
+      "heat": 56.9,
+      "count": 9,
+      "cn": 9,
       "overseas": 0,
       "resonance": false,
-      "cross": 2,
+      "cross": 3,
       "keywords": [
         "消费",
         "零售"
@@ -206,19 +209,98 @@
           "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektai7420990.d.html"
         },
         {
-          "time": "04:56",
+          "time": "06:48",
           "source": "东财快讯",
           "region": "cn",
-          "title": "苹果Vision Pro前景堪忧 销售规模和研发投入双双缩减",
-          "url": "https://finance.eastmoney.com/a/202612173957268394.html"
+          "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+          "url": "https://forex.eastmoney.com/a/202612173957284438.html"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 53.1,
+      "count": 8,
+      "cn": 8,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "ETF",
+        "保险",
+        "券商"
+      ],
+      "stocks": [
+        "中国人保",
+        "中国人寿",
+        "中国太保",
+        "长江证券"
+      ],
+      "reps": [
+        {
+          "time": "06:49",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【头部险企透露2027年布局主线：向“新”发力，向“安”聚焦，向“老”深耕】时至年末，头部险企积极布局2027年工作。近日，中国太平集团、中国人寿集团、中国人保集团、中国太保等头部险企纷纷召开会议，传",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1623149.d.html"
+        },
+        {
+          "time": "06:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【半导体主题ETF突破2000亿元 设备赛道资金与景气度共振】近期，资金正加速借道ETF布局半导体设备与材料。数据显示，半导体主题ETF规模已快速突破2000亿元关口。在大幅净申购下，科创半导体ETF",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa1015069.d.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 51.6,
+      "count": 17,
+      "cn": 14,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口"
+      ],
+      "stocks": [
+        "兆易创新",
+        "豪声电子",
+        "赛力斯"
+      ],
+      "reps": [
+        {
+          "time": "06:58",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "白宫：哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa1030091.d.html"
+        },
+        {
+          "time": "06:54",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "哥伦比亚总统：哥伦比亚对美出口中81%的商品免征对等关税，较此前的69%有所提升。",
+          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1626244.d.html"
+        },
+        {
+          "time": "06:53",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
+          "url": "https://t.me/FinancialJuice/154062"
         }
       ]
     },
     {
       "name": "煤炭石油",
       "heat": 48.6,
-      "count": 13,
-      "cn": 10,
+      "count": 11,
+      "cn": 8,
       "overseas": 3,
       "resonance": true,
       "cross": 3,
@@ -252,39 +334,6 @@
           "region": "global",
           "title": "Natural Gas Falls on Shifting Weather Forecasts",
           "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "name": "券商/非银",
-      "heat": 48.1,
-      "count": 6,
-      "cn": 6,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "ETF",
-        "保险",
-        "券商"
-      ],
-      "stocks": [
-        "长江证券"
-      ],
-      "reps": [
-        {
-          "time": "06:33",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【半导体主题ETF突破2000亿元 设备赛道资金与景气度共振】近期，资金正加速借道ETF布局半导体设备与材料。数据显示，半导体主题ETF规模已快速突破2000亿元关口。在大幅净申购下，科创半导体ETF",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa1015069.d.html"
-        },
-        {
-          "time": "06:32",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【上市券商中期分红迎来集中落地期，板块或步入政策底市场底交汇阶段】上市券商2026年中期分红稳步推进。Choice数据显示，截至12月16日，已有24家券商完成分红实施，累计派现金额约187亿元。其中",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszw6612097.d.html"
         }
       ]
     },
@@ -329,54 +378,11 @@
       ]
     },
     {
-      "name": "出海/关税",
-      "heat": 45.6,
-      "count": 11,
-      "cn": 9,
-      "overseas": 2,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "sanctions",
-        "tariff",
-        "关税",
-        "出口"
-      ],
-      "stocks": [
-        "兆易创新",
-        "豪声电子",
-        "赛力斯"
-      ],
-      "reps": [
-        {
-          "time": "06:47",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "哥伦比亚总统佩特罗：美国将把部分哥伦比亚商品的关税下调至10%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1621419.d.html"
-        },
-        {
-          "time": "06:46",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "美国将取消对部分哥伦比亚商品征收的12.5%关税。",
-          "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1621178.d.html"
-        },
-        {
-          "time": "01:20",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
-          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
       "name": "业绩/财报",
-      "heat": 41.6,
-      "count": 6,
+      "heat": 43.9,
+      "count": 7,
       "cn": 1,
-      "overseas": 5,
+      "overseas": 6,
       "resonance": true,
       "cross": 2,
       "keywords": [
@@ -438,6 +444,33 @@
       "pct": null,
       "themes": [
         "AI算力/光模块"
+      ]
+    },
+    {
+      "name": "中国人保",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "中国人寿",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "中国太保",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "政策/监管"
       ]
     },
     {
@@ -503,30 +536,6 @@
       "count": 1,
       "pct": null,
       "themes": []
-    },
-    {
-      "name": "鼎智科技",
-      "count": 1,
-      "pct": 12.933,
-      "themes": []
-    },
-    {
-      "name": "沐曦股份",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "长鑫科技",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "AI算力/光模块",
-        "半导体/存储"
-      ]
     }
   ],
   "cross": [
@@ -606,7 +615,7 @@
     },
     {
       "title": "国家为何如此重视2027年股市",
-      "heat": 0.07
+      "heat": 0.05
     },
     {
       "title": "从年初追涨到年底浮亏：黄金牛止步",
@@ -614,6 +623,56 @@
     }
   ],
   "overseas": [
+    {
+      "time": "06:57",
+      "text": "White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement",
+      "url": "https://t.me/FinancialJuice/154068"
+    },
+    {
+      "time": "06:57",
+      "text": "White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports",
+      "url": "https://t.me/FinancialJuice/154069"
+    },
+    {
+      "time": "06:56",
+      "text": "White House: United States pledges preferential or most-favored nation treatment for select Colombian exports ",
+      "url": "https://t.me/FinancialJuice/154066"
+    },
+    {
+      "time": "06:56",
+      "text": "White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports",
+      "url": "https://t.me/FinancialJuice/154065"
+    },
+    {
+      "time": "06:56",
+      "text": "White House: US and Colombia substantially finish negotiation of reciprocal trade pact",
+      "url": "https://t.me/FinancialJuice/154064"
+    },
+    {
+      "time": "06:54",
+      "text": "Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%",
+      "url": "https://t.me/FinancialJuice/154063"
+    },
+    {
+      "time": "06:53",
+      "text": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
+      "url": "https://t.me/FinancialJuice/154062"
+    },
+    {
+      "time": "06:51",
+      "text": "Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconduc",
+      "url": "https://t.me/FinancialJuice/154061"
+    },
+    {
+      "time": "06:51",
+      "text": "Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and h",
+      "url": "https://t.me/FinancialJuice/154060"
+    },
+    {
+      "time": "06:50",
+      "text": "Colombia president: concluded negotiations for reciprocal trade pact with US",
+      "url": "https://t.me/FinancialJuice/154059"
+    },
     {
       "time": "06:36",
       "text": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
@@ -653,56 +712,6 @@
       "time": "06:05",
       "text": "Attack on power generation plant in Saudi Arabia's Jazan causes no casualties: Saudi state news agency citing ",
       "url": "https://t.me/FinancialJuice/154051"
-    },
-    {
-      "time": "05:48",
-      "text": "New Zealand GDP Q2 Report",
-      "url": "https://t.me/FinancialJuice/154050"
-    },
-    {
-      "time": "05:47",
-      "text": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet",
-      "url": "https://t.me/FinancialJuice/154049"
-    },
-    {
-      "time": "05:45",
-      "text": "❗ NEW ZEALAND EXPENDITURE GDP QOQ ACTUAL 0.6% (FORECAST -, PREVIOUS 0.4%) $MACRO",
-      "url": "https://t.me/FinancialJuice/154048"
-    },
-    {
-      "time": "05:45",
-      "text": "NEW ZEALAND GDP YOY ACTUAL 1.7% (FORECAST 2.1%, PREVIOUS 2.6%) $MACRO",
-      "url": "https://t.me/FinancialJuice/154047"
-    },
-    {
-      "time": "05:45",
-      "text": "‼ BREAKING: NEW ZEALAND GDP QOQ ACTUAL 0.3% (FORECAST 0.5%, PREVIOUS 0.2%) $MACRO",
-      "url": "https://t.me/FinancialJuice/154046"
-    },
-    {
-      "time": "05:17",
-      "text": "OpenAI's latest funding round remains unfilled - Fortune",
-      "url": "https://t.me/FinancialJuice/154045"
-    },
-    {
-      "time": "05:07",
-      "text": "Trump: US willing to cooperate with China on the 'non-elite' chips",
-      "url": "https://t.me/FinancialJuice/154044"
-    },
-    {
-      "time": "05:07",
-      "text": "Trump: Discussed North Korea with China's Xi",
-      "url": "https://t.me/FinancialJuice/154043"
-    },
-    {
-      "time": "05:07",
-      "text": "Trump: Xi is 'inclined to do something' on AI guardrails, we'll make a decision to do them together or separat",
-      "url": "https://t.me/FinancialJuice/154042"
-    },
-    {
-      "time": "05:06",
-      "text": "Trump: China's Xi and I discussed AI guardrails during Tuesday night dinner - Interview",
-      "url": "https://t.me/FinancialJuice/154041"
     }
   ]
 }

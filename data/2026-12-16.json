@@ -1,0 +1,830 @@
+{
+  "generated_at": "2026-12-16 15:34",
+  "raw_items": 489,
+  "unique_items": 478,
+  "elapsed_sec": 6.0,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 99
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 87.5,
+      "count": 50,
+      "cn": 42,
+      "overseas": 8,
+      "resonance": true,
+      "cross": 7,
+      "keywords": [
+        "CPI",
+        "fed",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "15:32",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【印尼央行上调基准利率至6.25% 彰显稳定印尼盾决心】印尼央行连续第二个月上调基准利率，印尼盾持续走软加之美联储更趋鹰派的政策前景，加大了该央行进一步收紧货币政策的压力。印尼央行周三将基准利率上调2",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1914862.d.html"
+        },
+        {
+          "time": "15:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "印尼央行行长：美国货币政策非常鹰派，美联储主席对美国通胀问题显得非常担忧。",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyq7015831.d.html"
+        },
+        {
+          "time": "15:00",
+          "source": "Telegram",
+          "region": "global",
+          "title": "‼ BREAKING: UK CPI YOY ACTUAL 3.6% (FORECAST 3.7%, PREVIOUS 3.6%) $MACRO",
+          "url": "https://t.me/FinancialJuice/153807"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 83.4,
+      "count": 44,
+      "cn": 30,
+      "overseas": 14,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "CPO",
+        "GPU",
+        "anthropic",
+        "nvidia",
+        "openai",
+        "光模块"
+      ],
+      "stocks": [
+        "中科曙光",
+        "中际旭创",
+        "乐鑫科技",
+        "亚信集团",
+        "剑桥科技",
+        "天孚通信"
+      ],
+      "reps": [
+        {
+          "time": "15:26",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【亚洲数据中心贷款料将放缓 受益于AI热潮的银行家开始担心明年奖金】从东南亚数据中心热潮中获利最多的银行家们开始担心业务减速和奖金缩水。新加坡银行尤其已经成为亚洲数据中心项目的首选。数据显示，自202",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1308831.d.html"
+        },
+        {
+          "time": "15:22",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【超声电子：M7/M8级高速覆铜板处于研发测试阶段，800G、1.6T光模块配套PCB在研究跟进中】12月16日，有投资者在互动平台向超声电子（000823.SZ）提问，经过一年多的研发试制，公司储备",
+          "url": "https://finance.sina.com.cn/7x24/"
+        },
+        {
+          "time": "15:00",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+          "url": "https://beincrypto.com/nvidia-stock-retail-investors-long-wait/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 78.9,
+      "count": 28,
+      "cn": 25,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "HBM",
+        "chip",
+        "先进封装",
+        "半导体",
+        "存储",
+        "芯片"
+      ],
+      "stocks": [
+        "中科曙光",
+        "中际旭创",
+        "乐鑫科技",
+        "云南锗业",
+        "亚信集团",
+        "天孚通信"
+      ],
+      "reps": [
+        {
+          "time": "15:24",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【致真存储完成过亿元A轮融资】12月15日，致真存储（北京）科技有限公司宣布完成过亿元A轮融资。本轮融资由鲁信创投领投，青岛城投创投、山东财金创投、山东财金资本、融沛资本、彼岸时代共同参与。资金将重点",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu8070908.d.html"
+        },
+        {
+          "time": "15:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【花旗：调研显示中小型半导体及设备企业看好2027年前景 AI需求未见放缓迹象】花旗发布报告称，该行在纽约半导体行业峰会上与10多家中小型半导体及半导体设备企业进行了交流。花旗指出，受访企业管理层对2",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1889959.d.html"
+        },
+        {
+          "time": "14:03",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 63.7,
+      "count": 14,
+      "cn": 13,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "ETF",
+        "保险"
+      ],
+      "stocks": [
+        "三花智控",
+        "中控技术",
+        "中科曙光",
+        "中际旭创",
+        "乐鑫科技",
+        "亚信集团"
+      ],
+      "reps": [
+        {
+          "time": "15:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【上交所：全力维护市场稳定运行，加强IPO、再融资、融资融券等逆周期调节】据上交所消息，近日，上海证券交易所党委书记、理事长邱勇主持召开党委会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyq6995557.d.html"
+        },
+        {
+          "time": "15:05",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国产芯片、大模型密集“上新”，国产算力进入产品迭代验证期，创业板人工智能ETF华宝（159363）放量大涨】12月16日，创业板人工智能ETF华宝（159363）低开高走，截至收盘涨3.02%，放量",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1283776.d.html"
+        },
+        {
+          "time": "11:40",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 58.8,
+      "count": 10,
+      "cn": 8,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "gold",
+        "silver",
+        "有色",
+        "金价",
+        "铜价",
+        "铝"
+      ],
+      "stocks": [
+        "万顺新材",
+        "云南锗业",
+        "宁德时代"
+      ],
+      "reps": [
+        {
+          "time": "15:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【云南锗业等成立半导体材料公司】企查查APP显示，近日，云南拓鑫半导体材料有限公司成立，法定代表人为黄祖辉，注册资本为1亿元，经营范围包含：电子专用材料研发；电子专用材料制造；新材料技术研发；有色金属",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1884085.d.html"
+        },
+        {
+          "time": "15:07",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【万顺新材：公司电池铝箔产品稳定供应下游头部电池企业】有投资者向万顺新材（300057.SZ）提问，和宁德时代（300750.SZ）的23-26年四年32万吨的铝箔供货协议即将到期，请问目前为止供货量",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1883753.d.html"
+        },
+        {
+          "time": "20:45",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+          "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
+        }
+      ]
+    },
+    {
+      "name": "人形机器人",
+      "heat": 57.9,
+      "count": 9,
+      "cn": 9,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "Optimus",
+        "具身智能",
+        "宇树",
+        "机器人"
+      ],
+      "stocks": [
+        "三花智控",
+        "中控技术",
+        "剑桥科技",
+        "宇树科技",
+        "巨轮智能",
+        "恒立液压"
+      ],
+      "reps": [
+        {
+          "time": "15:01",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyq6987755.d.html"
+        },
+        {
+          "time": "15:27",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
+          "url": "https://finance.eastmoney.com/a/202612163956833662.html"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 57.7,
+      "count": 10,
+      "cn": 7,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "earnings",
+        "guidance",
+        "毛利率",
+        "营收",
+        "财报"
+      ],
+      "stocks": [
+        "先导基电",
+        "北方华创",
+        "大连热电",
+        "新国都",
+        "源杰科技"
+      ],
+      "reps": [
+        {
+          "time": "14:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【小摩维持辉瑞“中性”评级：2027年业绩指引勉强过关 但2028年毛利率恐缩水200个基点】摩根大通在最新研报中指出，辉瑞周二给出的2027年业绩指引总体符合其预期(尽管略低于华尔街市场一致预期)，",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu8046098.d.html"
+        },
+        {
+          "time": "14:05",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "存储芯片涨价预期下调 支付终端厂商成本压力待消化",
+          "url": "https://finance.eastmoney.com/a/202612163956784428.html"
+        },
+        {
+          "time": "13:40",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/merifund-capital-management-monitors-nsa-054000818.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 56.7,
+      "count": 14,
+      "cn": 14,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "旅游",
+        "消费",
+        "零售",
+        "食品",
+        "餐饮"
+      ],
+      "stocks": [
+        "剑桥科技",
+        "拓普集团",
+        "曲江文旅",
+        "桂林旅游",
+        "牧原股份",
+        "茂业商业"
+      ],
+      "reps": [
+        {
+          "time": "15:29",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【79家行业协会与猪业企业联合发起推动生猪市场供需适配的倡议】在今日（12月16日）举行的2026生猪产业发展大会上，中国畜牧业协会联合包括德康农牧、新希望、牧原股份等在内的79家行业协会和猪业企业发",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1312627.d.html"
+        },
+        {
+          "time": "15:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "印尼央行：已准备好采取进一步货币政策措施以维持印尼盾汇率和消费者价格指数稳定。",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1300843.d.html"
+        }
+      ]
+    },
+    {
+      "name": "传媒/游戏",
+      "heat": 50.7,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "IP",
+        "传媒",
+        "影视",
+        "短剧",
+        "票房"
+      ],
+      "stocks": [
+        "剑桥科技",
+        "拓普集团",
+        "曲江文旅",
+        "桂林旅游",
+        "茂业商业",
+        "西安饮食"
+      ],
+      "reps": [
+        {
+          "time": "15:17",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【火山引擎谭待：Seedance超五成收入来自海外】2026火山引擎原动力大会举行。在媒体沟通会上，火山引擎总裁谭待表示，短剧监管新政对Seedance没有太大影响。目前Seedance一半以上收入来",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1897271.d.html"
+        },
+        {
+          "time": "15:01",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyq6987755.d.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 49.7,
+      "count": 8,
+      "cn": 5,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口"
+      ],
+      "stocks": [
+        "光韵达",
+        "比亚迪",
+        "赛力斯",
+        "长城汽车"
+      ],
+      "reps": [
+        {
+          "time": "15:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【查获走私卷烟1亿余支！中澳联合侦破一起跨境、跨国烟草走私案】近日，中国海关缉私部门、中国香港海关与澳大利亚边境执法部门开展联合执法行动，成功侦破一起跨境、跨国烟草走私案，共计查获走私卷烟1亿余支、烟",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1912225.d.html"
+        },
+        {
+          "time": "15:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【光韵达等成立科技新公司 含AI软件开发业务】企查查APP显示，近日，精驰臻恒科技（惠州）有限公司成立，经营范围包含：人工智能应用软件开发；工业自动控制系统装置销售；货物进出口；技术进出口等。企查查股",
+          "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1280473.d.html"
+        },
+        {
+          "time": "13:03",
+          "source": "Telegram",
+          "region": "global",
+          "title": "EU and UK near steel tariff agreement: Brussels trade negotiator",
+          "url": "https://t.me/FinancialJuice/153805"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "源杰科技",
+      "count": 4,
+      "pct": 11.963,
+      "themes": [
+        "AI算力/光模块",
+        "业绩/财报"
+      ]
+    },
+    {
+      "name": "天孚通信",
+      "count": 4,
+      "pct": 6.286,
+      "themes": [
+        "AI算力/光模块",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "云南锗业",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "半导体/存储",
+        "稀土/小金属"
+      ]
+    },
+    {
+      "name": "三花智控",
+      "count": 2,
+      "pct": 4.527,
+      "themes": [
+        "人形机器人",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "拓普集团",
+      "count": 2,
+      "pct": 7.755,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "鲁信创投",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "半导体/存储",
+        "数据要素/信创"
+      ]
+    },
+    {
+      "name": "国城矿业",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "盛屯矿业",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "北大医药",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "创新药/医药"
+      ]
+    },
+    {
+      "name": "长城汽车",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "出海/关税"
+      ]
+    },
+    {
+      "name": "东山精密",
+      "count": 2,
+      "pct": 4.062,
+      "themes": []
+    },
+    {
+      "name": "赛力斯",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "人形机器人",
+        "出海/关税"
+      ]
+    },
+    {
+      "name": "中际旭创",
+      "count": 2,
+      "pct": 6.414,
+      "themes": [
+        "AI算力/光模块",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "新易盛",
+      "count": 2,
+      "pct": 5.37,
+      "themes": [
+        "AI算力/光模块",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "牧原股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "农业/猪价",
+        "消费"
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "name": "维宏股份",
+      "code": "300508",
+      "pct": 20.0,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "卡莱特",
+      "code": "301391",
+      "pct": 19.993,
+      "note": "华为算力概念震荡回升 卡莱特20cm涨停",
+      "time": "13:22",
+      "source": "东财快讯"
+    },
+    {
+      "name": "金钟股份",
+      "code": "301133",
+      "pct": 14.541,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "鼎智科技",
+      "code": "920593",
+      "pct": 12.933,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "汉鑫科技",
+      "code": "920092",
+      "pct": 12.784,
+      "note": "华为算力概念震荡回升 卡莱特20cm涨停",
+      "time": "13:22",
+      "source": "东财快讯"
+    },
+    {
+      "name": "源杰科技",
+      "code": "688498",
+      "pct": 11.963,
+      "note": "【“易中天”合计获资金净流入48.1亿元】Choice数据显示，12月16日，资金净流入额排名前十的个股依次是中际旭创、新易盛、天孚通信、东山精密、源杰科技、三花智控、立讯精密、青山纸业、超声电子、工",
+      "time": "15:26",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "首开股份",
+      "code": "600376",
+      "pct": 10.069,
+      "note": "【12月16日沪深两市涨停分析】创业板指放量上涨1.29%，算力硬件概念全线反弹。首开股份3连板，一图看懂>>",
+      "time": "15:21",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "青山纸业",
+      "code": "600103",
+      "pct": 10.063,
+      "note": "【“易中天”合计获资金净流入48.1亿元】Choice数据显示，12月16日，资金净流入额排名前十的个股依次是中际旭创、新易盛、天孚通信、东山精密、源杰科技、三花智控、立讯精密、青山纸业、超声电子、工",
+      "time": "15:26",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "永杉锂业",
+      "code": "603399",
+      "pct": 10.041,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "鸣志电器",
+      "code": "603728",
+      "pct": 10.009,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "兆威机电",
+      "code": "003021",
+      "pct": 10.002,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    },
+    {
+      "name": "航锦科技",
+      "code": "000818",
+      "pct": 10.0,
+      "note": "【A股收评：创业板指震荡收涨1.29%，能源金属、CPO、元件板块涨幅居前】A股三大指数今日涨跌不一，截至收盘，上证指数跌0.15%，深证成指涨0.32%，创业板指涨1.29%，北证50涨0.39%，",
+      "time": "15:01",
+      "source": "新浪7×24"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "*ST田野",
+      "code": "920023",
+      "pct": 27.907
+    },
+    {
+      "name": "*ST动力",
+      "code": "300152",
+      "pct": 20.513
+    },
+    {
+      "name": "维宏股份",
+      "code": "300508",
+      "pct": 20.0
+    },
+    {
+      "name": "卡莱特",
+      "code": "301391",
+      "pct": 19.993
+    },
+    {
+      "name": "思特奇",
+      "code": "300608",
+      "pct": 19.978
+    },
+    {
+      "name": "豪声电子",
+      "code": "920701",
+      "pct": 16.468
+    },
+    {
+      "name": "金钟股份",
+      "code": "301133",
+      "pct": 14.541
+    },
+    {
+      "name": "鼎智科技",
+      "code": "920593",
+      "pct": 12.933
+    },
+    {
+      "name": "汉鑫科技",
+      "code": "920092",
+      "pct": 12.784
+    },
+    {
+      "name": "德马科技",
+      "code": "688360",
+      "pct": 12.14
+    }
+  ],
+  "hot": [
+    {
+      "title": "11月份经济运行总体平稳",
+      "heat": 1.14
+    },
+    {
+      "title": "油价调整最新测算",
+      "heat": 0.03
+    }
+  ],
+  "overseas": [
+    {
+      "time": "15:22",
+      "text": "UK Government: PM Burnham to set out major change in housing policy in his ten year plan.",
+      "url": "https://t.me/FinancialJuice/153817"
+    },
+    {
+      "time": "15:01",
+      "text": "UK SERVICES CPI YOY ACTUAL 3.7% (FORECAST 3.8%, PREVIOUS 3.7%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153816"
+    },
+    {
+      "time": "15:00",
+      "text": "UK PPI INPUT PRICES MOM ACTUAL -0.5% (FORECAST -0.5%, PREVIOUS 2.2%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153815"
+    },
+    {
+      "time": "15:00",
+      "text": "UK PPI OUTPUT PRICES YOY ACTUAL 5% (FORECAST 5%, PREVIOUS 5.1%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153814"
+    },
+    {
+      "time": "15:00",
+      "text": "UK PPI INPUT PRICES YOY ACTUAL 10% (FORECAST 9.9%, PREVIOUS 10.8%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153813"
+    },
+    {
+      "time": "15:00",
+      "text": "UK PPI OUTPUT PRICES MOM ACTUAL 0.1% (FORECAST -0.1%, PREVIOUS 0.4%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153812"
+    },
+    {
+      "time": "15:00",
+      "text": "UK CORE CPI MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 0.3%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153811"
+    },
+    {
+      "time": "15:00",
+      "text": "❗ UK CORE CPI YOY ACTUAL 2.8% (FORECAST 2.9%, PREVIOUS 2.8%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153810"
+    },
+    {
+      "time": "15:00",
+      "text": "UK CPI MOM ACTUAL -0.3% (FORECAST -0.1%, PREVIOUS 0.5%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153809"
+    },
+    {
+      "time": "15:00",
+      "text": "UK RPI MOM ACTUAL -0.2% (FORECAST -0.2%, PREVIOUS 0.6%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153808"
+    },
+    {
+      "time": "15:00",
+      "text": "‼ BREAKING: UK CPI YOY ACTUAL 3.6% (FORECAST 3.7%, PREVIOUS 3.6%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153807"
+    },
+    {
+      "time": "13:10",
+      "text": "Russian defence ministry: conducted extensive strike on Ukraine’s military targets",
+      "url": "https://t.me/FinancialJuice/153806"
+    },
+    {
+      "time": "13:03",
+      "text": "EU and UK near steel tariff agreement: Brussels trade negotiator",
+      "url": "https://t.me/FinancialJuice/153805"
+    },
+    {
+      "time": "13:00",
+      "text": "India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
+      "url": "https://t.me/FinancialJuice/153804"
+    },
+    {
+      "time": "13:00",
+      "text": "India HSBC December services flash PMI at 57.6, beating forecast 55.8",
+      "url": "https://t.me/FinancialJuice/153802"
+    },
+    {
+      "time": "13:00",
+      "text": "India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5",
+      "url": "https://t.me/FinancialJuice/153803"
+    },
+    {
+      "time": "12:33",
+      "text": "South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit",
+      "url": "https://t.me/FinancialJuice/153801"
+    },
+    {
+      "time": "12:12",
+      "text": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information",
+      "url": "https://t.me/FinancialJuice/153800"
+    }
+  ]
+}

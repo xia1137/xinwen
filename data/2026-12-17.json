@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18 04:07",
+  "generated_at": "2026-12-18 07:00",
   "raw_items": 489,
-  "unique_items": 486,
-  "elapsed_sec": 4.8,
+  "unique_items": 483,
+  "elapsed_sec": 12.8,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,254 +15,174 @@
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 87.6,
-      "count": 61,
-      "cn": 59,
+      "heat": 85.8,
+      "count": 60,
+      "cn": 58,
       "overseas": 2,
       "resonance": true,
       "cross": 5,
       "keywords": [
+        "CPI",
         "fed",
         "inflation",
         "人民币",
         "国债",
-        "汇率",
-        "特朗普"
+        "汇率"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "04:06",
+          "time": "06:52",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "美国总统特朗普：将否决民主党提出的加税方案。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyv1300652.d.html"
+          "title": "【12月18日隔夜要闻一览】 1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0664190.d.html"
         },
         {
-          "time": "04:06",
+          "time": "06:30",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "美国总统特朗普：目前为止很失望，但我们拭目以待。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvzs3219176.d.html"
+          "title": "【周五重要财经信息提醒（以下均为北京时间）】 ① 07:30 日本11月CPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1248965.d.html"
         },
         {
-          "time": "03:40",
+          "time": "03:27",
           "source": "美股RSS",
           "region": "global",
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+          "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+          "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
         }
       ]
     },
     {
       "name": "AI算力/光模块",
-      "heat": 75.5,
-      "count": 44,
-      "cn": 29,
-      "overseas": 15,
+      "heat": 76.9,
+      "count": 45,
+      "cn": 32,
+      "overseas": 13,
       "resonance": true,
-      "cross": 4,
+      "cross": 5,
       "keywords": [
         "GPU",
         "anthropic",
-        "data center",
         "nvidia",
         "openai",
-        "数据中心"
+        "数据中心",
+        "算力"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "03:16",
+          "time": "06:52",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【众议院情报委员会主席：泄露黄仁勋证词者必须承担后果】美国众议院情报委员会主席Rick Crawford在谈及英伟达首席执行官黄仁勋闭门听证会的内容遭泄露一事时表示：“任何被发现泄露上述材料的人都必须",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6258264.d.html"
+          "title": "【12月18日隔夜要闻一览】 1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0664190.d.html"
         },
         {
-          "time": "03:13",
+          "time": "06:43",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1405956.d.html"
+          "title": "【12月18日美股成交前20：英伟达收涨11.75% 成交额518.09亿美元】第2名英伟达收涨11.75%，成交额518.09亿美元。 据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0657604.d.html"
         },
         {
-          "time": "03:42",
-          "source": "美股RSS",
+          "time": "06:05",
+          "source": "Telegram",
           "region": "global",
-          "title": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
-          "url": "https://www.ibtimes.com/alibaba-tencent-us-data-centers-ai-computing-3811023?.tsrc=rss"
+          "title": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permane",
+          "url": "https://t.me/FinancialJuice/154485"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 63.7,
-      "count": 22,
-      "cn": 17,
-      "overseas": 5,
+      "heat": 69.3,
+      "count": 37,
+      "cn": 34,
+      "overseas": 3,
       "resonance": true,
       "cross": 5,
       "keywords": [
-        "EDA",
+        "DRAM",
         "HBM",
+        "NAND",
         "chip",
-        "半导体",
-        "存储",
-        "芯片"
+        "先进封装",
+        "光刻"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "03:49",
+          "time": "06:52",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "美国总统特朗普就芯片问题表示：我们必须加强相关法律。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1421454.d.html"
+          "title": "【12月18日隔夜要闻一览】 1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0664190.d.html"
         },
         {
-          "time": "03:13",
+          "time": "06:43",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1405956.d.html"
+          "title": "【12月18日美股成交前20：英伟达收涨11.75% 成交额518.09亿美元】第2名英伟达收涨11.75%，成交额518.09亿美元。 据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0657604.d.html"
         },
         {
-          "time": "03:21",
+          "time": "06:06",
           "source": "美股RSS",
           "region": "global",
-          "title": "Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "name": "煤炭石油",
-      "heat": 55.9,
-      "count": 13,
-      "cn": 9,
-      "overseas": 4,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "brent",
-        "crude",
-        "natural gas",
-        "wti",
-        "原油",
-        "天然气"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "03:30",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "WTI 1月原油期货收报81.51美元/桶。NYMEX 1月天然气期货收报3.6070美元/百万英热单位。NYMEX 1月汽油期货收报2.4621美元/加仑，NYMEX 1月取暖油期货收报3.3443",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrtu3334129.d.html"
-        },
-        {
-          "time": "02:30",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "上期所原油期货夜盘收涨3.59%，报582.80元人民币/桶。沪金夜盘收涨1.67%，沪银收涨3.65%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6238362.d.html"
-        },
-        {
-          "time": "03:42",
-          "source": "Telegram",
-          "region": "global",
-          "title": "Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%",
-          "url": "https://t.me/FinancialJuice/154442"
+          "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/?.tsrc=rss"
         }
       ]
     },
     {
       "name": "业绩/财报",
-      "heat": 54.5,
-      "count": 14,
-      "cn": 3,
+      "heat": 61.9,
+      "count": 24,
+      "cn": 13,
       "overseas": 11,
       "resonance": true,
       "cross": 3,
       "keywords": [
         "earnings",
+        "毛利率",
         "营收",
         "财报"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "03:13",
+          "time": "06:52",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成】据报道， 英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1405956.d.html"
+          "title": "【12月18日隔夜要闻一览】 1、美国国会议员要求英伟达多名董事及该公司总法律顾问Tim Teter在未来六周内出席国会公开听证会。 2、美国总统特朗普表示，他对美联储非常失望。 3、继众议院之后，美",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0664190.d.html"
         },
         {
-          "time": "03:35",
+          "time": "06:08",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "黑莓预计全年调整后EBITDA 1.71亿美元至1.79亿美元。预计全年经调整基本每股收益0.25美元至0.26美元，预估0.19美元。第三季度经调整毛利率81.1％，预估78.4％。",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyv1366793.d.html"
+        },
+        {
+          "time": "06:38",
           "source": "美股RSS",
           "region": "global",
-          "title": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
-          "url": "https://www.marketbeat.com/articles/from-ai-ambition-to-earnings-acceleration-is-wall-street-underpricing-jabil/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
-        },
-        {
-          "time": "01:22",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【消息称微软3月底Microsoft 365 Copilot付费席位增速明显放缓，9月末约3800万】两名知情人士透露，微软9月末Microsoft 365 Copilot付费席位约为3800万个。该",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenmmu6811447.d.html"
-        }
-      ]
-    },
-    {
-      "name": "政策/监管",
-      "heat": 49.6,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "IPO",
-        "监管"
-      ],
-      "stocks": [
-        "中信建投",
-        "华晟智能"
-      ],
-      "reps": [
-        {
-          "time": "03:53",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
-        },
-        {
-          "time": "01:58",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【英国首相公布“英国希望”十年发展计划】英国首相伯纳姆17日公布名为“英国希望”的十年发展计划，提出扩大公共住房建设、加强公共服务领域监管等措施，以改善民生、促进经济增长。 伯纳姆当天向公众发布该计划",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6224719.d.html"
-        },
-        {
-          "time": "00:13",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "英国首相公布“英国希望”十年发展计划",
-          "url": "https://finance.eastmoney.com/a/202612183958295861.html"
+          "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+          "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss"
         }
       ]
     },
     {
       "name": "军工/航天",
-      "heat": 43.5,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
+      "heat": 57.9,
+      "count": 14,
+      "cn": 10,
+      "overseas": 4,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
         "defense",
         "国防",
@@ -271,70 +191,141 @@
       "stocks": [],
       "reps": [
         {
-          "time": "03:37",
+          "time": "06:56",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【共和党罕见倒戈 美国国会推翻特朗普对爱泼斯坦文件公开法案的否决】继众议院之后，美国参议院也以压倒性多数票推翻了特朗普对旨在公开爱泼斯坦案文件的法案的否决。这两场接连迅速举行的表决，是共和党掌控的国会",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6265098.d.html"
+          "title": "【报道：美军正筹划对古巴采取军事行动 或主要动用特种部队】媒体援引三名现任及一名前任美国官员报道，美国正为可能对古巴采取的军事行动拟定计划，但行动目标及时间仍不明朗。报道称美国国防部长赫格塞思的幕僚长",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaiq3166076.d.html"
         },
         {
-          "time": "02:52",
+          "time": "05:30",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【以军调查称炮弹初速设置过高致联合国部队设施遭炮击】当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查显示，由于人为操作失误，炮弹",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrte0795673.d.html"
+          "title": "【以媒：以色列与德国签署价值约50亿美元防务交易】据以色列媒体报道，以色列国防部17日发表声明说，以色列与德国签署了一项总价约50亿美元的防务交易，以方将向德国提供精确制导导弹。以方称，这是以色列“史",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyw6181770.d.html"
         },
         {
-          "time": "21:31",
+          "time": "06:03",
           "source": "Telegram",
           "region": "global",
-          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
-          "url": "https://t.me/BusinessInsider/1006"
+          "title": "Saudi civil defense issues warning of possible threat in Najran region",
+          "url": "https://t.me/FinancialJuice/154484"
         }
       ]
     },
     {
-      "name": "黄金/有色",
-      "heat": 39.5,
-      "count": 7,
-      "cn": 6,
+      "name": "政策/监管",
+      "heat": 52.2,
+      "count": 12,
+      "cn": 11,
       "overseas": 1,
       "resonance": true,
       "cross": 4,
       "keywords": [
-        "gold",
-        "silver",
-        "铝",
-        "黄金"
+        "IPO",
+        "中央经济工作会议",
+        "监管"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "01:53",
+          "time": "06:39",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "现货黄金突破3710美元/盎司，日内涨1.42%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrte0767404.d.html"
+          "title": "【输油管道企业力推美国合同规则大修】六家美国最大的油气及成品油管道运营商致信立法者表示，他们希望联邦监管机构修改规则，取消禁止在现有基础设施上使用长期运输合同的限制，并称此举将鼓励对老化原油管道的投资",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0655196.d.html"
         },
         {
-          "time": "01:50",
+          "time": "06:30",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "LME期铜收涨360美元，报11998美元/吨。LME期铝收涨63美元，报2706美元/吨。LME期锌收涨116美元，报3508美元/吨。",
-          "url": "https://finance.sina.com.cn/7x24/"
+          "title": "【周五重要财经信息提醒（以下均为北京时间）】 ① 07:30 日本11月CPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1248965.d.html"
         },
         {
-          "time": "03:01",
+          "time": "03:53",
           "source": "美股RSS",
           "region": "global",
-          "title": "Comex Gold, Silver Settle Lower",
-          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 51.2,
+      "count": 17,
+      "cn": 17,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "消费",
+        "零售",
+        "食品"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【输油管道企业力推美国合同规则大修】六家美国最大的油气及成品油管道运营商致信立法者表示，他们希望联邦监管机构修改规则，取消禁止在现有基础设施上使用长期运输合同的限制，并称此举将鼓励对老化原油管道的投资",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0655196.d.html"
+        },
+        {
+          "time": "06:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【周五重要财经信息提醒（以下均为北京时间）】 ① 07:30 日本11月CPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1248965.d.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 49.2,
+      "count": 11,
+      "cn": 8,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气",
+        "油价"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【输油管道企业力推美国合同规则大修】六家美国最大的油气及成品油管道运营商致信立法者表示，他们希望联邦监管机构修改规则，取消禁止在现有基础设施上使用长期运输合同的限制，并称此举将鼓励对老化原油管道的投资",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0655196.d.html"
+        },
+        {
+          "time": "03:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "WTI 1月原油期货收报81.51美元/桶。NYMEX 1月天然气期货收报3.6070美元/百万英热单位。NYMEX 1月汽油期货收报2.4621美元/加仑，NYMEX 1月取暖油期货收报3.3443",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrtu3334129.d.html"
+        },
+        {
+          "time": "22:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Natural Gas Falls on Shifting Weather Forecasts",
+          "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main"
         }
       ]
     },
     {
       "name": "并购重组",
-      "heat": 37.5,
+      "heat": 48.1,
       "count": 7,
       "cn": 5,
       "overseas": 2,
@@ -349,18 +340,18 @@
       "stocks": [],
       "reps": [
         {
-          "time": "02:04",
+          "time": "06:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【亿万富翁德拉希将于破产中失去Optimum控制权】随着这家美国宽带和视频服务提供商于周三深夜申请破产保护以推进180亿美元的债务重组，亿万富翁德拉希（Patrick Drahi）即将失去对Optim",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrte0773429.d.html"
+          "title": "【并购贷款成上市公司产业整合重要融资选项】自2025年12月31日国家金融监督管理总局发布《商业银行并购贷款管理办法》以来，“并购贷款”便频频出现在上市公司的公告中。不完全统计发现，截至12月17日，",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepahy0667647.d.html"
         },
         {
-          "time": "02:00",
+          "time": "06:23",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【量化巨头Two Sigma创始人酝酿股权出售 寻求远超200亿美元的公司估值】量化交易公司Two Sigma Investments两位关系不睦的创始人正在推进一项可能带来重大变革的股权出售交易，对",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrtu3297016.d.html"
+          "title": "【优化国有经济布局结构，地方国资国企改革密集落子】新一轮国资国企改革正在地方层面进入密集“施工期”。近一个月内，京东方A等地方国资委实控上市公司国有股权接连划转，天津津贸集团、辽宁黄金集团及多地数据集",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1245039.d.html"
         },
         {
           "time": "20:30",
@@ -372,79 +363,77 @@
       ]
     },
     {
-      "name": "消费",
-      "heat": 36.2,
-      "count": 6,
-      "cn": 6,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 4,
+      "name": "出海/关税",
+      "heat": 43.9,
+      "count": 11,
+      "cn": 9,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
       "keywords": [
-        "消费",
-        "食品"
+        "sanctions",
+        "tariff",
+        "出口"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "03:34",
+          "time": "06:28",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【Meta 计划 2027 年上半年推出企业版 Muse AI 助手】据 Meta 首席产品官克里斯・考克斯一份规划公司 2027 年 AI 路线图的内部备忘录显示，Meta 计划在明年上半年面向大型",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6264206.d.html"
+          "title": "美光科技首席执行官： 出口管制、数据中心监管规则以及消费端需求走弱，将造成 2027 年、2028 年行业整体潜在市场规模需求出现个位数比例的缩减。",
+          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepaht1248221.d.html"
         },
         {
-          "time": "03:04",
+          "time": "05:45",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "墨西哥央行：在当前经济存在闲置产能的条件下，汇率波动向消费价格的传导将较为有限。",
-          "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6253051.d.html"
+          "title": "新西兰11月12个月贸易帐 -85.61亿纽元，前值 -75.19亿纽元。 新西兰11月进口 87亿纽元，前值 97.2亿纽元。 新西兰11月贸易帐 -13.41亿纽元，前值 -27.72亿纽元。 新",
+          "url": "https://finance.sina.com.cn/7x24/"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         }
       ]
     }
   ],
   "mentioned": [
     {
+      "name": "万华化学",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "思特威",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "贵州茅台",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "宁德时代",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "千里科技",
+      "count": 1,
+      "pct": 10.029,
+      "themes": []
+    },
+    {
       "name": "宇信科技",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "中信建投",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "政策/监管"
-      ]
-    },
-    {
-      "name": "高新发展",
-      "count": 1,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "大连热电",
-      "count": 1,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "新华百货",
-      "count": 1,
-      "pct": 10.04,
-      "themes": []
-    },
-    {
-      "name": "华晟智能",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "政策/监管"
-      ]
-    },
-    {
-      "name": "天齐锂业",
       "count": 1,
       "pct": null,
       "themes": []
@@ -460,22 +449,16 @@
       "count": 1,
       "pct": null,
       "themes": []
-    },
-    {
-      "name": "中国银行",
-      "count": 1,
-      "pct": null,
-      "themes": []
     }
   ],
   "cross": [
     {
-      "name": "新华百货",
-      "code": "600785",
-      "pct": 10.04,
-      "note": "新华百货龙虎榜：营业部净买入3246.99万元",
-      "time": "21:35",
-      "source": "同花顺要闻"
+      "name": "千里科技",
+      "code": "601777",
+      "pct": 10.029,
+      "note": "连续2天一字涨停！千里科技 回应“JEPA”模型热度",
+      "time": "00:38",
+      "source": "东财快讯"
     }
   ],
   "gainers": [
@@ -533,111 +516,111 @@
   "hot": [
     {
       "title": "A股再现奇葩炒作",
-      "heat": 0.49
+      "heat": 0.55
     },
     {
       "title": "特朗普感慨拼命盖楼不如芯片赚钱",
-      "heat": 0.05
+      "heat": 0.03
     },
     {
       "title": "陕西商洛严禁年底违规使用医保基金",
-      "heat": 0.01
+      "heat": 0.02
     },
     {
       "title": "又见地方银行存款降息",
-      "heat": 0.01
+      "heat": 0.02
     }
   ],
   "overseas": [
     {
-      "time": "04:06",
-      "text": "Trump: Would veto democrats higher tax proposal.",
-      "url": "https://t.me/FinancialJuice/154457"
+      "time": "06:52",
+      "text": "IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disburseme",
+      "url": "https://t.me/FinancialJuice/154490"
     },
     {
-      "time": "04:04",
-      "text": "Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery",
-      "url": "https://t.me/FinancialJuice/154456"
+      "time": "06:52",
+      "text": "IMF: executive board completes initial review of 36-month extended fund facility for Bolivia",
+      "url": "https://t.me/FinancialJuice/154489"
     },
     {
-      "time": "04:03",
-      "text": "House China Panel Chair Moolenaar writes to data-labelling companies on China sales.",
-      "url": "https://t.me/FinancialJuice/154455"
+      "time": "06:35",
+      "text": "Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering",
+      "url": "https://t.me/FinancialJuice/154488"
     },
     {
-      "time": "04:02",
-      "text": "US Energy Secretary Wright: There have not been any meaningful sales of Venezuela oil to China this year.",
-      "url": "https://t.me/FinancialJuice/154454"
+      "time": "06:34",
+      "text": "Claude: certified queries and live sharing in Claude data now broadly accessible - website",
+      "url": "https://t.me/FinancialJuice/154487"
     },
     {
-      "time": "04:02",
-      "text": "US Energy Secretary Wright: President Trump would 'love to see' more US, Venezuelan and Western Hemisphere oil",
-      "url": "https://t.me/FinancialJuice/154453"
+      "time": "06:06",
+      "text": "Saudi civil defence: danger has passed in Najran province",
+      "url": "https://t.me/FinancialJuice/154486"
     },
     {
-      "time": "04:02",
-      "text": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX",
-      "url": "https://t.me/FinancialJuice/154452"
+      "time": "06:05",
+      "text": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permane",
+      "url": "https://t.me/FinancialJuice/154485"
     },
     {
-      "time": "04:01",
-      "text": "Israeli PM Eisenkot meets with CENTCOM Commander Cooper.",
-      "url": "https://t.me/FinancialJuice/154451"
+      "time": "06:03",
+      "text": "Saudi civil defense issues warning of possible threat in Najran region",
+      "url": "https://t.me/FinancialJuice/154484"
     },
     {
-      "time": "03:57",
-      "text": "Trump on China: Pact will be extended if we make the right deal.",
-      "url": "https://t.me/FinancialJuice/154450"
+      "time": "06:03",
+      "text": "LFL: core financial systems remained unaffected",
+      "url": "https://t.me/FinancialJuice/154483"
     },
     {
-      "time": "03:56",
-      "text": "Trump: Think we'll extend China trade pact; expecting to extend it beyond January 10th.",
-      "url": "https://t.me/FinancialJuice/154449"
+      "time": "06:03",
+      "text": "Saudi Arabia warns of possible threat in Najran province",
+      "url": "https://t.me/FinancialJuice/154482"
     },
     {
-      "time": "03:55",
-      "text": "Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.",
-      "url": "https://t.me/FinancialJuice/154448"
+      "time": "06:03",
+      "text": "LFL: disabled in-store and distribution center systems",
+      "url": "https://t.me/FinancialJuice/154481"
     },
     {
-      "time": "03:55",
-      "text": "Trump: If China doesn't do AI guardrails, we don't want to.",
-      "url": "https://t.me/FinancialJuice/154447"
+      "time": "06:02",
+      "text": "Lfl reports unauthorized access to IT environment on Nov. 27",
+      "url": "https://t.me/FinancialJuice/154480"
     },
     {
-      "time": "03:53",
-      "text": "Trump: Have a good relationship with China’s President Xi.",
-      "url": "https://t.me/FinancialJuice/154446"
+      "time": "06:01",
+      "text": "Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings",
+      "url": "https://t.me/FinancialJuice/154479"
     },
     {
-      "time": "03:50",
-      "text": "Trump on chips: We have to strengthen up laws.",
-      "url": "https://t.me/FinancialJuice/154445"
+      "time": "05:51",
+      "text": "Micron has made advanced payments to ASML for litho tools $MU",
+      "url": "https://t.me/FinancialJuice/154478"
     },
     {
-      "time": "03:49",
-      "text": "Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA",
-      "url": "https://t.me/FinancialJuice/154444"
+      "time": "05:47",
+      "text": "New Zealand Trade Balance November Report",
+      "url": "https://t.me/FinancialJuice/154477"
     },
     {
-      "time": "03:44",
-      "text": "Trump: Lutnick defended himself very well.",
-      "url": "https://t.me/FinancialJuice/154443"
+      "time": "05:46",
+      "text": "FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent tran",
+      "url": "https://t.me/FinancialJuice/154476"
     },
     {
-      "time": "03:42",
-      "text": "Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%",
-      "url": "https://t.me/FinancialJuice/154442"
+      "time": "05:45",
+      "text": "NEW ZEALAND TRADE BALANCE ACTUAL -1,341.0M (FORECAST -, PREVIOUS -2,772.0M) $MACRO",
+      "url": "https://t.me/FinancialJuice/154475"
     },
     {
-      "time": "03:40",
-      "text": "WATCH LIVE: Trump Speaks",
-      "url": "https://t.me/FinancialJuice/154441"
+      "time": "05:45",
+      "text": "NEW ZEALAND IMPORTS ACTUAL 8.70B (FORECAST -, PREVIOUS 9.72B ,REVISION 9.71B) $MACRO",
+      "url": "https://t.me/FinancialJuice/154474"
     },
     {
-      "time": "03:39",
-      "text": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
-      "url": "https://t.me/FinancialJuice/154440"
+      "time": "05:45",
+      "text": "NEW ZEALAND EXPORTS ACTUAL 7.36B (FORECAST -, PREVIOUS 6.95B ,REVISION 6.87B) $MACRO",
+      "url": "https://t.me/FinancialJuice/154473"
     }
   ]
 }

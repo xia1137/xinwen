@@ -1,0 +1,691 @@
+{
+  "generated_at": "2026-12-20 03:25",
+  "raw_items": 488,
+  "unique_items": 481,
+  "elapsed_sec": 5.2,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 98
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 70.9,
+      "count": 30,
+      "cn": 27,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "fed",
+        "inflation",
+        "rate hike",
+        "人民币",
+        "国债",
+        "汇率"
+      ],
+      "stocks": [
+        "中国银行"
+      ],
+      "reps": [
+        {
+          "time": "02:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国总统特朗普在通话中对调查进展缓慢表达了不满。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyk9368380.d.html"
+        },
+        {
+          "time": "02:10",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国总统特朗普与司法部长布兰奇就针对其对手的调查进行了30分钟“激烈”通话。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcyn3935641.d.html"
+        },
+        {
+          "time": "00:57",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+          "url": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 59.9,
+      "count": 31,
+      "cn": 30,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "defense",
+        "军工",
+        "卫星",
+        "商业航天",
+        "国防",
+        "大飞机"
+      ],
+      "stocks": [
+        "太平洋",
+        "盛邦安全"
+      ],
+      "reps": [
+        {
+          "time": "01:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "市场资讯：伊朗对峙可能使美国国防法案65年来首次受阻。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcwz9997090.d.html"
+        },
+        {
+          "time": "02:10",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场",
+          "url": "https://finance.eastmoney.com/a/202612203959792259.html"
+        },
+        {
+          "time": "21:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
+          "url": "https://t.me/BusinessInsider/1006"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 52.5,
+      "count": 16,
+      "cn": 11,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "GPU",
+        "ai capex",
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai"
+      ],
+      "stocks": [
+        "中国联通"
+      ],
+      "reps": [
+        {
+          "time": "01:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "Anthropic：正在调查Claude iOS应用中使用Apple登录的问题。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcwz9996772.d.html"
+        },
+        {
+          "time": "01:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "Anthropic：部分用户无法在Claude iOS应用上通过Apple登录。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcwz9996743.d.html"
+        },
+        {
+          "time": "02:25",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+          "url": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 51.3,
+      "count": 14,
+      "cn": 14,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "中央经济工作会议",
+        "政治局",
+        "监管",
+        "证监会"
+      ],
+      "stocks": [
+        "百胜智能"
+      ],
+      "reps": [
+        {
+          "time": "02:50",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "儿童手表该做加法还是减法 《儿童手表安全技术要求》明年落地 AI功能受监管",
+          "url": "https://finance.eastmoney.com/a/202612203959791848.html"
+        },
+        {
+          "time": "00:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【智利勒令英美资源集团旗下铜矿停产10天 加剧全球铜供应担忧】英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。该国环境监管机",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxsn9432261.d.html"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 48.9,
+      "count": 11,
+      "cn": 11,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "家电",
+        "旅游",
+        "消费",
+        "零售"
+      ],
+      "stocks": [
+        "上海钢联",
+        "中际旭创",
+        "长鑫科技"
+      ],
+      "reps": [
+        {
+          "time": "22:32",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高】国家电投集团消息，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkm8696593.d.html"
+        },
+        {
+          "time": "22:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【赖茅酒（臻信）新品正式登陆i茅台】12月19日晚间，贵州茅台旗下赖茅官微发布消息，53%vol 500ml赖茅酒（臻信）新品正式发布。据了解，该产品已同步上线i茅台以及赖茅抖音、天猫、京东等电商官方",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestih0123995.d.html"
+        }
+      ]
+    },
+    {
+      "name": "电力/储能",
+      "heat": 48.2,
+      "count": 10,
+      "cn": 9,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "power grid",
+        "火电",
+        "电力",
+        "电网"
+      ],
+      "stocks": [
+        "东方电气"
+      ],
+      "reps": [
+        {
+          "time": "23:17",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【也门胡塞武装称袭击沙特三座发电站】也门胡塞武装19日称，该组织袭击了沙特阿拉伯西南部贾赞地区的三座发电站，造成大面积破坏和停电。 胡塞武装军事发言人叶海亚·萨雷亚当日在该组织控制的马西拉电视台发表声",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkq9536894.d.html"
+        },
+        {
+          "time": "22:32",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时 创历史新高】国家电投集团消息，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkm8696593.d.html"
+        },
+        {
+          "time": "23:33",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+          "url": "https://www.fool.com/investing/2026/12/19/america-s-biggest-power-grid-just-warned-of-2027-ai-blackouts-3-dividend-stocks-getting-paid-to-keep-the-lights-on/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 46.7,
+      "count": 8,
+      "cn": 6,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "gold",
+        "silver",
+        "锂矿",
+        "黄金"
+      ],
+      "stocks": [
+        "潮宏基",
+        "紫金矿业",
+        "老凤祥",
+        "融捷股份"
+      ],
+      "reps": [
+        {
+          "time": "02:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "The More Gold And Silver Crash, The More I Buy",
+          "url": "https://seekingalpha.com/article/4979188-the-more-gold-and-silver-crash-the-more-i-buy?source=feed_all_articles"
+        },
+        {
+          "time": "14:43",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "省委书记的行程表里，藏着湖南新能源的一盘大棋",
+          "url": "https://finance.eastmoney.com/a/202612193959737773.html"
+        },
+        {
+          "time": "14:24",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "金饰克价微跌，周生生克价1110元",
+          "url": "https://money.eastmoney.com/a/202612193959739669.html"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 44.6,
+      "count": 8,
+      "cn": 6,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "chip",
+        "半导体",
+        "芯片"
+      ],
+      "stocks": [
+        "阿为特"
+      ],
+      "reps": [
+        {
+          "time": "02:40",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+          "url": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss"
+        },
+        {
+          "time": "20:36",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【人工智能产业科协在杭州成立】12月19日，全国首个产业科协——人工智能产业科协在杭州成立。 据悉，人工智能产业科协首批成员单位有47家，覆盖算力与芯片、基础大模型与平台、机器视觉与语音、行业应用、具",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespap8752911.d.html"
+        },
+        {
+          "time": "19:47",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【台舆论称特朗普提中国台湾并非口误】当地时间12月18日，美国总统特朗普在海湖庄园表示，“我们不生产芯片，芯片是中国生产的，确切地说是在台湾，是在中国生产的。目前Blackwell（英伟达AI芯片）架",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9524666.d.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 40.9,
+      "count": 11,
+      "cn": 6,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "brent",
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "23:45",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【伊朗称霍尔木兹海峡东部两艘“违规”油轮爆炸，涉事油轮增至四艘】伊朗革命卫队海军公共关系部表示，过去数小时内，两艘违规油轮在霍尔木兹海峡东部以船对船（STS）方式转运原油时发生爆炸并起火。包括这两艘船",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesxsi8603750.d.html"
+        },
+        {
+          "time": "23:00",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【伊拉克以石油资源吸引埃克森美孚雪佛龙，与欧佩克关系趋冷】伊拉克正提供利润丰厚的新合同，以吸引美国石油公司重返其庞大的原油油田。伊拉克领导人称，此举将增加收入，并有助于为绕过霍尔木兹海峡的管道提供资金",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestih0161277.d.html"
+        },
+        {
+          "time": "03:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+          "url": "https://t.me/FinancialJuice/154704"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 37.1,
+      "count": 9,
+      "cn": 7,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口",
+        "出海",
+        "反倾销"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:51",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "也门胡塞武装表示，为回应拉斯伊萨港遭袭，所有沙特红海港口都可能成为打击目标。",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketcxa0018860.d.html"
+        },
+        {
+          "time": "22:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "欧盟外交与安全政策高级代表卡拉斯：俄罗斯最近在罗马尼亚水域袭击商船，进一步证明莫斯科无意结束战争。欧盟继续呼吁黑海停火，以保障粮食出口安全通行。俄罗斯袭击了对全球粮食安全至关重要的航运路线。",
+          "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkq9523569.d.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "东方电气",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "电力/储能"
+      ]
+    },
+    {
+      "name": "海看股份",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "优迅股份",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "铁建重工",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中国银行",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "中国联通",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块"
+      ]
+    },
+    {
+      "name": "上海钢联",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "联域股份",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "百胜智能",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "银行/利率"
+      ]
+    },
+    {
+      "name": "长鑫科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "中际旭创",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "江天科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "太平洋",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "军工/航天"
+      ]
+    },
+    {
+      "name": "盛邦安全",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "军工/航天",
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "宁德时代",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    }
+  ],
+  "cross": [],
+  "gainers": [
+    {
+      "name": "N泓毅",
+      "code": "920097",
+      "pct": 22.239
+    },
+    {
+      "name": "思创智联",
+      "code": "300078",
+      "pct": 20.175
+    },
+    {
+      "name": "康芝药业",
+      "code": "300086",
+      "pct": 20.087
+    },
+    {
+      "name": "中创环保",
+      "code": "300056",
+      "pct": 20.026
+    },
+    {
+      "name": "新迅达",
+      "code": "300518",
+      "pct": 19.987
+    },
+    {
+      "name": "*ST仕净",
+      "code": "301030",
+      "pct": 19.838
+    },
+    {
+      "name": "科创信息",
+      "code": "300730",
+      "pct": 13.212
+    },
+    {
+      "name": "百迈科",
+      "code": "920268",
+      "pct": 11.529
+    },
+    {
+      "name": "世纪鼎利",
+      "code": "300050",
+      "pct": 10.642
+    },
+    {
+      "name": "*ST宝馨",
+      "code": "002514",
+      "pct": 10.241
+    }
+  ],
+  "hot": [
+    {
+      "title": "A股市场底还有多远",
+      "heat": 0.02
+    },
+    {
+      "title": "付鹏：高利率持续比加息更可怕",
+      "heat": 0.01
+    }
+  ],
+  "overseas": [
+    {
+      "time": "03:50",
+      "text": "South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocat",
+      "url": "https://t.me/FinancialJuice/154709"
+    },
+    {
+      "time": "03:43",
+      "text": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
+      "url": "https://t.me/FinancialJuice/154708"
+    },
+    {
+      "time": "03:32",
+      "text": "NYMEX Nat Gas January futures settle at $3.5710/mmbtu",
+      "url": "https://t.me/FinancialJuice/154707"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX gasoline January futures settle at $2.4526 a gallon",
+      "url": "https://t.me/FinancialJuice/154706"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX diesel January futures settle at $3.3316 a gallon",
+      "url": "https://t.me/FinancialJuice/154705"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+      "url": "https://t.me/FinancialJuice/154704"
+    },
+    {
+      "time": "02:43",
+      "text": "Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan",
+      "url": "https://t.me/FinancialJuice/154703"
+    },
+    {
+      "time": "02:39",
+      "text": "Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chi",
+      "url": "https://t.me/FinancialJuice/154701"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.",
+      "url": "https://t.me/FinancialJuice/154699"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data c",
+      "url": "https://t.me/FinancialJuice/154700"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO",
+      "url": "https://t.me/FinancialJuice/154698"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO",
+      "url": "https://t.me/FinancialJuice/154697"
+    },
+    {
+      "time": "01:49",
+      "text": "The US adds Megaspeed International Indonesia to the entity list.",
+      "url": "https://t.me/FinancialJuice/154696"
+    },
+    {
+      "time": "01:43",
+      "text": "US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UA",
+      "url": "https://t.me/FinancialJuice/154695"
+    },
+    {
+      "time": "01:40",
+      "text": "Fitch Ratings: Developed Europe 2027 credit performance to be uneven",
+      "url": "https://t.me/FinancialJuice/154694"
+    },
+    {
+      "time": "01:18",
+      "text": "Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings",
+      "url": "https://t.me/FinancialJuice/154693"
+    },
+    {
+      "time": "01:17",
+      "text": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
+      "url": "https://t.me/FinancialJuice/154692"
+    },
+    {
+      "time": "01:14",
+      "text": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
+      "url": "https://t.me/FinancialJuice/154691"
+    }
+  ]
+}

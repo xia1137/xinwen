@@ -1,0 +1,743 @@
+{
+  "generated_at": "2026-12-21 03:41",
+  "raw_items": 490,
+  "unique_items": 473,
+  "elapsed_sec": 9.4,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 100
+  },
+  "themes": [
+    {
+      "name": "AI算力/光模块",
+      "heat": 69.8,
+      "count": 31,
+      "cn": 23,
+      "overseas": 8,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai",
+        "液冷",
+        "算力"
+      ],
+      "stocks": [
+        "东吴证券",
+        "中国移动",
+        "利元亨",
+        "艾布鲁",
+        "陆家嘴"
+      ],
+      "reps": [
+        {
+          "time": "03:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "Scale AI的一项新基准测试显示，Anthropic、谷歌和Meta的模型在诚实性、记忆力和社交线索方面表现不佳，即便是表现最好的模型也仅解决了51.8%的日常通用任务。",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevpfh8755457.d.html"
+        },
+        {
+          "time": "02:58",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英伟达将协助在以色列建立人工智能研究中心，用于预测心理健康风险。",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevpfh8741753.d.html"
+        },
+        {
+          "time": "03:05",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+          "url": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "宏观/美联储",
+      "heat": 69.2,
+      "count": 27,
+      "cn": 25,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "fed",
+        "inflation",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普"
+      ],
+      "stocks": [
+        "兴业证券"
+      ],
+      "reps": [
+        {
+          "time": "03:26",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "对冲基金富豪比尔·阿克曼：为什么不从政府持有的房利美和房地美股份中拿出一部分，投入特朗普账户，让下一代在为第一套房储蓄上抢得先机？假设第一季度上市，我们估计将创造超过4000亿美元的股份价值。",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevpfk3241013.d.html"
+        },
+        {
+          "time": "02:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度】美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，以及卢特尼克对英伟达先进芯片如何流出的处理方",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxq1482659.d.html"
+        },
+        {
+          "time": "02:37",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+          "url": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 64.5,
+      "count": 23,
+      "cn": 22,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "IPO",
+        "中央经济工作会议",
+        "发改委",
+        "政治局",
+        "监管",
+        "证监会"
+      ],
+      "stocks": [
+        "*ST晶华",
+        "中信建投",
+        "协创数据",
+        "国泰海通",
+        "安德利",
+        "广发证券"
+      ],
+      "reps": [
+        {
+          "time": "01:57",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "安德利1.176亿元“卖子”：接盘方资不抵债 主业承压下的腾挪与人事更迭",
+          "url": "https://finance.eastmoney.com/a/202612203959904352.html"
+        },
+        {
+          "time": "01:04",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决】在围绕英伟达首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进人工智能(AI)芯片及设备的新出口管制法案。一名参议院助手表示，参议院通",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxn3317072.d.html"
+        },
+        {
+          "time": "01:03",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
+          "url": "https://www.fool.com/investing/2026/12/20/5-years-after-its-ipo-how-is-planet-labs-living-up-to-the-hype-in-fiscal-2027/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 58.7,
+      "count": 16,
+      "cn": 16,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "以旧换新",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
+      ],
+      "stocks": [
+        "中信建投",
+        "中信证券",
+        "国盛证券",
+        "大西洋"
+      ],
+      "reps": [
+        {
+          "time": "22:35",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国盛证券： 市场近三分之一行业的日线级别下跌已足够充分，我们认为市场的本轮反弹有望确认日线级别反弹 】国盛证券金融工程团队发布研报指出，本周，上证指数周五收于3619.74点，全周下跌0.26%。在",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevars1509806.d.html"
+        },
+        {
+          "time": "22:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国参议院否决特朗普对联邦贸易委员会委员的提名】美国参议院否决了特朗普提名克里斯·穆法里奇出任美国联邦贸易委员会（FTC）委员的任命，四名共和党参议员与民主党人共同反对该提名。FTC依法由五名委员组",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevarn8884532.d.html"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 54.0,
+      "count": 11,
+      "cn": 9,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "ETF",
+        "两融",
+        "保险",
+        "公募",
+        "券商",
+        "平准基金"
+      ],
+      "stocks": [
+        "中信建投",
+        "中信证券",
+        "太平洋",
+        "广发证券",
+        "招商证券",
+        "杭州热电"
+      ],
+      "reps": [
+        {
+          "time": "02:11",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "厄尔尼诺扰动气候风险 保险业前置风控对冲赔付压力",
+          "url": "https://insurance.eastmoney.com/a/202612213959933492.html"
+        },
+        {
+          "time": "02:52",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Harbor SMID Cap Value ETF Q3 2026 Portfolio Performance",
+          "url": "https://seekingalpha.com/article/4979299-harbor-smid-cap-value-etf-q3-2026-portfolio-performance?source=feed_all_articles"
+        },
+        {
+          "time": "00:47",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "“守收益”取代“冲排名”！今年公募冠军排位赛“画风”变了",
+          "url": "https://finance.eastmoney.com/a/202612203959878235.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 52.5,
+      "count": 13,
+      "cn": 8,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "brent",
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气"
+      ],
+      "stocks": [
+        "国盛证券"
+      ],
+      "reps": [
+        {
+          "time": "01:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "也门胡塞武装称袭击了沙特阿拉伯吉达的天然气公司、吉赞港和利雅得地区东西向管道上的泵站。沙特未证实胡塞武装声明。",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxq1470224.d.html"
+        },
+        {
+          "time": "02:37",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+          "url": "https://finance.eastmoney.com/a/202612213959937971.html"
+        },
+        {
+          "time": "03:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+          "url": "https://t.me/FinancialJuice/154704"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 51.4,
+      "count": 24,
+      "cn": 23,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "defense",
+        "军工",
+        "商业航天",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [
+        "国盛证券"
+      ],
+      "reps": [
+        {
+          "time": "03:37",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "俄罗斯在乌克兰致4人死亡，基辅以200架无人机和导弹袭击克里米亚刻赤大桥。",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevpfh8757821.d.html"
+        },
+        {
+          "time": "01:57",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【艾森科特给特朗普的信息：我不会糊弄你】以色列总理艾森科特周二在将与特朗普首次面对面会晤时，最先要说的事情之一就是：我对你永远实话实说。据一位了解这位新总理想法的高级以色列官员透露，他将表示：“我想建",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxk8845138.d.html"
+        },
+        {
+          "time": "21:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
+          "url": "https://t.me/BusinessInsider/1006"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 47.1,
+      "count": 5,
+      "cn": 4,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "guidance",
+        "净利润",
+        "营收"
+      ],
+      "stocks": [
+        "剑桥科技",
+        "国泰海通",
+        "安德利",
+        "永鼎股份"
+      ],
+      "reps": [
+        {
+          "time": "01:57",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "安德利1.176亿元“卖子”：接盘方资不抵债 主业承压下的腾挪与人事更迭",
+          "url": "https://finance.eastmoney.com/a/202612203959904352.html"
+        },
+        {
+          "time": "01:58",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Red Cat Holdings: The Guidance Withdrawal Is Concerning",
+          "url": "https://seekingalpha.com/article/4979296-red-cat-holdings-stock-guidance-withdrawal-concerning?source=feed_all_articles"
+        },
+        {
+          "time": "22:13",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【宇隆科技：首次公开发行股票并在创业板上市】宇隆科技公告称，公司首次公开发行股票并在创业板上市申请已获深交所上市委审议通过及中国证监会同意注册。本次发行股票数量为12910.08万股，占发行后总股本的",
+          "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevars1499294.d.html"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 46.2,
+      "count": 13,
+      "cn": 7,
+      "overseas": 6,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "HBM",
+        "chip",
+        "半导体",
+        "芯片"
+      ],
+      "stocks": [
+        "华康洁净"
+      ],
+      "reps": [
+        {
+          "time": "02:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度】美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，以及卢特尼克对英伟达先进芯片如何流出的处理方",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxq1482659.d.html"
+        },
+        {
+          "time": "03:06",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "time": "01:09",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【卢特尼克因英伟达芯片问题再遭共和党批评】美国共和党参议员批评商务部长卢特尼克对其部门芯片出口管制的处理，质疑他关于先进英伟达芯片去向的解释。参议员吉姆·班克斯拒绝卢特尼克把责任推给特朗普政府其他官员",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxn3319808.d.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 45.3,
+      "count": 15,
+      "cn": 13,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "出口",
+        "出海",
+        "港口"
+      ],
+      "stocks": [
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "02:20",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度】美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，以及卢特尼克对英伟达先进芯片如何流出的处理方",
+          "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxq1482659.d.html"
+        },
+        {
+          "time": "02:37",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+          "url": "https://finance.eastmoney.com/a/202612213959937971.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "太平洋",
+      "count": 3,
+      "pct": null,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "中信建投",
+      "count": 3,
+      "pct": null,
+      "themes": [
+        "出海/关税",
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "东吴证券",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块"
+      ]
+    },
+    {
+      "name": "ST棕榈",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "科德教育",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "风险事件"
+      ]
+    },
+    {
+      "name": "上海钢联",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "中信证券",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "消费"
+      ]
+    },
+    {
+      "name": "璞泰来",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "固态电池"
+      ]
+    },
+    {
+      "name": "国盛证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "军工/航天",
+        "消费"
+      ]
+    },
+    {
+      "name": "中国移动",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "安德利",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "业绩/财报",
+        "并购重组"
+      ]
+    },
+    {
+      "name": "复星医药",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "创新药/医药"
+      ]
+    },
+    {
+      "name": "国泰海通",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "业绩/财报",
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "兴业证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储",
+        "银行/利率"
+      ]
+    },
+    {
+      "name": "广发证券",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "政策/监管"
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "name": "电子城",
+      "code": "600658",
+      "pct": 9.949,
+      "note": "北京首个人工智能安全产业园开园",
+      "time": "16:35",
+      "source": "东财快讯"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "N泓毅",
+      "code": "920097",
+      "pct": 22.239
+    },
+    {
+      "name": "思创智联",
+      "code": "300078",
+      "pct": 20.175
+    },
+    {
+      "name": "康芝药业",
+      "code": "300086",
+      "pct": 20.087
+    },
+    {
+      "name": "中创环保",
+      "code": "300056",
+      "pct": 20.026
+    },
+    {
+      "name": "新迅达",
+      "code": "300518",
+      "pct": 19.987
+    },
+    {
+      "name": "*ST仕净",
+      "code": "301030",
+      "pct": 19.838
+    },
+    {
+      "name": "科创信息",
+      "code": "300730",
+      "pct": 13.212
+    },
+    {
+      "name": "百迈科",
+      "code": "920268",
+      "pct": 11.529
+    },
+    {
+      "name": "世纪鼎利",
+      "code": "300050",
+      "pct": 10.642
+    },
+    {
+      "name": "*ST宝馨",
+      "code": "002514",
+      "pct": 10.241
+    }
+  ],
+  "hot": [
+    {
+      "title": "今年最后一次油价调价有望迎大跌",
+      "heat": 0.06
+    },
+    {
+      "title": "美联储2027年或再加息两次谁将受冲击",
+      "heat": 0.01
+    }
+  ],
+  "overseas": [
+    {
+      "time": "03:50",
+      "text": "South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocat",
+      "url": "https://t.me/FinancialJuice/154709"
+    },
+    {
+      "time": "03:43",
+      "text": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
+      "url": "https://t.me/FinancialJuice/154708"
+    },
+    {
+      "time": "03:32",
+      "text": "NYMEX Nat Gas January futures settle at $3.5710/mmbtu",
+      "url": "https://t.me/FinancialJuice/154707"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX gasoline January futures settle at $2.4526 a gallon",
+      "url": "https://t.me/FinancialJuice/154706"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX diesel January futures settle at $3.3316 a gallon",
+      "url": "https://t.me/FinancialJuice/154705"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+      "url": "https://t.me/FinancialJuice/154704"
+    },
+    {
+      "time": "02:43",
+      "text": "Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan",
+      "url": "https://t.me/FinancialJuice/154703"
+    },
+    {
+      "time": "02:39",
+      "text": "Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chi",
+      "url": "https://t.me/FinancialJuice/154701"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.",
+      "url": "https://t.me/FinancialJuice/154699"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data c",
+      "url": "https://t.me/FinancialJuice/154700"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO",
+      "url": "https://t.me/FinancialJuice/154698"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO",
+      "url": "https://t.me/FinancialJuice/154697"
+    },
+    {
+      "time": "01:49",
+      "text": "The US adds Megaspeed International Indonesia to the entity list.",
+      "url": "https://t.me/FinancialJuice/154696"
+    },
+    {
+      "time": "01:43",
+      "text": "US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UA",
+      "url": "https://t.me/FinancialJuice/154695"
+    },
+    {
+      "time": "01:40",
+      "text": "Fitch Ratings: Developed Europe 2027 credit performance to be uneven",
+      "url": "https://t.me/FinancialJuice/154694"
+    },
+    {
+      "time": "01:18",
+      "text": "Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings",
+      "url": "https://t.me/FinancialJuice/154693"
+    },
+    {
+      "time": "01:17",
+      "text": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
+      "url": "https://t.me/FinancialJuice/154692"
+    },
+    {
+      "time": "01:14",
+      "text": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
+      "url": "https://t.me/FinancialJuice/154691"
+    }
+  ]
+}

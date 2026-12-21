@@ -1,0 +1,739 @@
+{
+  "generated_at": "2026-12-22 06:47",
+  "raw_items": 490,
+  "unique_items": 483,
+  "elapsed_sec": 11.2,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 100
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 85.0,
+      "count": 46,
+      "cn": 45,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "CPI",
+        "treasury yield",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普"
+      ],
+      "stocks": [
+        "普昂医疗"
+      ],
+      "reps": [
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 08:30 澳洲联储发布12月货币政策会议的纪要文件； ② 09:00 GAIC全球人工智能大会深圳峰会举行； ③ 15:00 英国三季度GDP终值；",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyauh0954471.d.html"
+        },
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【12月22日隔夜要闻一览】 1、美国众议院通过芯片出口管制法案，并送交特朗普。 2、美“星舰”再次尝试发射塔捕获回收助推器和飞船。 3、马斯克和SpaceX开始通过特朗普账户向美国儿童赠股，总值或超",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaue2670961.d.html"
+        },
+        {
+          "time": "05:07",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 73.0,
+      "count": 50,
+      "cn": 34,
+      "overseas": 16,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "GPU",
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai",
+        "数据中心"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【12月22日隔夜要闻一览】 1、美国众议院通过芯片出口管制法案，并送交特朗普。 2、美“星舰”再次尝试发射塔捕获回收助推器和飞船。 3、马斯克和SpaceX开始通过特朗普账户向美国儿童赠股，总值或超",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaue2670961.d.html"
+        },
+        {
+          "time": "05:32",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "Hugging Face首席执行官回应参议员沃伦呼吁司法部审查其与英伟达的交易：理解并尊重这一关切，但认为推动此举是个错误。",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1036223.d.html"
+        },
+        {
+          "time": "05:35",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+          "url": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "政策/监管",
+      "heat": 55.5,
+      "count": 12,
+      "cn": 12,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "中央经济工作会议",
+        "监管",
+        "证监会",
+        "退市"
+      ],
+      "stocks": [
+        "*ST东珠",
+        "*ST启环",
+        "*ST瑞茂",
+        "天普股份",
+        "金科股份"
+      ],
+      "reps": [
+        {
+          "time": "06:30",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "多家*ST公司触发交易类退市",
+          "url": "https://finance.eastmoney.com/a/202612223960595210.html"
+        },
+        {
+          "time": "03:12",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【Hugging Face首席执行官：推动审查与英伟达的交易是错误之举】Hugging Face首席执行官Clement Delangue发帖称，他愿意与美国联邦参议员伊丽莎白·沃伦会面，讨论她呼吁美",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexsen1101896.d.html"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 54.1,
+      "count": 13,
+      "cn": 11,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "HBM",
+        "memory",
+        "半导体",
+        "存储",
+        "芯片"
+      ],
+      "stocks": [
+        "佰维存储"
+      ],
+      "reps": [
+        {
+          "time": "06:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【12月22日隔夜要闻一览】 1、美国众议院通过芯片出口管制法案，并送交特朗普。 2、美“星舰”再次尝试发射塔捕获回收助推器和飞船。 3、马斯克和SpaceX开始通过特朗普账户向美国儿童赠股，总值或超",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaue2670961.d.html"
+        },
+        {
+          "time": "05:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国众议院通过芯片出口管制法案，并送交特朗普。",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8412836.d.html"
+        },
+        {
+          "time": "06:09",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
+          "url": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "并购重组",
+      "heat": 50.0,
+      "count": 10,
+      "cn": 8,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "takeover",
+        "借壳",
+        "并购",
+        "收购",
+        "重组"
+      ],
+      "stocks": [
+        "佰维存储",
+        "保龄宝",
+        "太平洋",
+        "建研院"
+      ],
+      "reps": [
+        {
+          "time": "06:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【旭辉控股集团：汇丰银行向香港高等法院提出针对公司的清盘呈请，首次聆讯定于2027年3月17日】旭辉控股集团公告，公司透过若干媒体报道及查阅法院纪录得悉，香港上海汇丰银行有限公司已向香港特别行政区高等",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyauh0951722.d.html"
+        },
+        {
+          "time": "05:18",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国参院民主党人坎特韦尔忧心美铁路并购案】即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并案表示担忧，该交易将缔造美国首家横贯",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2757299.d.html"
+        },
+        {
+          "time": "20:30",
+          "source": "Telegram",
+          "region": "global",
+          "title": "The chaotic and abrupt withdrawal of American forces from Afghanistan and subsequent Taliban takeover caused m",
+          "url": "https://t.me/BusinessInsider/1001"
+        }
+      ]
+    },
+    {
+      "name": "银行/利率",
+      "heat": 49.2,
+      "count": 10,
+      "cn": 10,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "LPR",
+        "逆回购",
+        "降息"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:21",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "如何看待LPR连续19个月“按兵不动”",
+          "url": "https://forex.eastmoney.com/a/202612223960595425.html"
+        },
+        {
+          "time": "02:17",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "美联储周一隔夜逆回购协议（RRP）使用规模为2.96亿美元",
+          "url": "https://forex.eastmoney.com/a/202612223960594437.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 47.8,
+      "count": 15,
+      "cn": 10,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "brent",
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "巴克莱表示，其2027年布伦特原油每桶88美元的价格预测面临的风险偏向上行。",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyatx7274454.d.html"
+        },
+        {
+          "time": "05:31",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国总统特朗普将对欧盟、日本、韩国的煤炭关税上限设为15%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1035392.d.html"
+        },
+        {
+          "time": "03:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+          "url": "https://t.me/FinancialJuice/154704"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 46.3,
+      "count": 8,
+      "cn": 8,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "ETF",
+        "保险",
+        "公募",
+        "券商"
+      ],
+      "stocks": [
+        "佰维存储"
+      ],
+      "reps": [
+        {
+          "time": "06:20",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "产品端多点开花 年内新基金发行规模突破1.1万亿元",
+          "url": "https://stock.eastmoney.com/a/202612223960595587.html"
+        },
+        {
+          "time": "04:40",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1007484.d.html"
+        }
+      ]
+    },
+    {
+      "name": "风险事件",
+      "heat": 44.6,
+      "count": 6,
+      "cn": 6,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "处罚",
+        "退市"
+      ],
+      "stocks": [
+        "*ST东珠",
+        "*ST启环",
+        "*ST瑞茂",
+        "海希通讯",
+        "百傲化学",
+        "金科股份"
+      ],
+      "reps": [
+        {
+          "time": "06:30",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "多家*ST公司触发交易类退市",
+          "url": "https://finance.eastmoney.com/a/202612223960595210.html"
+        },
+        {
+          "time": "02:29",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "触及面值退市红线 低价股掀起年末“自救潮”",
+          "url": "https://finance.eastmoney.com/a/202612223960592935.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 43.0,
+      "count": 7,
+      "cn": 6,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "铝",
+        "黄金"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "05:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。现货白银跌1.91%，报42.0580美元/盎司。CO",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaue2643693.d.html"
+        },
+        {
+          "time": "06:02",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "COMEX黄金期货收跌1.18% 报3634.6美元/盎司",
+          "url": "https://finance.eastmoney.com/a/202612223960616822.html"
+        },
+        {
+          "time": "03:01",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Comex Gold, Silver Settle Lower",
+          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "太平洋",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "并购重组"
+      ]
+    },
+    {
+      "name": "*ST启环",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "*ST东珠",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "*ST瑞茂",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "金科股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "保龄宝",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "并购重组"
+      ]
+    },
+    {
+      "name": "天普股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管"
+      ]
+    },
+    {
+      "name": "百傲化学",
+      "count": 1,
+      "pct": 9.966,
+      "themes": [
+        "风险事件"
+      ]
+    },
+    {
+      "name": "巨化股份",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "化工/涨价",
+        "智能驾驶/汽车"
+      ]
+    },
+    {
+      "name": "众生药业",
+      "count": 1,
+      "pct": 9.98,
+      "themes": [
+        "创新药/医药"
+      ]
+    },
+    {
+      "name": "佰维存储",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "半导体/存储"
+      ]
+    },
+    {
+      "name": "二六三",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "数据要素/信创",
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "格尔软件",
+      "count": 1,
+      "pct": 9.99,
+      "themes": [
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "三未信安",
+      "count": 1,
+      "pct": 20.0,
+      "themes": [
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "亚信集团",
+      "count": 1,
+      "pct": 20.027,
+      "themes": [
+        "量子科技/密码"
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "name": "亚信集团",
+      "code": "688225",
+      "pct": 20.027,
+      "note": "量子科技板块再度异动 多只概念股密集提示风险",
+      "time": "00:03",
+      "source": "东财快讯"
+    },
+    {
+      "name": "安恒信息",
+      "code": "688023",
+      "pct": 20.009,
+      "note": "量子科技板块再度异动 多只概念股密集提示风险",
+      "time": "00:03",
+      "source": "东财快讯"
+    },
+    {
+      "name": "三未信安",
+      "code": "688489",
+      "pct": 20.0,
+      "note": "量子科技板块再度异动 多只概念股密集提示风险",
+      "time": "00:03",
+      "source": "东财快讯"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "国子软件",
+      "code": "920953",
+      "pct": 22.911
+    },
+    {
+      "name": "高伟达",
+      "code": "300465",
+      "pct": 20.041
+    },
+    {
+      "name": "南凌科技",
+      "code": "300921",
+      "pct": 20.03
+    },
+    {
+      "name": "亚信集团",
+      "code": "688225",
+      "pct": 20.027
+    },
+    {
+      "name": "安恒信息",
+      "code": "688023",
+      "pct": 20.009
+    },
+    {
+      "name": "皓元医药",
+      "code": "688131",
+      "pct": 20.0
+    },
+    {
+      "name": "近岸蛋白",
+      "code": "688137",
+      "pct": 20.0
+    },
+    {
+      "name": "三未信安",
+      "code": "688489",
+      "pct": 20.0
+    },
+    {
+      "name": "拓尔思",
+      "code": "300229",
+      "pct": 20.0
+    },
+    {
+      "name": "义翘神州",
+      "code": "301047",
+      "pct": 19.998
+    }
+  ],
+  "hot": [
+    {
+      "title": "东京房价崩了",
+      "heat": 2.0
+    },
+    {
+      "title": "马光远：降息不能再等了",
+      "heat": 1.02
+    },
+    {
+      "title": "花3万多装的楼梯像满地掉头发",
+      "heat": 0.62
+    },
+    {
+      "title": "专家：降息是稳楼市股市最大公约数",
+      "heat": 0.38
+    },
+    {
+      "title": "明年一月黄金将迎来38亿美元被动买盘",
+      "heat": 0.34
+    },
+    {
+      "title": "博主：全球加息潮已经杀到",
+      "heat": 0.03
+    },
+    {
+      "title": "A股投资者为何涨也慌跌也慌",
+      "heat": 0.02
+    }
+  ],
+  "overseas": [
+    {
+      "time": "03:50",
+      "text": "South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocat",
+      "url": "https://t.me/FinancialJuice/154709"
+    },
+    {
+      "time": "03:43",
+      "text": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
+      "url": "https://t.me/FinancialJuice/154708"
+    },
+    {
+      "time": "03:32",
+      "text": "NYMEX Nat Gas January futures settle at $3.5710/mmbtu",
+      "url": "https://t.me/FinancialJuice/154707"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX gasoline January futures settle at $2.4526 a gallon",
+      "url": "https://t.me/FinancialJuice/154706"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX diesel January futures settle at $3.3316 a gallon",
+      "url": "https://t.me/FinancialJuice/154705"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%",
+      "url": "https://t.me/FinancialJuice/154704"
+    },
+    {
+      "time": "02:43",
+      "text": "Saudi-led coalition: Yemen's Houthis attacked electricity distribution station in Jazan",
+      "url": "https://t.me/FinancialJuice/154703"
+    },
+    {
+      "time": "02:39",
+      "text": "Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chi",
+      "url": "https://t.me/FinancialJuice/154701"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.",
+      "url": "https://t.me/FinancialJuice/154699"
+    },
+    {
+      "time": "02:03",
+      "text": "Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data c",
+      "url": "https://t.me/FinancialJuice/154700"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES OIL RIG COUNT ACTUAL 476 (FORECAST -, PREVIOUS 472) $MACRO",
+      "url": "https://t.me/FinancialJuice/154698"
+    },
+    {
+      "time": "02:01",
+      "text": "US BAKER HUGHES TOTAL RIG COUNT ACTUAL 612 (FORECAST -, PREVIOUS 608) $MACRO",
+      "url": "https://t.me/FinancialJuice/154697"
+    },
+    {
+      "time": "01:49",
+      "text": "The US adds Megaspeed International Indonesia to the entity list.",
+      "url": "https://t.me/FinancialJuice/154696"
+    },
+    {
+      "time": "01:43",
+      "text": "US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UA",
+      "url": "https://t.me/FinancialJuice/154695"
+    },
+    {
+      "time": "01:40",
+      "text": "Fitch Ratings: Developed Europe 2027 credit performance to be uneven",
+      "url": "https://t.me/FinancialJuice/154694"
+    },
+    {
+      "time": "01:18",
+      "text": "Middle East De-Escalation to Support 2027 Economic Growth -Fitch Ratings",
+      "url": "https://t.me/FinancialJuice/154693"
+    },
+    {
+      "time": "01:17",
+      "text": "Fitch Ratings: Middle East de-escalation to support 2027 economic growth.",
+      "url": "https://t.me/FinancialJuice/154692"
+    },
+    {
+      "time": "01:14",
+      "text": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
+      "url": "https://t.me/FinancialJuice/154691"
+    }
+  ]
+}

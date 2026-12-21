@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22 06:47",
+  "generated_at": "2026-12-22 07:00",
   "raw_items": 490,
-  "unique_items": 483,
-  "elapsed_sec": 11.2,
+  "unique_items": 482,
+  "elapsed_sec": 5.9,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -58,10 +58,10 @@
     },
     {
       "name": "AI算力/光模块",
-      "heat": 73.0,
-      "count": 50,
-      "cn": 34,
-      "overseas": 16,
+      "heat": 72.7,
+      "count": 49,
+      "cn": 32,
+      "overseas": 17,
       "resonance": true,
       "cross": 4,
       "keywords": [
@@ -99,14 +99,13 @@
     },
     {
       "name": "政策/监管",
-      "heat": 55.5,
-      "count": 12,
-      "cn": 12,
+      "heat": 54.3,
+      "count": 11,
+      "cn": 11,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
       "keywords": [
-        "中央经济工作会议",
         "监管",
         "证监会",
         "退市"
@@ -178,47 +177,36 @@
       ]
     },
     {
-      "name": "并购重组",
+      "name": "券商/非银",
       "heat": 50.0,
-      "count": 10,
-      "cn": 8,
-      "overseas": 2,
-      "resonance": true,
-      "cross": 3,
+      "count": 9,
+      "cn": 9,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
       "keywords": [
-        "takeover",
-        "借壳",
-        "并购",
-        "收购",
-        "重组"
+        "ETF",
+        "保险",
+        "公募",
+        "券商"
       ],
       "stocks": [
-        "佰维存储",
-        "保龄宝",
-        "太平洋",
-        "建研院"
+        "佰维存储"
       ],
       "reps": [
         {
-          "time": "06:34",
-          "source": "新浪7×24",
+          "time": "06:40",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【旭辉控股集团：汇丰银行向香港高等法院提出针对公司的清盘呈请，首次聆讯定于2027年3月17日】旭辉控股集团公告，公司透过若干媒体报道及查阅法院纪录得悉，香港上海汇丰银行有限公司已向香港特别行政区高等",
-          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyauh0951722.d.html"
+          "title": "产品扩容 引入长钱 公募REITs市场生态持续完善",
+          "url": "https://bond.eastmoney.com/a/202612223960595725.html"
         },
         {
-          "time": "05:18",
-          "source": "新浪7×24",
+          "time": "06:20",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【美国参院民主党人坎特韦尔忧心美铁路并购案】即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并案表示担忧，该交易将缔造美国首家横贯",
-          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2757299.d.html"
-        },
-        {
-          "time": "20:30",
-          "source": "Telegram",
-          "region": "global",
-          "title": "The chaotic and abrupt withdrawal of American forces from Afghanistan and subsequent Taliban takeover caused m",
-          "url": "https://t.me/BusinessInsider/1001"
+          "title": "产品端多点开花 年内新基金发行规模突破1.1万亿元",
+          "url": "https://stock.eastmoney.com/a/202612223960595587.html"
         }
       ]
     },
@@ -255,9 +243,9 @@
     },
     {
       "name": "煤炭石油",
-      "heat": 47.8,
-      "count": 15,
-      "cn": 10,
+      "heat": 48.3,
+      "count": 16,
+      "cn": 11,
       "overseas": 5,
       "resonance": true,
       "cross": 4,
@@ -272,18 +260,18 @@
       "stocks": [],
       "reps": [
         {
+          "time": "06:57",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "巴克莱银行：需求韧性以及潜在的战略石油储备（SPR）回补，可能使明年的实物石油市场比预期更加吃紧。近期油价已企稳，尽管市场持仓情绪依然低迷。在截至12月11日的一周内，通过霍尔木兹海峡的直接原油和成品",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaua8341696.d.html"
+        },
+        {
           "time": "06:30",
           "source": "新浪7×24",
           "region": "cn",
           "title": "巴克莱表示，其2027年布伦特原油每桶88美元的价格预测面临的风险偏向上行。",
           "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyatx7274454.d.html"
-        },
-        {
-          "time": "05:31",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "美国总统特朗普将对欧盟、日本、韩国的煤炭关税上限设为15%。",
-          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1035392.d.html"
         },
         {
           "time": "03:31",
@@ -295,36 +283,46 @@
       ]
     },
     {
-      "name": "券商/非银",
-      "heat": 46.3,
-      "count": 8,
-      "cn": 8,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 4,
+      "name": "并购重组",
+      "heat": 48.0,
+      "count": 9,
+      "cn": 7,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
       "keywords": [
-        "ETF",
-        "保险",
-        "公募",
-        "券商"
+        "takeover",
+        "借壳",
+        "并购",
+        "收购",
+        "重组"
       ],
       "stocks": [
-        "佰维存储"
+        "佰维存储",
+        "保龄宝",
+        "太平洋"
       ],
       "reps": [
         {
-          "time": "06:20",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "产品端多点开花 年内新基金发行规模突破1.1万亿元",
-          "url": "https://stock.eastmoney.com/a/202612223960595587.html"
-        },
-        {
-          "time": "04:40",
+          "time": "06:34",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工",
-          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnk1007484.d.html"
+          "title": "【旭辉控股集团：汇丰银行向香港高等法院提出针对公司的清盘呈请，首次聆讯定于2027年3月17日】旭辉控股集团公告，公司透过若干媒体报道及查阅法院纪录得悉，香港上海汇丰银行有限公司已向香港特别行政区高等",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyauh0951722.d.html"
+        },
+        {
+          "time": "05:18",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美国参院民主党人坎特韦尔忧心美铁路并购案】即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并案表示担忧，该交易将缔造美国首家横贯",
+          "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2757299.d.html"
+        },
+        {
+          "time": "20:30",
+          "source": "Telegram",
+          "region": "global",
+          "title": "The chaotic and abrupt withdrawal of American forces from Afghanistan and subsequent Taliban takeover caused m",
+          "url": "https://t.me/BusinessInsider/1001"
         }
       ]
     },
@@ -417,7 +415,7 @@
       ]
     },
     {
-      "name": "*ST启环",
+      "name": "*ST东珠",
       "count": 1,
       "pct": null,
       "themes": [
@@ -426,7 +424,7 @@
       ]
     },
     {
-      "name": "*ST东珠",
+      "name": "*ST启环",
       "count": 1,
       "pct": null,
       "themes": [
@@ -512,9 +510,9 @@
       ]
     },
     {
-      "name": "格尔软件",
+      "name": "亚信集团",
       "count": 1,
-      "pct": 9.99,
+      "pct": 20.027,
       "themes": [
         "量子科技/密码"
       ]
@@ -528,9 +526,9 @@
       ]
     },
     {
-      "name": "亚信集团",
+      "name": "安恒信息",
       "count": 1,
-      "pct": 20.027,
+      "pct": 20.009,
       "themes": [
         "量子科技/密码"
       ]
@@ -621,26 +619,26 @@
     },
     {
       "title": "马光远：降息不能再等了",
-      "heat": 1.02
+      "heat": 1.16
     },
     {
       "title": "花3万多装的楼梯像满地掉头发",
-      "heat": 0.62
+      "heat": 1.05
     },
     {
       "title": "专家：降息是稳楼市股市最大公约数",
-      "heat": 0.38
+      "heat": 0.57
     },
     {
       "title": "明年一月黄金将迎来38亿美元被动买盘",
-      "heat": 0.34
+      "heat": 0.06
+    },
+    {
+      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "heat": 0.04
     },
     {
       "title": "博主：全球加息潮已经杀到",
-      "heat": 0.03
-    },
-    {
-      "title": "A股投资者为何涨也慌跌也慌",
       "heat": 0.02
     }
   ],

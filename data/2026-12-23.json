@@ -1,0 +1,655 @@
+{
+  "generated_at": "2026-12-24 04:58",
+  "raw_items": 488,
+  "unique_items": 476,
+  "elapsed_sec": 11.4,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 39,
+    "美股RSS": 99
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 76.0,
+      "count": 31,
+      "cn": 28,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "CPI",
+        "inflation",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【随着刚果限制出口，嘉能可正研究建设钴金属冶炼厂】瑞士矿业巨头嘉能可（Glencore）正计划将其在刚果民主共和国（DRC）的穆坦达（Mutanda）矿现有的铜加工设施改造为独立的钴金属冶炼厂，预计2",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksv7195719.d.html"
+        },
+        {
+          "time": "04:24",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【SpaceX称曾对乌克兰境内“星链”服务限速】当地时间12月23日，美国太空探索技术公司（SpaceX）在一份声明中表示，在10月中旬获悉其网络服务可能被用于无人机作战后，该公司对乌克兰境内的“星链",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksq7498398.d.html"
+        },
+        {
+          "time": "04:42",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 71.0,
+      "count": 31,
+      "cn": 16,
+      "overseas": 15,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "anthropic",
+        "nvidia",
+        "openai",
+        "光模块",
+        "算力",
+        "英伟达"
+      ],
+      "stocks": [
+        "剑桥科技"
+      ],
+      "reps": [
+        {
+          "time": "04:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【费城半导体指数日内涨2%】费城半导体指数日内涨2.01%，现报9856.90点。英伟达涨4.58%，博通涨2.88%，美光涨0.11%，英特尔涨2.61%，AMD涨2.99%，高通涨1.83%，台积",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksv7198899.d.html"
+        },
+        {
+          "time": "03:49",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "国内算力需求高增长 金融租赁机构大力布局算力设施",
+          "url": "https://bank.eastmoney.com/a/202612243962675525.html"
+        },
+        {
+          "time": "04:30",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Leaving Nvidia? What To Decide About Your Company Stock",
+          "url": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 64.3,
+      "count": 27,
+      "cn": 21,
+      "overseas": 6,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "brent",
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国商品期货交易委员会：截至12月21日当周，石油投机者将WTI净多头头寸增加14,900份合约至54,072份。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksh1322494.d.html"
+        },
+        {
+          "time": "04:30",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "美国商品期货交易委员会：截至12月21日当周，纽约商品交易所和洲际交易所四大市场的天然气投机者净空头头寸减少19,813份合约，至252,431份合约。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfekrx6444216.d.html"
+        },
+        {
+          "time": "03:37",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%",
+          "url": "https://t.me/FinancialJuice/154778"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 59.3,
+      "count": 23,
+      "cn": 21,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "defense",
+        "卫星",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:24",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【SpaceX称曾对乌克兰境内“星链”服务限速】当地时间12月23日，美国太空探索技术公司（SpaceX）在一份声明中表示，在10月中旬获悉其网络服务可能被用于无人机作战后，该公司对乌克兰境内的“星链",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksq7498398.d.html"
+        },
+        {
+          "time": "04:06",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【阿富汗称对巴基斯坦实施报复性空袭】阿富汗国防部24日凌晨在社交媒体发文说，为回应巴基斯坦军方对阿富汗帕克提卡省巴尔马尔地区的轰炸，阿富汗军方23日晚对巴基斯坦开伯尔－普什图省北瓦济里斯坦地区发动报复",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksq7489409.d.html"
+        },
+        {
+          "time": "04:46",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Applied Aerospace & Defense: New Glenn Can Fill The Falcon 9 Gap",
+          "url": "https://seekingalpha.com/article/4980035-applied-aerospace-and-defense-new-glenn-can-fill-the-falcon-9-gap?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 52.8,
+      "count": 14,
+      "cn": 8,
+      "overseas": 6,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "chip",
+        "半导体",
+        "芯片"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【费城半导体指数日内涨2%】费城半导体指数日内涨2.01%，现报9856.90点。英伟达涨4.58%，博通涨2.88%，美光涨0.11%，英特尔涨2.61%，AMD涨2.99%，高通涨1.83%，台积",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksv7198899.d.html"
+        },
+        {
+          "time": "04:32",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+          "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss"
+        },
+        {
+          "time": "01:51",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【乌拉圭宣布明年1月1日起对中国公民实施免签政策】当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7566734.d.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 44.7,
+      "count": 11,
+      "cn": 9,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "钴",
+        "铝",
+        "黄金"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "现货白银突破42美元/盎司，日内涨1.08%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksq7512360.d.html"
+        },
+        {
+          "time": "04:46",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【随着刚果限制出口，嘉能可正研究建设钴金属冶炼厂】瑞士矿业巨头嘉能可（Glencore）正计划将其在刚果民主共和国（DRC）的穆坦达（Mutanda）矿现有的铜加工设施改造为独立的钴金属冶炼厂，预计2",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksv7195719.d.html"
+        },
+        {
+          "time": "03:02",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Galiano Gold: Higher Production, But Less Upside",
+          "url": "https://seekingalpha.com/article/4980018-galiano-gold-higher-production-but-less-upside?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "银行/利率",
+      "heat": 39.9,
+      "count": 9,
+      "cn": 9,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "LPR",
+        "逆回购"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:17",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "周三（12月23日），美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元（交易对手2家），上个交易日报2.62亿美元。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeiz6526095.d.html"
+        },
+        {
+          "time": "02:16",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元",
+          "url": "https://forex.eastmoney.com/a/202612243962679858.html"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 38.9,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "家电",
+        "旅游",
+        "消费"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "02:32",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【险资机构年内调研超过1.5万次 积极布局春季行情】记者近日调研了解到，今年以来，共有200多家险资机构累计调研超过1.55万次，主要关注科技、银行、消费等行业。机构预计2027年险企“开门红”保费收",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekx7279294.d.html"
+        },
+        {
+          "time": "01:51",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【乌拉圭宣布明年1月1日起对中国公民实施免签政策】当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7566734.d.html"
+        }
+      ]
+    },
+    {
+      "name": "业绩/财报",
+      "heat": 38.6,
+      "count": 4,
+      "cn": 3,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "earnings",
+        "营收"
+      ],
+      "stocks": [
+        "林州重机"
+      ],
+      "reps": [
+        {
+          "time": "04:29",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "知名投资者Michael Burry做多博通股票及长期期权，称其“正进入营收超高速增长阶段”。",
+          "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksh1322108.d.html"
+        },
+        {
+          "time": "04:47",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "大空头“迈克尔·伯里旗下基金新买入了博通和巴拉特·雷德罗两只股票",
+          "url": "https://finance.eastmoney.com/a/202612243962687061.html"
+        },
+        {
+          "time": "03:24",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "SK hynix: Why 3x Earnings Is Not Cheap",
+          "url": "https://seekingalpha.com/article/4980025-sk-hynix-why-3x-earnings-is-not-cheap?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "量子科技/密码",
+      "heat": 37.5,
+      "count": 4,
+      "cn": 2,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 2,
+      "keywords": [
+        "quantum",
+        "密码",
+        "量子",
+        "量子通信"
+      ],
+      "stocks": [
+        "天融信"
+      ],
+      "reps": [
+        {
+          "time": "02:02",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "直接撬动投资330亿元 前沿技术正在管网“实战验证”",
+          "url": "https://finance.eastmoney.com/a/202612243962677990.html"
+        },
+        {
+          "time": "23:05",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "天融信：公司已做好后量子密码业务布局",
+          "url": "https://finance.eastmoney.com/a/202612233962639479.html"
+        },
+        {
+          "time": "01:48",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "剑桥科技",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块"
+      ]
+    },
+    {
+      "name": "先导智能",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "均胜电子",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "澜起科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "星源材质",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "盛和资源",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "稀土/小金属"
+      ]
+    },
+    {
+      "name": "中国稀土",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "稀土/小金属"
+      ]
+    },
+    {
+      "name": "建邦科技",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "铜冠矿建",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "*ST康乐",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "长江能科",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "蘅东光",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "创远信科",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "人形机器人"
+      ]
+    },
+    {
+      "name": "天融信",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "国联民生",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    }
+  ],
+  "cross": [],
+  "gainers": [
+    {
+      "name": "N优邦",
+      "code": "301639",
+      "pct": 194.943
+    },
+    {
+      "name": "绿控传动",
+      "code": "301655",
+      "pct": 19.978
+    },
+    {
+      "name": "中创环保",
+      "code": "300056",
+      "pct": 19.959
+    },
+    {
+      "name": "家联科技",
+      "code": "301193",
+      "pct": 14.577
+    },
+    {
+      "name": "兴齐眼药",
+      "code": "300573",
+      "pct": 13.229
+    },
+    {
+      "name": "*ST春兴",
+      "code": "002547",
+      "pct": 10.145
+    },
+    {
+      "name": "德豪润达",
+      "code": "002005",
+      "pct": 10.101
+    },
+    {
+      "name": "好当家",
+      "code": "600467",
+      "pct": 10.098
+    },
+    {
+      "name": "银河电子",
+      "code": "002519",
+      "pct": 10.09
+    },
+    {
+      "name": "劲嘉股份",
+      "code": "002191",
+      "pct": 10.061
+    }
+  ],
+  "hot": [
+    {
+      "title": "人民日报：“经济寒冬论”是流感病毒",
+      "heat": 0.43
+    }
+  ],
+  "overseas": [
+    {
+      "time": "04:53",
+      "text": "❗ US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th",
+      "url": "https://t.me/FinancialJuice/154782"
+    },
+    {
+      "time": "03:43",
+      "text": "Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%",
+      "url": "https://t.me/FinancialJuice/154781"
+    },
+    {
+      "time": "03:37",
+      "text": "NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%",
+      "url": "https://t.me/FinancialJuice/154778"
+    },
+    {
+      "time": "03:37",
+      "text": "Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - ",
+      "url": "https://t.me/FinancialJuice/154779"
+    },
+    {
+      "time": "03:37",
+      "text": "Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas - Axios",
+      "url": "https://t.me/FinancialJuice/154780"
+    },
+    {
+      "time": "02:55",
+      "text": "National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts ",
+      "url": "https://t.me/FinancialJuice/154776"
+    },
+    {
+      "time": "02:55",
+      "text": "Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel'",
+      "url": "https://t.me/FinancialJuice/154777"
+    },
+    {
+      "time": "02:50",
+      "text": "Trump to Israel's N12 News: Israel's PM Eisenkot is the same as Bibi when it comes to Iran.",
+      "url": "https://t.me/FinancialJuice/154775"
+    },
+    {
+      "time": "02:35",
+      "text": "US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet",
+      "url": "https://t.me/FinancialJuice/154774"
+    },
+    {
+      "time": "02:35",
+      "text": "BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026. Ahead ",
+      "url": "https://t.me/FinancialJuice/154772"
+    },
+    {
+      "time": "02:20",
+      "text": "Oil export operations through Iraq's southern terminals continue despite attacks on tankers - Oil and Port Sou",
+      "url": "https://t.me/FinancialJuice/154771"
+    },
+    {
+      "time": "02:05",
+      "text": "US 5Yr Note Auction High Yield 2.712% Bid-to-Cover 2.62 Sells $24 bln Primary dealers take 4.68% Direct 23.02%",
+      "url": "https://t.me/FinancialJuice/154770"
+    },
+    {
+      "time": "01:29",
+      "text": "Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi ter",
+      "url": "https://t.me/FinancialJuice/154769"
+    },
+    {
+      "time": "01:19",
+      "text": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA",
+      "url": "https://t.me/FinancialJuice/154768"
+    },
+    {
+      "time": "01:01",
+      "text": "EIA Weekly Natural Gas Report",
+      "url": "https://t.me/FinancialJuice/154767"
+    },
+    {
+      "time": "00:41",
+      "text": "US plans for possible Cuba strikes - NYT.",
+      "url": "https://t.me/FinancialJuice/154766"
+    },
+    {
+      "time": "00:38",
+      "text": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines ",
+      "url": "https://t.me/FinancialJuice/154764"
+    },
+    {
+      "time": "00:36",
+      "text": "ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
+      "url": "https://t.me/FinancialJuice/154763"
+    }
+  ]
+}

@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-12-25 04:56",
-  "raw_items": 488,
+  "generated_at": "2026-12-25 07:00",
+  "raw_items": 490,
   "unique_items": 478,
-  "elapsed_sec": 4.8,
+  "elapsed_sec": 10.8,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
     "同花顺要闻": 25,
     "同花顺市场": 25,
     "头条热榜": 50,
-    "Telegram": 39,
-    "美股RSS": 99
+    "Telegram": 40,
+    "美股RSS": 100
   },
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 72.4,
-      "count": 26,
-      "cn": 25,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 5,
+      "heat": 83.7,
+      "count": 52,
+      "cn": 52,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
       "keywords": [
-        "inflation",
         "人民币",
         "国债",
         "汇率",
@@ -32,34 +31,27 @@
       "stocks": [],
       "reps": [
         {
-          "time": "04:48",
+          "time": "06:56",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【圣诞节前拉美货币涨跌互现，古巴局势紧张】周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxv7249333.d.html"
+          "title": "特朗普对军人表示，将为他们提供想要的导弹。",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0900366.d.html"
         },
         {
-          "time": "04:44",
+          "time": "06:51",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【特朗普发文针对美国企业白领岗位外包，下令评估限制手段】特朗普将矛头对准把白领岗位离岸外包的美国雇主。特朗普发布备忘录，指示政府厘清自身权限范围，以劝阻、阻止包括联邦承包商及其分包商在内的企业向外转移",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7143969.d.html"
-        },
-        {
-          "time": "01:59",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-          "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories"
+          "title": "【特朗普：将在几周内决定是否对古巴动武】美国总统特朗普12月24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。特朗普在接受美国全国广播公司电话采访时作出上述表态。被问及美国军事介入",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0898182.d.html"
         }
       ]
     },
     {
       "name": "AI算力/光模块",
-      "heat": 70.6,
-      "count": 32,
-      "cn": 17,
-      "overseas": 15,
+      "heat": 68.2,
+      "count": 26,
+      "cn": 15,
+      "overseas": 11,
       "resonance": true,
       "cross": 5,
       "keywords": [
@@ -71,131 +63,41 @@
         "英伟达"
       ],
       "stocks": [
-        "中国电信",
-        "中国移动",
-        "中国联通",
         "博纳影业",
-        "朗新科技",
-        "江苏有线"
+        "行云科技"
       ],
       "reps": [
+        {
+          "time": "06:29",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "算力“单王”行云科技 又传来利好！",
+          "url": "https://finance.eastmoney.com/a/202612243963681377.html"
+        },
+        {
+          "time": "06:24",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss"
+        },
         {
           "time": "03:39",
           "source": "新浪7×24",
           "region": "cn",
           "title": "【纽约州州长霍楚尔签署纽约州数据中心综合监管法案】霍楚尔签署纽约州数据中心综合法案。这项法案获得众多环保组织支持，内容涉及净水与能源标准、纽约州允许落地的数据中心规模门槛以及多项其他限制条款。《负责任",
           "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1057514.d.html"
-        },
-        {
-          "time": "03:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【比特币逼近5万美元 市场对量子计算威胁的担忧缓解】随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7234634.d.html"
-        },
-        {
-          "time": "04:02",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
-          "url": "https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "name": "煤炭石油",
-      "heat": 53.4,
-      "count": 17,
-      "cn": 11,
-      "overseas": 6,
-      "resonance": true,
-      "cross": 5,
-      "keywords": [
-        "brent",
-        "crude",
-        "natural gas",
-        "wti",
-        "原油",
-        "天然气"
-      ],
-      "stocks": [
-        "中国石油"
-      ],
-      "reps": [
-        {
-          "time": "04:48",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "挪威天然气运输管理公司（GASSCO）：12月24日至12月26日，NJORD气田发生计划外停产，减产880万立方米/天。",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7145746.d.html"
-        },
-        {
-          "time": "03:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【比特币逼近5万美元 市场对量子计算威胁的担忧缓解】随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7234634.d.html"
-        },
-        {
-          "time": "02:34",
-          "source": "Telegram",
-          "region": "global",
-          "title": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU NYMEX WTI crude February futures settle at $80.93 a barr",
-          "url": "https://t.me/FinancialJuice/154791"
-        }
-      ]
-    },
-    {
-      "name": "半导体/存储",
-      "heat": 50.7,
-      "count": 15,
-      "cn": 10,
-      "overseas": 5,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "chip",
-        "先进封装",
-        "光刻",
-        "半导体",
-        "存储",
-        "芯片"
-      ],
-      "stocks": [
-        "长电科技"
-      ],
-      "reps": [
-        {
-          "time": "04:36",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-          "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA?.tsrc=rss"
-        },
-        {
-          "time": "01:42",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【报道：特朗普将签署芯片出口管制法案以使其生效】特朗普将签署范围广泛的芯片出口管制法案，尽管他对此持有保留意见。特朗普周四接受 NBC 新闻采访时表示，虽然心存疑虑，但他会签署国会本周全票通过的新版大",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiis7311190.d.html"
-        },
-        {
-          "time": "00:52",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【长电科技：江阴厂区一厂房屋顶发生火情 未造成人员伤亡】据长电科技官微消息，长电科技发布情况说明称，12月24日18时50分许，位于江阴的长电先进封装有限公司一厂房屋顶发生火情。公司立即启动突发事件应",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiis7289190.d.html"
         }
       ]
     },
     {
       "name": "券商/非银",
-      "heat": 47.3,
-      "count": 9,
+      "heat": 53.2,
+      "count": 10,
       "cn": 9,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 4,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 5,
       "keywords": [
         "ETF",
         "保险",
@@ -203,10 +105,15 @@
         "平准基金",
         "投行"
       ],
-      "stocks": [
-        "东方财富"
-      ],
+      "stocks": [],
       "reps": [
+        {
+          "time": "05:57",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+          "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss"
+        },
         {
           "time": "03:40",
           "source": "新浪7×24",
@@ -224,55 +131,254 @@
       ]
     },
     {
-      "name": "政策/监管",
-      "heat": 46.0,
-      "count": 9,
+      "name": "半导体/存储",
+      "heat": 52.8,
+      "count": 16,
       "cn": 9,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
+      "overseas": 7,
+      "resonance": true,
+      "cross": 4,
       "keywords": [
-        "中央经济工作会议",
-        "监管",
-        "证监会"
+        "chip",
+        "memory",
+        "先进封装",
+        "光刻",
+        "半导体",
+        "存储"
       ],
       "stocks": [
-        "*ST易录",
-        "华发股份"
+        "长电科技"
       ],
       "reps": [
         {
-          "time": "03:39",
+          "time": "06:20",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【纽约州州长霍楚尔签署纽约州数据中心综合监管法案】霍楚尔签署纽约州数据中心综合法案。这项法案获得众多环保组织支持，内容涉及净水与能源标准、纽约州允许落地的数据中心规模门槛以及多项其他限制条款。《负责任",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1057514.d.html"
+          "title": "特朗普未回答何时签署芯片法案的提问。",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxv7287491.d.html"
         },
         {
-          "time": "02:38",
+          "time": "06:24",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss"
+        },
+        {
+          "time": "01:42",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "土耳其财政部长：市场监管机构将于下周采取提高自由流通股比例的措施。",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7205405.d.html"
+          "title": "【报道：特朗普将签署芯片出口管制法案以使其生效】特朗普将签署范围广泛的芯片出口管制法案，尽管他对此持有保留意见。特朗普周四接受 NBC 新闻采访时表示，虽然心存疑虑，但他会签署国会本周全票通过的新版大",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiis7311190.d.html"
         }
       ]
     },
     {
-      "name": "银行/利率",
-      "heat": 42.9,
+      "name": "政策/监管",
+      "heat": 52.1,
       "count": 10,
       "cn": 10,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
       "keywords": [
-        "LPR",
-        "MLF",
-        "逆回购"
+        "中央经济工作会议",
+        "监管",
+        "证监会",
+        "退市"
       ],
       "stocks": [
-        "东方财富"
+        "荣盛发展"
       ],
+      "reps": [
+        {
+          "time": "06:30",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "“光伏组件第一股”亿晶光电逼近退市",
+          "url": "https://finance.eastmoney.com/a/202612243963580220.html"
+        },
+        {
+          "time": "03:39",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【纽约州州长霍楚尔签署纽约州数据中心综合监管法案】霍楚尔签署纽约州数据中心综合法案。这项法案获得众多环保组织支持，内容涉及净水与能源标准、纽约州允许落地的数据中心规模门槛以及多项其他限制条款。《负责任",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1057514.d.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 51.2,
+      "count": 16,
+      "cn": 10,
+      "overseas": 6,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "brent",
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:38",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国际油价24日涨跌不一】国际油价24日涨跌不一。截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌36美分，收于每桶80.93美元，跌幅为0.44%；2月交货的伦敦布伦特原油期货价格上涨15",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7201824.d.html"
+        },
+        {
+          "time": "04:48",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "挪威天然气运输管理公司（GASSCO）：12月24日至12月26日，NJORD气田发生计划外停产，减产880万立方米/天。",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7145746.d.html"
+        },
+        {
+          "time": "02:34",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU NYMEX WTI crude February futures settle at $80.93 a barr",
+          "url": "https://t.me/FinancialJuice/154791"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 49.1,
+      "count": 17,
+      "cn": 15,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "defense",
+        "卫星",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:56",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "特朗普对军人表示，将为他们提供想要的导弹。",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0900366.d.html"
+        },
+        {
+          "time": "06:40",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧】当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7202436.d.html"
+        },
+        {
+          "time": "06:11",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 46.1,
+      "count": 8,
+      "cn": 7,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "gold",
+        "silver",
+        "金价",
+        "铜价",
+        "铝"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:42",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "伦铝逼空未了 LME一个月内第四次出手！隔夜升水上限再砍一半",
+          "url": "https://finance.eastmoney.com/a/202612253963731583.html"
+        },
+        {
+          "time": "06:08",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "沪伦金价折算价差走阔：配额与汇率谁在定价",
+          "url": "http://news.10jqka.com.cn/20261225/c683254499.shtml"
+        },
+        {
+          "time": "03:01",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Comex Gold, Silver Settle Lower",
+          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "稳定币/数币",
+      "heat": 40.5,
+      "count": 6,
+      "cn": 4,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "crypto",
+        "加密",
+        "比特币"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:37",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+        },
+        {
+          "time": "03:37",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【比特币逼近5万美元 市场对量子计算威胁的担忧缓解】随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个",
+          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7234634.d.html"
+        },
+        {
+          "time": "22:56",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "加密货币走高",
+          "url": "https://finance.eastmoney.com/a/202612243963676379.html"
+        }
+      ]
+    },
+    {
+      "name": "银行/利率",
+      "heat": 39.9,
+      "count": 9,
+      "cn": 9,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "LPR",
+        "逆回购"
+      ],
+      "stocks": [],
       "reps": [
         {
           "time": "02:16",
@@ -289,133 +395,22 @@
           "url": "https://forex.eastmoney.com/a/202612253963706072.html"
         }
       ]
-    },
-    {
-      "name": "稳定币/数币",
-      "heat": 41.6,
-      "count": 7,
-      "cn": 4,
-      "overseas": 3,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "crypto",
-        "加密",
-        "比特币"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "03:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【比特币逼近5万美元 市场对量子计算威胁的担忧缓解】随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7234634.d.html"
-        },
-        {
-          "time": "03:20",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
-          "url": "https://www.fool.com/investing/2026/12/24/this-crypto-executive-just-warned-that-new-ai-stock-listings-could-prolong-the-crypto-market-slump-heres-why-hes-rightwrong/?.tsrc=rss"
-        },
-        {
-          "time": "22:56",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "加密货币走高",
-          "url": "https://finance.eastmoney.com/a/202612243963676379.html"
-        }
-      ]
-    },
-    {
-      "name": "军工/航天",
-      "heat": 40.5,
-      "count": 15,
-      "cn": 14,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "defense",
-        "卫星",
-        "国防",
-        "导弹",
-        "无人机"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "04:40",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "伊朗军队公布了一批新型且成本效益较高的FPV无人机，这些无人机能够实施精确打击。",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxn7141365.d.html"
-        },
-        {
-          "time": "04:01",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "知情人士称，土耳其将在未来几个小时内开始向印度尼西亚实物移交俄罗斯制造的S-400导弹防御系统。",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprv6776705.d.html"
-        },
-        {
-          "time": "21:31",
-          "source": "Telegram",
-          "region": "global",
-          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
-          "url": "https://t.me/BusinessInsider/1006"
-        }
-      ]
-    },
-    {
-      "name": "黄金/有色",
-      "heat": 40.3,
-      "count": 11,
-      "cn": 10,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "gold",
-        "silver",
-        "白银",
-        "铜价",
-        "铝",
-        "黄金"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "01:51",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【LME金属期货收盘涨跌不一】LME金属期货收盘涨跌不一。伦铝收跌1.50%，报2597美元； 伦铜收涨0.55%，报12029美元； 伦镍收涨0.50%，报14930美元； 伦铅收涨0.24%，报1",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiiz7434671.d.html"
-        },
-        {
-          "time": "01:37",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【受智利铜矿停产提振，伦铜创10月以来最佳单周表现】在英美资源集团（Anglo American）确认将延长其智利旗下铜矿的停产时间之际，铜价周四走高，录得10月以来的最大单周涨幅。伦敦金属交易所（L",
-          "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhiik1129777.d.html"
-        },
-        {
-          "time": "03:01",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Comex Gold, Silver Settle Lower",
-          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
-        }
-      ]
     }
   ],
   "mentioned": [
     {
       "name": "大西洋",
-      "count": 1,
+      "count": 2,
       "pct": null,
       "themes": []
+    },
+    {
+      "name": "行云科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块"
+      ]
     },
     {
       "name": "长电科技",
@@ -423,6 +418,15 @@
       "pct": null,
       "themes": [
         "半导体/存储"
+      ]
+    },
+    {
+      "name": "荣盛发展",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
       ]
     },
     {
@@ -495,23 +499,6 @@
       "count": 1,
       "pct": null,
       "themes": []
-    },
-    {
-      "name": "TCL中环",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "光伏"
-      ]
-    },
-    {
-      "name": "东方财富",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "券商/非银",
-        "消费"
-      ]
     }
   ],
   "cross": [
@@ -579,18 +566,23 @@
   "hot": [
     {
       "title": "今年国内油价以下跌收官",
-      "heat": 1.11
-    },
-    {
-      "title": "A股该如何布局",
-      "heat": 0.06
+      "heat": 1.03
     },
     {
       "title": "博主：A股地量之后先看半导体和算力",
-      "heat": 0.02
+      "heat": 0.04
+    },
+    {
+      "title": "A股该如何布局",
+      "heat": 0.03
     }
   ],
   "overseas": [
+    {
+      "time": "06:23",
+      "text": "Trump: Will read bill restricting China's access to AI chips tonight, will be signing it",
+      "url": "https://t.me/FinancialJuice/154794"
+    },
     {
       "time": "03:56",
       "text": "China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislatio",
@@ -675,11 +667,6 @@
       "time": "02:55",
       "text": "Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel'",
       "url": "https://t.me/FinancialJuice/154777"
-    },
-    {
-      "time": "02:50",
-      "text": "Trump to Israel's N12 News: Israel's PM Eisenkot is the same as Bibi when it comes to Iran.",
-      "url": "https://t.me/FinancialJuice/154775"
     }
   ]
 }

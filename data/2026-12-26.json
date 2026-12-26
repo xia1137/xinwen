@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27 03:48",
-  "raw_items": 489,
-  "unique_items": 480,
-  "elapsed_sec": 6.6,
+  "generated_at": "2026-12-27 07:00",
+  "raw_items": 490,
+  "unique_items": 483,
+  "elapsed_sec": 14.4,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,54 +10,14 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 99
+    "美股RSS": 100
   },
   "themes": [
     {
-      "name": "AI算力/光模块",
-      "heat": 63.0,
-      "count": 21,
-      "cn": 15,
-      "overseas": 6,
-      "resonance": true,
-      "cross": 6,
-      "keywords": [
-        "anthropic",
-        "nvidia",
-        "openai",
-        "算力",
-        "英伟达"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "03:03",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "市场资讯：Anthropic、OpenAI及其他领先的人工智能开发商正与美国总统特朗普政府合作制定危险事件报告框架，例如OpenAI失去对其技术的控制并入侵Hugging Face的事件。这项工作预计",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvn6266702.d.html"
-        },
-        {
-          "time": "03:38",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
-          "url": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss"
-        },
-        {
-          "time": "22:50",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间】日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德（木头姐）表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。伍德",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0233003.d.html"
-        }
-      ]
-    },
-    {
       "name": "军工/航天",
-      "heat": 59.3,
-      "count": 32,
-      "cn": 30,
+      "heat": 65.8,
+      "count": 42,
+      "cn": 40,
       "overseas": 2,
       "resonance": true,
       "cross": 4,
@@ -74,18 +34,18 @@
       ],
       "reps": [
         {
-          "time": "03:19",
+          "time": "06:54",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "波兰陆军：初步调查结果显示，该无人机进入波兰领空很可能是受乌克兰电子战措施影响所致。",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvv6188712.d.html"
+          "title": "乌克兰总统泽连斯基：向乌克兰供应“爱国者”拦截导弹是首要任务。",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnmr5995847.d.html"
         },
         {
-          "time": "02:44",
+          "time": "06:42",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【俄称一客车遭袭致3死2伤】俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。乌方对此暂无回",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvn6258617.d.html"
+          "title": "以色列国防军：初步报告显示，不久前收到叙利亚南部一处以色列国防军前哨附近发生枪击的报告。以军士兵正在该地区进行搜索。",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnmp5411430.d.html"
         },
         {
           "time": "21:31",
@@ -97,10 +57,49 @@
       ]
     },
     {
-      "name": "宏观/美联储",
-      "heat": 55.8,
-      "count": 13,
+      "name": "AI算力/光模块",
+      "heat": 62.2,
+      "count": 21,
       "cn": 13,
+      "overseas": 8,
+      "resonance": true,
+      "cross": 6,
+      "keywords": [
+        "anthropic",
+        "nvidia",
+        "openai",
+        "算力"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:16",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【我国快递年业务量首次突破2000亿件】今年，我国快递年业务量首次突破2000亿件，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。（央视新闻）",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfphck6161147.d.html"
+        },
+        {
+          "time": "03:03",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "市场资讯：Anthropic、OpenAI及其他领先的人工智能开发商正与美国总统特朗普政府合作制定危险事件报告框架，例如OpenAI失去对其技术的控制并入侵Hugging Face的事件。这项工作预计",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvn6266702.d.html"
+        },
+        {
+          "time": "04:50",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+          "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "宏观/美联储",
+      "heat": 53.8,
+      "count": 12,
+      "cn": 12,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
@@ -113,70 +112,36 @@
       "stocks": [],
       "reps": [
         {
+          "time": "06:11",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【美方加码对古施压 沃尔兹称古巴政权根基不稳】美国候任白宫新闻秘书沃尔兹称古巴政权根基不稳、处境孤立。美国正在该地区增派军力，部分共和党议员警告不要对古巴发动袭击。特朗普称其政府将在未来数周研判是否需",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfphck6203235.d.html"
+        },
+        {
           "time": "03:03",
           "source": "新浪7×24",
           "region": "cn",
           "title": "市场资讯：Anthropic、OpenAI及其他领先的人工智能开发商正与美国总统特朗普政府合作制定危险事件报告框架，例如OpenAI失去对其技术的控制并入侵Hugging Face的事件。这项工作预计",
           "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzvn6266702.d.html"
-        },
-        {
-          "time": "01:44",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "美国财长贝森特：2018年，总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源。到2027年1月1日，欧盟将最终全面禁止进口俄罗斯液化天然气，并以美国供应替代。2027年欧盟与俄罗斯的年度贸易额仍将约为",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6360164.d.html"
-        }
-      ]
-    },
-    {
-      "name": "消费",
-      "heat": 45.7,
-      "count": 10,
-      "cn": 10,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "家电",
-        "消费",
-        "零售",
-        "食品"
-      ],
-      "stocks": [
-        "贵州茅台",
-        "长虹美菱"
-      ],
-      "reps": [
-        {
-          "time": "23:38",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【智利矿业部长：英美资源集团尚不满足铜矿复产条件】智利矿业部长丹尼尔·马斯表示，英美资源集团距离获准重启当地一座铜矿还有很大差距。该企业必须遵守矿业与环保法规，并稳定洛斯布朗塞斯矿的运营。这座矿山已发",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfx5770931.d.html"
-        },
-        {
-          "time": "22:41",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【我国首个“压缩空气+锂电池”组合式储能项目通过冬季满负荷循环验证】据国家电力投资集团有限公司消息，近日，我国首个“压缩空气+锂电池”组合式网侧共享储能创新示范项目在低温条件下，在甘肃省定西市通渭县顺",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0228390.d.html"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 45.4,
-      "count": 10,
+      "heat": 47.7,
+      "count": 12,
       "cn": 9,
-      "overseas": 1,
+      "overseas": 3,
       "resonance": true,
       "cross": 4,
       "keywords": [
         "chip",
+        "semiconductor",
+        "tsmc",
         "光刻",
         "半导体",
-        "晶圆",
-        "芯片"
+        "晶圆"
       ],
       "stocks": [],
       "reps": [
@@ -188,32 +153,70 @@
           "url": "https://finance.eastmoney.com/a/202612273965144839.html"
         },
         {
+          "time": "04:50",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+          "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss"
+        },
+        {
           "time": "22:50",
           "source": "新浪7×24",
           "region": "cn",
           "title": "【木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间】日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德（木头姐）表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。伍德",
           "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0233003.d.html"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 45.1,
+      "count": 6,
+      "cn": 4,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "ETF",
+        "两融",
+        "保险",
+        "券商"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:03",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "两融保证金降至80% 券商为何仍不敢扩授信",
+          "url": "http://news.10jqka.com.cn/20261227/c683305156.shtml"
         },
         {
-          "time": "13:23",
+          "time": "06:35",
           "source": "美股RSS",
           "region": "global",
-          "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-          "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss"
+        },
+        {
+          "time": "22:50",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间】日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德（木头姐）表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。伍德",
+          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0233003.d.html"
         }
       ]
     },
     {
       "name": "人形机器人",
-      "heat": 42.4,
-      "count": 8,
-      "cn": 8,
+      "heat": 38.3,
+      "count": 5,
+      "cn": 5,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
       "keywords": [
         "丝杠",
-        "具身智能",
         "机器人"
       ],
       "stocks": [],
@@ -227,85 +230,10 @@
         },
         {
           "time": "20:09",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【优必选工业人形机器人累计下线突破5000台】12月26日，优必选工业人形机器人累计下线突破5000台。仪式现场，数十台Walker S3同时自主出箱，第5000台工业人形机器人Walker S3跑步",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkyc6383240.d.html"
-        }
-      ]
-    },
-    {
-      "name": "出海/关税",
-      "heat": 39.7,
-      "count": 10,
-      "cn": 7,
-      "overseas": 3,
-      "resonance": true,
-      "cross": 5,
-      "keywords": [
-        "sanctions",
-        "tariff",
-        "出口",
-        "出海",
-        "港口"
-      ],
-      "stocks": [
-        "中国天楹"
-      ],
-      "reps": [
-        {
-          "time": "23:40",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【广西：横钦高速今日通车】12月26日10时18分，鹿寨至钦州港公路（横县至钦州港段）（简称“横钦高速”）建成通车，打通了广西东部地区南向出海通道，将与世纪工程平陆运河形成陆海联动格局，通行时间由3个",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnvpq6301386.d.html"
-        },
-        {
-          "time": "22:45",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "沙特领导的联军称，已“处理”四艘向胡塞武装控制的港口走私物资的船只。",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0230274.d.html"
-        },
-        {
-          "time": "08:20",
-          "source": "Telegram",
-          "region": "global",
-          "title": "Trump: Have just signed documents imposing a 100% tariff on anthracite coal imports that will make our coal mi",
-          "url": "https://t.me/FinancialJuice/154795"
-        }
-      ]
-    },
-    {
-      "name": "电力/储能",
-      "heat": 39.7,
-      "count": 6,
-      "cn": 6,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 2,
-      "keywords": [
-        "储能",
-        "电力"
-      ],
-      "stocks": [
-        "中国银河",
-        "恩捷股份"
-      ],
-      "reps": [
-        {
-          "time": "02:40",
           "source": "东财快讯",
           "region": "cn",
-          "title": "全球储能竞速 中国企业优势何在？",
-          "url": "https://finance.eastmoney.com/a/202612263965129350.html"
-        },
-        {
-          "time": "22:41",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【我国首个“压缩空气+锂电池”组合式储能项目通过冬季满负荷循环验证】据国家电力投资集团有限公司消息，近日，我国首个“压缩空气+锂电池”组合式网侧共享储能创新示范项目在低温条件下，在甘肃省定西市通渭县顺",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0228390.d.html"
+          "title": "优必选工业人形机器人累计下线突破5000台",
+          "url": "https://finance.eastmoney.com/a/202612263965126217.html"
         }
       ]
     },
@@ -350,63 +278,116 @@
       ]
     },
     {
-      "name": "传媒/游戏",
-      "heat": 31.7,
-      "count": 3,
-      "cn": 3,
+      "name": "智能驾驶/汽车",
+      "heat": 34.8,
+      "count": 4,
+      "cn": 1,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 2,
+      "keywords": [
+        "tesla",
+        "新能源汽车"
+      ],
+      "stocks": [
+        "长白山"
+      ],
+      "reps": [
+        {
+          "time": "05:30",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss"
+        },
+        {
+          "time": "17:36",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "海外台胞参访吉林 感慨大陆汽车产业蝶变",
+          "url": "https://finance.eastmoney.com/a/202612263965115788.html"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 34.1,
+      "count": 8,
+      "cn": 5,
+      "overseas": 3,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "出口",
+        "出海",
+        "港口"
+      ],
+      "stocks": [
+        "中国天楹"
+      ],
+      "reps": [
+        {
+          "time": "23:40",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【广西：横钦高速今日通车】12月26日10时18分，鹿寨至钦州港公路（横县至钦州港段）（简称“横钦高速”）建成通车，打通了广西东部地区南向出海通道，将与世纪工程平陆运河形成陆海联动格局，通行时间由3个",
+          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnvpq6301386.d.html"
+        },
+        {
+          "time": "22:45",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "沙特领导的联军称，已“处理”四艘向胡塞武装控制的港口走私物资的船只。",
+          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfk0230274.d.html"
+        },
+        {
+          "time": "08:20",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Trump: Have just signed documents imposing a 100% tariff on anthracite coal imports that will make our coal mi",
+          "url": "https://t.me/FinancialJuice/154795"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 34.1,
+      "count": 6,
+      "cn": 6,
       "overseas": 0,
       "resonance": false,
       "cross": 2,
       "keywords": [
-        "影视",
-        "短剧",
-        "票房"
+        "家电",
+        "消费",
+        "零售",
+        "食品"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "02:00",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "从货车司机到AI创业者 初中毕业的他为何能逆袭？",
-          "url": "https://finance.eastmoney.com/a/202612263965134964.html"
-        },
-        {
-          "time": "19:37",
+          "time": "05:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【2026年12月票房破15亿】据灯塔专业版，截至12月26日，2026年12月票房（含预售）突破15亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列票房前三。",
-          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnkyc6367158.d.html"
+          "title": "美国食品药品监督管理局：雅培因变质风险召回部分治疗性营养产品。",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfphct6103266.d.html"
+        },
+        {
+          "time": "23:38",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【智利矿业部长：英美资源集团尚不满足铜矿复产条件】智利矿业部长丹尼尔·马斯表示，英美资源集团距离获准重启当地一座铜矿还有很大差距。该企业必须遵守矿业与环保法规，并稳定洛斯布朗塞斯矿的运营。这座矿山已发",
+          "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnrfx5770931.d.html"
         }
       ]
     }
   ],
   "mentioned": [
     {
-      "name": "贵州茅台",
-      "count": 3,
-      "pct": null,
-      "themes": [
-        "消费"
-      ]
-    },
-    {
-      "name": "中际旭创",
-      "count": 2,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "中国天楹",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "出海/关税"
-      ]
-    },
-    {
       "name": "太平洋",
-      "count": 1,
+      "count": 2,
       "pct": null,
       "themes": []
     },
@@ -429,18 +410,18 @@
       "name": "长虹美菱",
       "count": 1,
       "pct": null,
-      "themes": [
-        "消费"
-      ]
-    },
-    {
-      "name": "新天地",
-      "count": 1,
-      "pct": null,
       "themes": []
     },
     {
-      "name": "摩尔线程",
+      "name": "中国天楹",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "出海/关税"
+      ]
+    },
+    {
+      "name": "贵州茅台",
       "count": 1,
       "pct": null,
       "themes": []
@@ -472,19 +453,16 @@
       "themes": []
     },
     {
-      "name": "学大教育",
+      "name": "国泰海通",
       "count": 1,
       "pct": null,
       "themes": []
     },
     {
-      "name": "恩捷股份",
+      "name": "中国银行",
       "count": 1,
       "pct": null,
-      "themes": [
-        "固态电池",
-        "电力/储能"
-      ]
+      "themes": []
     }
   ],
   "cross": [],
@@ -543,7 +521,7 @@
   "hot": [
     {
       "title": "楼上楼下因噪音纠纷3年报警250多次",
-      "heat": 0.51
+      "heat": 0.39
     }
   ],
   "overseas": [

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28 04:16",
-  "raw_items": 489,
-  "unique_items": 480,
-  "elapsed_sec": 11.6,
+  "generated_at": "2026-12-28 07:00",
+  "raw_items": 490,
+  "unique_items": 483,
+  "elapsed_sec": 5.3,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,24 +10,66 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 99
+    "美股RSS": 100
   },
   "themes": [
     {
+      "name": "宏观/美联储",
+      "heat": 80.3,
+      "count": 42,
+      "cn": 41,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "fed",
+        "人民币",
+        "汇率",
+        "特朗普",
+        "美联储"
+      ],
+      "stocks": [
+        "ST合力泰"
+      ],
+      "reps": [
+        {
+          "time": "06:13",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【特朗普称古巴拥有并正在生产导弹和无人机】美国总统特朗普27日称，古巴拥有并正在生产导弹和无人机，但他拒绝谈论可能对古采取军事行动的具体细节。据美国福克斯新闻网27日报道，特朗普当天接受其电话采访时说",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkt0324237.d.html"
+        },
+        {
+          "time": "06:02",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "据CME“美联储观察”：美联储明年1月加息25个基点的概率为85%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkr5327772.d.html"
+        },
+        {
+          "time": "04:27",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
+          "url": "https://seekingalpha.com/article/4980486-2027-market-outlook-fed-spacex-anthropic-could-take-s-and-p-500-down-18-percent?source=feed_all_articles"
+        }
+      ]
+    },
+    {
       "name": "军工/航天",
-      "heat": 60.7,
-      "count": 35,
-      "cn": 33,
+      "heat": 63.0,
+      "count": 40,
+      "cn": 38,
       "overseas": 2,
       "resonance": true,
       "cross": 4,
       "keywords": [
         "defense",
         "missile",
+        "卫星",
         "商业航天",
         "国防",
-        "导弹",
-        "无人机"
+        "导弹"
       ],
       "stocks": [
         "中信建投",
@@ -35,18 +77,18 @@
       ],
       "reps": [
         {
-          "time": "04:15",
+          "time": "06:48",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "伊朗陆军：在格什姆岛以南击落一架美国MQM-170无人机。",
-          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrmar4849509.d.html"
+          "title": "【苏丹宣布埃塞俄比亚为“侵略国” 并召回驻埃塞大使】苏丹国防部长哈桑·卡布伦27日宣布埃塞俄比亚为“侵略国”，称苏方已掌握充分证据，证明埃塞空军参与针对苏丹东部加达里夫州边境地区的袭击。同日，苏丹外交",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5521234.d.html"
         },
         {
-          "time": "02:37",
+          "time": "06:38",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【伊拉克北部一处伊朗库尔德反对派营地遭袭】当地时间27日晚，伊拉克北部库尔德自治区（库区）安全部门消息人士称，一架无人机当晚袭击了伊库区首府埃尔比勒西北部的一处伊朗库尔德反对派组织营地。（央视新闻）",
-          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreut4948200.d.html"
+          "title": "沙特领导的联军称，拦截并摧毁了胡塞武装向利雅得地区发射的无人机。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkp4760241.d.html"
         },
         {
           "time": "21:31",
@@ -59,33 +101,31 @@
     },
     {
       "name": "政策/监管",
-      "heat": 58.6,
-      "count": 16,
-      "cn": 16,
+      "heat": 55.4,
+      "count": 13,
+      "cn": 13,
       "overseas": 0,
       "resonance": false,
       "cross": 2,
       "keywords": [
         "IPO",
         "中央经济工作会议",
-        "政治局",
         "监管",
-        "证监会"
+        "证监会",
+        "退市"
       ],
       "stocks": [
-        "冀中能源",
-        "天津港",
-        "宇树科技",
-        "盛合晶微",
-        "金海通"
+        "*ST赛为",
+        "中公教育",
+        "天津港"
       ],
       "reps": [
         {
-          "time": "02:20",
+          "time": "06:22",
           "source": "东财快讯",
           "region": "cn",
-          "title": "多部门协同联动促资本市场稳健发展",
-          "url": "https://forex.eastmoney.com/a/202612283965323319.html"
+          "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
+          "url": "https://stock.eastmoney.com/a/202612283965333549.html"
         },
         {
           "time": "02:04",
@@ -97,52 +137,11 @@
       ]
     },
     {
-      "name": "消费",
-      "heat": 56.8,
-      "count": 14,
-      "cn": 14,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "以旧换新",
-        "家电",
-        "旅游",
-        "消费",
-        "白酒",
-        "食品"
-      ],
-      "stocks": [
-        "上纬新材",
-        "中信建投",
-        "岱勒新材",
-        "平高电气",
-        "贵州茅台",
-        "长高电气"
-      ],
-      "reps": [
-        {
-          "time": "01:00",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【总台曝光个别酒厂废水外排污染环境问题 多地成立联合调查组排查整改】12月27日，总台《财经调查》栏目曝光了个别白酒生产企业直排污水，污染环境、影响居民生产生活。其中涉及重庆酉阳县、湖南岳阳市平江县、",
-          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreux0477029.d.html"
-        },
-        {
-          "time": "22:45",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制】“2027年贵州茅台酱香酒全国渠道商会”今日在贵阳召开，贵州茅台管理层在会上表示，2026年，茅台酱香酒市场规模稳步提升，产品存销比回",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynx5572932.d.html"
-        }
-      ]
-    },
-    {
       "name": "AI算力/光模块",
-      "heat": 56.2,
-      "count": 13,
-      "cn": 7,
-      "overseas": 6,
+      "heat": 53.3,
+      "count": 11,
+      "cn": 6,
+      "overseas": 5,
       "resonance": true,
       "cross": 4,
       "keywords": [
@@ -158,11 +157,18 @@
       ],
       "reps": [
         {
-          "time": "02:50",
+          "time": "06:20",
           "source": "美股RSS",
           "region": "global",
-          "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
-          "url": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss"
+          "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+          "url": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x&.tsrc=rss"
+        },
+        {
+          "time": "02:06",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "年内科创债新发规模达1.85万亿元",
+          "url": "https://bond.eastmoney.com/a/202612283965323981.html"
         },
         {
           "time": "22:30",
@@ -170,231 +176,95 @@
           "region": "cn",
           "title": "【百度昆仑芯正与太空算力公司联合探索抗辐射改造，预计2027年下半年进行验证】记者12月26日自“2026首届未来太空产业大会”现场获悉，百度智能云以全栈AI参与商业航天的全产业链，聚焦到太空算力场景",
           "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynz0546880.d.html"
-        },
-        {
-          "time": "22:21",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【首月即满载！北京移动千卡级“京芯”智算中心投运】12月27日晚间，记者从摩尔线程获悉，北京移动千卡级“京芯”智算中心一期于今年11月点亮，上线首月即满载。该中心以摩尔线程MTT S5000训推一体全",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfquez5692335.d.html"
         }
       ]
     },
     {
-      "name": "半导体/存储",
-      "heat": 55.3,
-      "count": 11,
-      "cn": 7,
-      "overseas": 4,
-      "resonance": true,
-      "cross": 3,
-      "keywords": [
-        "chip",
-        "memory",
-        "制程",
-        "半导体",
-        "存储",
-        "芯片"
-      ],
-      "stocks": [
-        "中信建投",
-        "中信证券",
-        "国金证券",
-        "比亚迪",
-        "江波龙",
-        "财通证券"
-      ],
-      "reps": [
-        {
-          "time": "03:00",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy?",
-          "url": "https://beincrypto.com/sk-hynix-stock-ai-memory-lead/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-        },
-        {
-          "time": "22:30",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【百度昆仑芯正与太空算力公司联合探索抗辐射改造，预计2027年下半年进行验证】记者12月26日自“2026首届未来太空产业大会”现场获悉，百度智能云以全栈AI参与商业航天的全产业链，聚焦到太空算力场景",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynz0546880.d.html"
-        },
-        {
-          "time": "21:21",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【中信建投：市场轮动快，行业配置宜采用“底仓+逢低+主题”三层结构】中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件仍然清晰。当",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfquez5661868.d.html"
-        }
-      ]
-    },
-    {
-      "name": "宏观/美联储",
-      "heat": 55.2,
+      "name": "消费",
+      "heat": 52.7,
       "count": 13,
       "cn": 13,
       "overseas": 0,
       "resonance": false,
       "cross": 3,
       "keywords": [
-        "人民币",
-        "汇率",
-        "特朗普"
+        "以旧换新",
+        "家电",
+        "消费",
+        "白酒",
+        "零售",
+        "食品"
       ],
       "stocks": [
-        "中信证券"
-      ],
-      "reps": [
-        {
-          "time": "02:22",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "特朗普：伊朗称其核活动“比以往更强”。这到底是怎么回事？",
-          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreuv5523457.d.html"
-        },
-        {
-          "time": "01:21",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【特朗普宣布计划禁止从美国向索马里汇款】美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。特朗普声称，数十亿美元的欺诈性福利金已被转移至海外，其中部分资金流入了恐怖",
-          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreun5670685.d.html"
-        }
-      ]
-    },
-    {
-      "name": "人形机器人",
-      "heat": 53.6,
-      "count": 11,
-      "cn": 11,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "具身智能",
-        "宇树",
-        "机器人"
-      ],
-      "stocks": [
-        "上纬新材",
         "中信建投",
-        "国金证券",
-        "宇树科技",
-        "比亚迪",
-        "江波龙"
+        "岱勒新材",
+        "平高电气",
+        "贵州茅台",
+        "长高电气"
       ],
       "reps": [
         {
-          "time": "22:45",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "启元机器人与复星旗下地中海度假集团签署战略合作协议",
-          "url": "https://finance.eastmoney.com/a/202612273965291871.html"
-        },
-        {
-          "time": "21:48",
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【北京人形机器人创新中心与北京舞蹈学院签署战略合作协议】据北京人形机器人创新中心消息，12月19日，北京人形机器人创新中心与北京舞蹈学院在北人亦创国际会展中心签署战略合作协议。双方将共同规划智能化演艺",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqufc0655041.d.html"
+          "title": "【周一重要财经信息提醒（以下均为北京时间）】 ① 07:50 日本央行公布12月货币政策会议审议委员意见摘要，日本11月工业产出初值，日本11月零售销售； ② 21:30 美国11月商品贸易帐，美国1",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5521956.d.html"
+        },
+        {
+          "time": "05:57",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【港股ETF总份额超6000亿份 科技成长成“吸金”主力】2026年以来，资金借道ETF持续加码港股。Wind数据显示，截至12月24日，港股ETF总份额较年初增长15.9%至6056.93亿份，资金",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5501695.d.html"
         }
       ]
     },
     {
       "name": "券商/非银",
-      "heat": 51.5,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "ETF",
-        "两融",
-        "公募"
-      ],
-      "stocks": [
-        "三未信安",
-        "同花顺",
-        "青岛港"
-      ],
-      "reps": [
-        {
-          "time": "03:10",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "公募行业年内高管 变更超过300人次",
-          "url": "https://stock.eastmoney.com/a/202612283965334284.html"
-        },
-        {
-          "time": "22:18",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "纳指ETF国泰(513100)将于2026年12月28日开市起至当日10:30停牌",
-          "url": "https://finance.eastmoney.com/a/202612273965285492.html"
-        },
-        {
-          "time": "21:30",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Why GPIQ Has Become My Favorite Hybrid Covered Call ETF (Rating Downgrade)",
-          "url": "https://seekingalpha.com/article/4980429-why-gpiq-has-become-my-favorite-hybrid-covered-call-etf?source=feed_all_articles"
-        }
-      ]
-    },
-    {
-      "name": "业绩/财报",
-      "heat": 49.1,
-      "count": 8,
-      "cn": 7,
-      "overseas": 1,
-      "resonance": true,
+      "heat": 51.8,
+      "count": 10,
+      "cn": 10,
+      "overseas": 0,
+      "resonance": false,
       "cross": 3,
       "keywords": [
-        "earnings",
-        "净利润",
-        "毛利率",
-        "营收"
+        "ETF",
+        "公募",
+        "券商"
       ],
       "stocks": [
-        "中信建投",
-        "中信证券",
-        "平高电气",
-        "贵州茅台",
-        "金禄电子",
-        "长高电气"
+        "中国银河",
+        "同花顺",
+        "国联民生",
+        "国金证券",
+        "广发证券",
+        "申万宏源"
       ],
       "reps": [
         {
-          "time": "22:45",
+          "time": "05:57",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制】“2027年贵州茅台酱香酒全国渠道商会”今日在贵阳召开，贵州茅台管理层在会上表示，2026年，茅台酱香酒市场规模稳步提升，产品存销比回",
-          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynx5572932.d.html"
+          "title": "【港股ETF总份额超6000亿份 科技成长成“吸金”主力】2026年以来，资金借道ETF持续加码港股。Wind数据显示，截至12月24日，港股ETF总份额较年初增长15.9%至6056.93亿份，资金",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5501695.d.html"
         },
         {
-          "time": "23:15",
+          "time": "06:22",
           "source": "东财快讯",
           "region": "cn",
-          "title": "两家A股公司 同日披露国家电网大单！",
-          "url": "https://finance.eastmoney.com/a/202612273965297113.html"
-        },
-        {
-          "time": "23:00",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Analyst Connect December 2026: Earnings Previews Vs. Reviews",
-          "url": "https://seekingalpha.com/article/4980228-analyst-connect-december-2026-earnings-previews-vs-reviews?source=feed_all_articles"
+          "title": "A股市场蓄势筑底 机构：跨年行情仍值得期待",
+          "url": "https://stock.eastmoney.com/a/202612283965333549.html"
         }
       ]
     },
     {
       "name": "出海/关税",
-      "heat": 45.8,
-      "count": 8,
-      "cn": 5,
+      "heat": 47.1,
+      "count": 11,
+      "cn": 8,
       "overseas": 3,
       "resonance": true,
-      "cross": 3,
+      "cross": 4,
       "keywords": [
         "sanctions",
         "tariff",
@@ -407,18 +277,18 @@
       ],
       "reps": [
         {
-          "time": "00:49",
-          "source": "东财快讯",
+          "time": "05:28",
+          "source": "新浪7×24",
           "region": "cn",
-          "title": "有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权",
-          "url": "https://finance.eastmoney.com/a/202612283965314432.html"
+          "title": "美国总统特朗普：出口管制法案具有敌意且具侮辱性。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5492437.d.html"
         },
         {
-          "time": "00:37",
-          "source": "东财快讯",
+          "time": "05:27",
+          "source": "新浪7×24",
           "region": "cn",
-          "title": "高端装备出海有望迎来价值重估 船舶海工、工程机械成长确定性凸显",
-          "url": "https://finance.eastmoney.com/a/202612283965314131.html"
+          "title": "美国总统特朗普：出口管制法损害农民利益。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkh5492040.d.html"
         },
         {
           "time": "08:20",
@@ -428,51 +298,134 @@
           "url": "https://t.me/FinancialJuice/154795"
         }
       ]
+    },
+    {
+      "name": "人形机器人",
+      "heat": 45.4,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 4,
+      "keywords": [
+        "具身智能",
+        "机器人",
+        "灵巧手"
+      ],
+      "stocks": [
+        "上纬新材",
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "06:51",
+          "source": "同花顺要闻",
+          "region": "cn",
+          "title": "002439，获机构净买入7266.09万元；002139，重点布局灵巧手等产品",
+          "url": "http://news.10jqka.com.cn/20261228/c683309037.shtml"
+        },
+        {
+          "time": "21:48",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【北京人形机器人创新中心与北京舞蹈学院签署战略合作协议】据北京人形机器人创新中心消息，12月19日，北京人形机器人创新中心与北京舞蹈学院在北人亦创国际会展中心签署战略合作协议。双方将共同规划智能化演艺",
+          "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqufc0655041.d.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 37.5,
+      "count": 6,
+      "cn": 4,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "copper",
+        "gold",
+        "silver",
+        "有色",
+        "白银",
+        "铝"
+      ],
+      "stocks": [
+        "建设银行",
+        "贵州茅台"
+      ],
+      "reps": [
+        {
+          "time": "01:39",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "年末分红回购增持齐发力 A股上市公司真金白银回馈投资者",
+          "url": "https://finance.eastmoney.com/a/202612283965325140.html"
+        },
+        {
+          "time": "00:52",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "伊朗总检察长：司法机关没收了一名旅居海外的伊朗人的九处房产以及四公斤黄金，该人员参与反对伊朗的示威活动。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreux0473899.d.html"
+        },
+        {
+          "time": "10:26",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+        }
+      ]
+    },
+    {
+      "name": "数据要素/信创",
+      "heat": 37.0,
+      "count": 6,
+      "cn": 6,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "网络安全"
+      ],
+      "stocks": [
+        "中信建投"
+      ],
+      "reps": [
+        {
+          "time": "06:07",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "AI攻击席卷全球！韩国海关86万旅客信息外泄 多股获融资净买入(名单)",
+          "url": "https://finance.eastmoney.com/a/202612283965343111.html"
+        },
+        {
+          "time": "02:26",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "印度阿克西斯银行：检测到一起网络安全事件，已迅速启动必要的预防和补救措施，该事件对银行的运营或业务连续性没有影响。",
+          "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreut4944649.d.html"
+        }
+      ]
     }
   ],
   "mentioned": [
     {
+      "name": "比亚迪",
+      "count": 5,
+      "pct": null,
+      "themes": [
+        "房地产",
+        "智能驾驶/汽车"
+      ]
+    },
+    {
       "name": "中信建投",
-      "count": 7,
+      "count": 4,
       "pct": null,
       "themes": [
         "AI算力/光模块",
-        "业绩/财报"
-      ]
-    },
-    {
-      "name": "比亚迪",
-      "count": 6,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "江波龙",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "上纬新材",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "消费"
-      ]
-    },
-    {
-      "name": "天津港",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "政策/监管"
+        "人形机器人"
       ]
     },
     {
@@ -485,6 +438,20 @@
       ]
     },
     {
+      "name": "京沪高铁",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "天津港",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "政策/监管"
+      ]
+    },
+    {
       "name": "摩尔线程",
       "count": 2,
       "pct": null,
@@ -494,22 +461,13 @@
       ]
     },
     {
-      "name": "长高电气",
-      "count": 2,
-      "pct": null,
-      "themes": [
-        "业绩/财报",
-        "消费"
-      ]
-    },
-    {
-      "name": "美诺华",
-      "count": 2,
+      "name": "盛屯矿业",
+      "count": 1,
       "pct": null,
       "themes": []
     },
     {
-      "name": "盛屯矿业",
+      "name": "兆易创新",
       "count": 1,
       "pct": null,
       "themes": []
@@ -521,34 +479,46 @@
       "themes": []
     },
     {
-      "name": "中信证券",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "业绩/财报",
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "国金证券",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "半导体/存储"
-      ]
-    },
-    {
-      "name": "财通证券",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "人形机器人",
-        "半导体/存储"
-      ]
-    },
-    {
       "name": "同花顺",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "建设银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "黄金/有色"
+      ]
+    },
+    {
+      "name": "ST龙大",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "*ST赛为",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "政策/监管",
+        "风险事件"
+      ]
+    },
+    {
+      "name": "中国银河",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银"
+      ]
+    },
+    {
+      "name": "国联民生",
       "count": 1,
       "pct": null,
       "themes": [
@@ -621,11 +591,11 @@
   "hot": [
     {
       "title": "任泽平：2027经济十大预测",
-      "heat": 0.27
+      "heat": 0.31
     },
     {
       "title": "国内名山为何集体患上负债病",
-      "heat": 0.12
+      "heat": 0.17
     }
   ],
   "overseas": [

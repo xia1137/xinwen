@@ -1,0 +1,680 @@
+{
+  "generated_at": "2026-12-29 07:00",
+  "raw_items": 490,
+  "unique_items": 482,
+  "elapsed_sec": 11.8,
+  "source_counts": {
+    "新浪7×24": 150,
+    "东财快讯": 100,
+    "同花顺要闻": 25,
+    "同花顺市场": 25,
+    "头条热榜": 50,
+    "Telegram": 40,
+    "美股RSS": 100
+  },
+  "themes": [
+    {
+      "name": "宏观/美联储",
+      "heat": 84.2,
+      "count": 43,
+      "cn": 39,
+      "overseas": 4,
+      "resonance": true,
+      "cross": 7,
+      "keywords": [
+        "fed",
+        "人民币",
+        "国债",
+        "汇率",
+        "特朗普",
+        "美联储"
+      ],
+      "stocks": [
+        "数字人",
+        "新坐标"
+      ],
+      "reps": [
+        {
+          "time": "06:54",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【贝森特称赞马斯克兼具技术与慈善天赋】美国财长贝森特发文表示，马斯克在加速有益的技术创新方面拥有非凡天赋，他在面向美国儿童的慈善事业中也展现了同样的能力。自马斯克和SpaceX承诺向每个已认领的特朗普",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5704529.d.html"
+        },
+        {
+          "time": "06:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【古巴遭美袭击军企设施受损明显 瓦砾散落满地】美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动军事行动，摧毁其进攻性无人机和导弹项目。据悉，位于古巴首都哈瓦那雷格拉区的军工企业“",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9839156.d.html"
+        },
+        {
+          "time": "01:45",
+          "source": "Telegram",
+          "region": "global",
+          "title": "Fed bids for 5-year notes total $6.9 bln.",
+          "url": "https://t.me/FinancialJuice/154886"
+        }
+      ]
+    },
+    {
+      "name": "AI算力/光模块",
+      "heat": 68.2,
+      "count": 27,
+      "cn": 16,
+      "overseas": 11,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "GPU",
+        "ai capex",
+        "anthropic",
+        "data center",
+        "nvidia",
+        "openai"
+      ],
+      "stocks": [
+        "摩尔线程"
+      ],
+      "reps": [
+        {
+          "time": "06:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【消费级现货跌价，存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5693725.d.html"
+        },
+        {
+          "time": "05:50",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英伟达CEO黄仁勋于12月22日向其本人及妻子名下的基金会捐赠93.3万股英伟达股票。",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuis9953359.d.html"
+        },
+        {
+          "time": "05:16",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "半导体/存储",
+      "heat": 62.2,
+      "count": 18,
+      "cn": 12,
+      "overseas": 6,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "DRAM",
+        "NAND",
+        "chip",
+        "memory",
+        "semiconductor",
+        "tsmc"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:35",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "SK海力士计划于2027年推出3D堆叠DRAM原型。",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyru1320680.d.html"
+        },
+        {
+          "time": "06:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【消费级现货跌价，存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5693725.d.html"
+        },
+        {
+          "time": "05:16",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "name": "稀土/小金属",
+      "heat": 54.9,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "出口管制",
+        "磁材",
+        "稀土",
+        "镨钕"
+      ],
+      "stocks": [
+        "北方稀土",
+        "摩尔线程"
+      ],
+      "reps": [
+        {
+          "time": "06:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 09:00 摩尔线程MUSA开发者大会（MDC 2026）在北京举行； ② 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ③ 22:00 美",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9847241.d.html"
+        },
+        {
+          "time": "05:01",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "美股三大指数集体收跌 大型科技股普遍走低",
+          "url": "https://finance.eastmoney.com/a/202612293966105573.html"
+        }
+      ]
+    },
+    {
+      "name": "煤炭石油",
+      "heat": 54.6,
+      "count": 17,
+      "cn": 12,
+      "overseas": 5,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "crude",
+        "natural gas",
+        "wti",
+        "原油",
+        "天然气",
+        "油价"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "04:59",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国际油价28日下跌】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌1.04美元，收于每桶79.89美元，跌幅为1.29%；2月交货的伦敦布伦特原油期货价格下跌65美分，收于每桶90.15",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuir4875228.d.html"
+        },
+        {
+          "time": "04:18",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "英国国家电网公司：向纽约州公共服务委员会提交费率提案，寻求将电价上调 5.1%，天然气价格上调 7.8%。",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuis9915720.d.html"
+        },
+        {
+          "time": "03:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+          "url": "https://t.me/FinancialJuice/154892"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 46.8,
+      "count": 7,
+      "cn": 5,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "出口",
+        "港口"
+      ],
+      "stocks": [
+        "摩尔线程"
+      ],
+      "reps": [
+        {
+          "time": "06:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【周二重要财经信息提醒（以下均为北京时间）】 ① 09:00 摩尔线程MUSA开发者大会（MDC 2026）在北京举行； ② 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ③ 22:00 美",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9847241.d.html"
+        },
+        {
+          "time": "06:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【古巴遭美袭击军企设施受损明显 瓦砾散落满地】美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动军事行动，摧毁其进攻性无人机和导弹项目。据悉，位于古巴首都哈瓦那雷格拉区的军工企业“",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9839156.d.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 45.3,
+      "count": 7,
+      "cn": 6,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "黄金"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:36",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【上市公司回购增持分红齐发力，产业资本正以真金白银确立价值锚点】截至12月28日发稿时，今年以来A股上市公司披露的申请股票回购增持贷款金额上限合计超过1400亿元，披露家数和金额均超过去年全年；A股公",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9848212.d.html"
+        },
+        {
+          "time": "05:53",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国际金价跌超1.2%，测试3600美元关口】周一（12月28日）纽约尾盘，现货黄金跌1.24%，报3594.12美元/盎司，亚太早盘显著下跌，北京时间10:30以来持续震荡于3600美元整数位心理关",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuiw1429428.d.html"
+        },
+        {
+          "time": "03:01",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Comex Gold, Silver Settle Lower",
+          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "券商/非银",
+      "heat": 45.1,
+      "count": 7,
+      "cn": 6,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "ETF",
+        "保险",
+        "牛市"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【前11个月万能险保费近6000亿元】近日，国家金融监督管理总局发布前11个月人身险公司经营情况。从各细分险种来看，今年前11个月，寿险保费收入同比增长2.5%，意外险、健康险、投连险的保费收入同比下",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9846201.d.html"
+        },
+        {
+          "time": "06:22",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【稳市机制持续发力 本轮借道ETF入市资金已逾万亿】过去3个月来，借道股票型ETF入市的资金已超过万亿元。从此轮资金入场节奏与流入方向看，早期尾盘集中放量拉升较多，此后逐步转向盘中大单承接托底，最近资",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyru1313782.d.html"
+        },
+        {
+          "time": "03:57",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "2 Beaten-Down ETF Income Opportunities",
+          "url": "https://seekingalpha.com/article/4980660-2-beaten-down-etf-income-opportunities?source=feed_all_articles"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 42.5,
+      "count": 7,
+      "cn": 7,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 3,
+      "keywords": [
+        "家电",
+        "消费",
+        "白酒"
+      ],
+      "stocks": [
+        "中国银行",
+        "交通银行",
+        "农业银行",
+        "工商银行",
+        "建设银行",
+        "邮储银行"
+      ],
+      "reps": [
+        {
+          "time": "06:34",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【年末多家银行加码信用卡汽车分期业务】临近年末，汽车市场迎来传统消费旺季。近期多家银行推出优惠措施，加码信用卡汽车分期业务，抢夺汽车消费信贷场景。 具体来看，工商银行、农业银行、中国银行、建设银行、交",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5693952.d.html"
+        },
+        {
+          "time": "06:33",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【消费级现货跌价，存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显降温。另一方面，原厂的长约价仍在上涨。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrs5693725.d.html"
+        }
+      ]
+    },
+    {
+      "name": "军工/航天",
+      "heat": 41.9,
+      "count": 11,
+      "cn": 10,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 3,
+      "keywords": [
+        "defense",
+        "军工",
+        "国防",
+        "导弹",
+        "无人机"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:19",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【古巴遭美袭击军企设施受损明显 瓦砾散落满地】美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动军事行动，摧毁其进攻性无人机和导弹项目。据悉，位于古巴首都哈瓦那雷格拉区的军工企业“",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9839156.d.html"
+        },
+        {
+          "time": "06:01",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【国际社会谴责美对古巴发动袭击 普京确认俄导弹曾飞入芬兰】美国总统特朗普28日在社交媒体上说，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。当地时间28日，古巴外交部在古巴国家饭店举行记",
+          "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuis9961725.d.html"
+        },
+        {
+          "time": "21:31",
+          "source": "Telegram",
+          "region": "global",
+          "title": "The average number of Russian casualties in Ukraine each day had risen by almost 300 during last year, the UK ",
+          "url": "https://t.me/BusinessInsider/1006"
+        }
+      ]
+    }
+  ],
+  "mentioned": [
+    {
+      "name": "摩尔线程",
+      "count": 2,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块",
+        "业绩/财报"
+      ]
+    },
+    {
+      "name": "交通银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "中国银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "农业银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "建设银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "工商银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "邮储银行",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
+    },
+    {
+      "name": "北方稀土",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "稀土/小金属"
+      ]
+    },
+    {
+      "name": "数字人",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    },
+    {
+      "name": "比亚迪",
+      "count": 2,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "ST华谊",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "*ST广糖",
+      "count": 1,
+      "pct": null,
+      "themes": []
+    },
+    {
+      "name": "ST如意",
+      "count": 1,
+      "pct": 9.894,
+      "themes": []
+    },
+    {
+      "name": "新坐标",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "宏观/美联储"
+      ]
+    }
+  ],
+  "cross": [
+    {
+      "name": "ST如意",
+      "code": "002193",
+      "pct": 9.894,
+      "note": "“3连板”热门股ST如意 澄清“国资接盘”等传闻 前三季度亏超1.5亿元",
+      "time": "02:06",
+      "source": "东财快讯"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "*ST赛为",
+      "code": "300044",
+      "pct": 21.053
+    },
+    {
+      "name": "远信工业",
+      "code": "301053",
+      "pct": 20.011
+    },
+    {
+      "name": "长进光子",
+      "code": "688635",
+      "pct": 19.998
+    },
+    {
+      "name": "善水科技",
+      "code": "301190",
+      "pct": 19.984
+    },
+    {
+      "name": "众捷股份",
+      "code": "301560",
+      "pct": 19.984
+    },
+    {
+      "name": "*ST航图",
+      "code": "688066",
+      "pct": 19.643
+    },
+    {
+      "name": "新锐股份",
+      "code": "688257",
+      "pct": 15.583
+    },
+    {
+      "name": "ST南都",
+      "code": "300068",
+      "pct": 14.844
+    },
+    {
+      "name": "麒麟信安",
+      "code": "688152",
+      "pct": 13.645
+    },
+    {
+      "name": "天邑股份",
+      "code": "300504",
+      "pct": 11.793
+    }
+  ],
+  "hot": [],
+  "overseas": [
+    {
+      "time": "06:43",
+      "text": "Yemen's Houthi-run Saba news agency: At least 10 killed in Saudi strike on Yemen's Mocha, no immediate Riyadh ",
+      "url": "https://t.me/FinancialJuice/154897"
+    },
+    {
+      "time": "04:50",
+      "text": "❗ MOC IMBALANCE S&P 500: -1158.5 MLN NASDAQ 100: 75.3 MLN DOW 30: -633.7 MLN MAG 7: -142.5 MLN $MACRO",
+      "url": "https://t.me/FinancialJuice/154896"
+    },
+    {
+      "time": "03:32",
+      "text": "NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+      "url": "https://t.me/FinancialJuice/154895"
+    },
+    {
+      "time": "03:32",
+      "text": "NYMEX gasoline Jan. futures settle at $2.4168 a gallon",
+      "url": "https://t.me/FinancialJuice/154894"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+      "url": "https://t.me/FinancialJuice/154893"
+    },
+    {
+      "time": "03:31",
+      "text": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+      "url": "https://t.me/FinancialJuice/154892"
+    },
+    {
+      "time": "02:29",
+      "text": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+      "url": "https://t.me/FinancialJuice/154891"
+    },
+    {
+      "time": "02:02",
+      "text": "US 5-YEAR NOTE BID-TO-COVER ACTUAL 2.26 (FORECAST -, PREVIOUS 2.370) $MACRO",
+      "url": "https://t.me/FinancialJuice/154890"
+    },
+    {
+      "time": "02:02",
+      "text": "US 3-MONTH BILL BID-TO-COVER ACTUAL 2.92 (FORECAST -, PREVIOUS 2.820) $MACRO US 3-MONTH BILL HIGH YIELD ACTUAL",
+      "url": "https://t.me/FinancialJuice/154889"
+    },
+    {
+      "time": "02:00",
+      "text": "Treasury WI 5-year yield 4.880% before $70 billion auction.",
+      "url": "https://t.me/FinancialJuice/154888"
+    },
+    {
+      "time": "01:45",
+      "text": "Fed bids for 3-month bills total $8.9 bln.",
+      "url": "https://t.me/FinancialJuice/154887"
+    },
+    {
+      "time": "01:45",
+      "text": "Fed bids for 5-year notes total $6.9 bln.",
+      "url": "https://t.me/FinancialJuice/154886"
+    },
+    {
+      "time": "01:16",
+      "text": "Sen. Coons: Will call Rubio to testify in January before Senate panel",
+      "url": "https://t.me/FinancialJuice/154885"
+    },
+    {
+      "time": "00:32",
+      "text": "US 2-YEAR NOTE BID-TO-COVER ACTUAL 2.47 (FORECAST -, PREVIOUS 2.650) $MACRO",
+      "url": "https://t.me/FinancialJuice/154884"
+    },
+    {
+      "time": "00:32",
+      "text": "US 2-YEAR NOTE HIGH YIELD ACTUAL 4.864% (FORECAST -, PREVIOUS 4.700%) $MACRO US 6-MONTH BILL HIGH YIELD ACTUAL",
+      "url": "https://t.me/FinancialJuice/154883"
+    },
+    {
+      "time": "00:31",
+      "text": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+      "url": "https://t.me/FinancialJuice/154882"
+    },
+    {
+      "time": "23:40",
+      "text": "Trump ends news conference on Cuba",
+      "url": "https://t.me/FinancialJuice/154881"
+    },
+    {
+      "time": "23:35",
+      "text": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "url": "https://t.me/FinancialJuice/154880"
+    }
+  ]
+}

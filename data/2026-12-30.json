@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31 05:44",
-  "raw_items": 490,
-  "unique_items": 482,
-  "elapsed_sec": 14.5,
+  "generated_at": "2026-12-31 07:00",
+  "raw_items": 488,
+  "unique_items": 479,
+  "elapsed_sec": 35.1,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -10,40 +10,40 @@
     "同花顺市场": 25,
     "头条热榜": 50,
     "Telegram": 40,
-    "美股RSS": 100
+    "美股RSS": 98
   },
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 89.2,
-      "count": 66,
-      "cn": 50,
-      "overseas": 16,
+      "heat": 90.6,
+      "count": 62,
+      "cn": 55,
+      "overseas": 7,
       "resonance": true,
-      "cross": 6,
+      "cross": 7,
       "keywords": [
         "CPI",
         "fed",
         "fomc",
         "inflation",
-        "rate hike",
-        "treasury yield"
+        "treasury yield",
+        "人民币"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "05:24",
+          "time": "06:45",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【特朗普否决针对标志性许可改革法案的两党修正方案】美国总统特朗普于周三否决了刚刚生效的重磅许可改革法案的配套修正议案，该修正案此前在众议院、参议院均获得全票通过。这份S.5848法案旨在回应两党议员对",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0515753.d.html"
+          "title": "【理想汽车旗下马赫心科技获2亿元人民币追加投资】理想汽车在港交所发布公告称，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。杭州经韬于12月30日通过其关联基金行使认购权。此次额",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4801559.d.html"
         },
         {
-          "time": "05:05",
+          "time": "06:35",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【特朗普召集伊朗议题会议，评估是否发动新一轮打击】据两名美国官员透露，特朗普预计于周三晚间，同国家安全团队召开伊朗相关议题会议。特朗普正在权衡未来数天是否重启针对伊朗的大规模军事作战行动。这场将在海湖",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0504263.d.html"
+          "title": "【美国国会多名议员不满美政府对古巴动武】在美国对古巴发动军事行动后，美国国会两党多名议员对美国政府相关行动表达了不满。共和党籍参议员杰里·莫兰日前呼吁美国政府向国会提供证据，他希望在下周能够看到一些事",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvn8948707.d.html"
         },
         {
           "time": "05:17",
@@ -56,21 +56,23 @@
     },
     {
       "name": "AI算力/光模块",
-      "heat": 71.9,
-      "count": 31,
+      "heat": 71.2,
+      "count": 30,
       "cn": 18,
-      "overseas": 13,
+      "overseas": 12,
       "resonance": true,
-      "cross": 5,
+      "cross": 4,
       "keywords": [
+        "GPU",
         "anthropic",
         "data center",
         "hyperscaler",
         "nvidia",
-        "openai",
-        "数据中心"
+        "openai"
       ],
-      "stocks": [],
+      "stocks": [
+        "行云科技"
+      ],
       "reps": [
         {
           "time": "05:00",
@@ -80,26 +82,26 @@
           "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1082784.d.html"
         },
         {
-          "time": "05:00",
+          "time": "06:27",
           "source": "东财快讯",
           "region": "cn",
-          "title": "美股三大指数集体收跌 热门科技股普跌",
-          "url": "https://finance.eastmoney.com/a/202612313968508020.html"
+          "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击 但黑客并未得逞",
+          "url": "https://finance.eastmoney.com/a/202612313968526332.html"
         },
         {
-          "time": "04:50",
+          "time": "06:05",
           "source": "美股RSS",
           "region": "global",
-          "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss"
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss"
         }
       ]
     },
     {
       "name": "煤炭石油",
-      "heat": 64.0,
-      "count": 26,
-      "cn": 21,
+      "heat": 65.8,
+      "count": 27,
+      "cn": 22,
       "overseas": 5,
       "resonance": true,
       "cross": 5,
@@ -114,18 +116,18 @@
       "stocks": [],
       "reps": [
         {
-          "time": "04:56",
+          "time": "07:00",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【美国商品期货交易委员会持仓更新：投机客增持美债空头】美国商品期货交易委员会交易者持仓报告已经发布，数据截至周一收盘。投机盘持仓要点如下：固定收益方面，主要资金流向为卖出71300手10年期美债、44",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhps4874702.d.html"
+          "title": "WTI原油日内涨1%，现报77.37美元/桶。",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvu1014655.d.html"
         },
         {
-          "time": "04:39",
-          "source": "新浪7×24",
+          "time": "06:25",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【国际油价30日显著下跌】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌2.57美元，收于每桶76.36美元，跌幅为3.26%；2月交货的伦敦布伦特原油期货价格下跌2.34美元，收于每桶8",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpq9022580.d.html"
+          "title": "价格创近三年新高 2027年煤炭供给格局或生变",
+          "url": "https://finance.eastmoney.com/a/202612313968496557.html"
         },
         {
           "time": "03:31",
@@ -137,56 +139,13 @@
       ]
     },
     {
-      "name": "黄金/有色",
-      "heat": 54.4,
-      "count": 17,
-      "cn": 16,
-      "overseas": 1,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "gold",
-        "silver",
-        "白银",
-        "金价",
-        "钴",
-        "铝"
-      ],
-      "stocks": [
-        "永泰能源"
-      ],
-      "reps": [
-        {
-          "time": "04:56",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【美国商品期货交易委员会持仓更新：投机客增持美债空头】美国商品期货交易委员会交易者持仓报告已经发布，数据截至周一收盘。投机盘持仓要点如下：固定收益方面，主要资金流向为卖出71300手10年期美债、44",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhps4874702.d.html"
-        },
-        {
-          "time": "04:23",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【铝价年度跌幅或超16% 供应过剩预期压制行情】铝价下跌1.7%，至每吨2506美元，创2025年6月以来最低，并势将录得超过16%的年度跌幅。印尼及其他地区产量上升的预期加剧了市场对2027年全球供",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpq9018505.d.html"
-        },
-        {
-          "time": "03:01",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Comex Gold, Silver Settle Lower",
-          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
       "name": "消费",
-      "heat": 52.7,
-      "count": 11,
-      "cn": 11,
+      "heat": 57.2,
+      "count": 13,
+      "cn": 13,
       "overseas": 0,
       "resonance": false,
-      "cross": 4,
+      "cross": 3,
       "keywords": [
         "以旧换新",
         "旅游",
@@ -203,44 +162,127 @@
           "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1083692.d.html"
         },
         {
-          "time": "04:13",
+          "time": "06:07",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "《外卖平台补贴行为规范十条》落地 多家平台发文响应",
+          "url": "https://finance.eastmoney.com/a/202612303968453716.html"
+        }
+      ]
+    },
+    {
+      "name": "黄金/有色",
+      "heat": 56.2,
+      "count": 12,
+      "cn": 11,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 5,
+      "keywords": [
+        "gold",
+        "silver",
+        "白银",
+        "金价",
+        "钴",
+        "铝"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:03",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "COMEX黄金期货收跌0.76% COMEX白银期货收跌1.98%",
+          "url": "https://finance.eastmoney.com/a/202612313968522437.html"
+        },
+        {
+          "time": "05:00",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "美股三大指数集体收跌 热门科技股普跌",
+          "url": "https://finance.eastmoney.com/a/202612313968508020.html"
+        },
+        {
+          "time": "03:01",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Comex Gold, Silver Settle Lower",
+          "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "name": "出海/关税",
+      "heat": 53.1,
+      "count": 11,
+      "cn": 9,
+      "overseas": 2,
+      "resonance": true,
+      "cross": 4,
+      "keywords": [
+        "sanctions",
+        "tariff",
+        "关税",
+        "出口",
+        "出海",
+        "港口"
+      ],
+      "stocks": [],
+      "reps": [
+        {
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【网络安全担忧 推动加拿大圣诞期间现金增量创纪录】受多轮政府网络风险警示影响，加拿大流通现金规模出现史上最大单周增幅。截至12月23日当周，流通纸币价值环比增加33亿加元，达到1308亿加元。加拿大政",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0487957.d.html"
+          "title": "胡塞武装：此举是对沙特方面针对民众的屠杀以及袭击工厂、学校、住宅、港口等民用设施的回应。",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4803943.d.html"
+        },
+        {
+          "time": "06:25",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "价格创近三年新高 2027年煤炭供给格局或生变",
+          "url": "https://finance.eastmoney.com/a/202612313968496557.html"
+        },
+        {
+          "time": "01:20",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         }
       ]
     },
     {
       "name": "军工/航天",
-      "heat": 45.3,
-      "count": 10,
-      "cn": 8,
+      "heat": 50.9,
+      "count": 13,
+      "cn": 11,
       "overseas": 2,
       "resonance": true,
-      "cross": 4,
+      "cross": 5,
       "keywords": [
         "defense",
         "pentagon",
+        "卫星",
+        "商业航天",
         "国防",
-        "导弹",
-        "无人机"
+        "导弹"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "05:05",
+          "time": "06:52",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【特朗普召集伊朗议题会议，评估是否发动新一轮打击】据两名美国官员透露，特朗普预计于周三晚间，同国家安全团队召开伊朗相关议题会议。特朗普正在权衡未来数天是否重启针对伊朗的大规模军事作战行动。这场将在海湖",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0504263.d.html"
+          "title": "【美国中情局近期评估认为古巴无人机无法抵达美国本土】三名消息人士称，美国中央情报局近期的评估发现，古巴的无人机无法飞抵美国本土，且古巴政府内部一些人士对发展远程无人机能力持谨慎态度。",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvu1011288.d.html"
         },
         {
-          "time": "05:03",
+          "time": "06:28",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【俄国防部宣布新年期间特别军事行动全线临时停火】俄罗斯国防部12月31日凌晨通报说，自莫斯科时间2026年12月31日零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1084139.d.html"
+          "title": "三名了解古巴自制无人机情况的消息人士表示，美国中央情报局关于古巴无人机的信息来自过去两个月。中情局近期评估认为，古巴无人机无法抵达美国。",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4792518.d.html"
         },
         {
           "time": "04:11",
@@ -253,63 +295,75 @@
     },
     {
       "name": "量子科技/密码",
-      "heat": 40.4,
-      "count": 6,
-      "cn": 4,
-      "overseas": 2,
+      "heat": 50.7,
+      "count": 10,
+      "cn": 7,
+      "overseas": 3,
       "resonance": true,
       "cross": 4,
       "keywords": [
         "quantum",
+        "密码",
+        "抗量子",
         "量子",
         "量子计算"
       ],
-      "stocks": [],
+      "stocks": [
+        "三未信安"
+      ],
       "reps": [
         {
-          "time": "04:19",
+          "time": "06:01",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "富士通表示，该公司量子计算业务未来几年将属于资本密集型业务，并计划在2030年后实现盈利。",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0490414.d.html"
+          "title": "美国国家标准与技术研究院发布后量子密码迁移指南。",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0532175.d.html"
         },
         {
-          "time": "04:18",
-          "source": "新浪7×24",
+          "time": "06:28",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "富士通总裁表示，公司计划从2027财年起五年内向量子计算领域投资3000亿日元。",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhps4863913.d.html"
+          "title": "美国政府再次敦促企业加快向后量子密码迁移",
+          "url": "https://finance.eastmoney.com/a/202612313968526153.html"
         },
         {
-          "time": "04:30",
+          "time": "06:01",
           "source": "Telegram",
           "region": "global",
-          "title": "Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei",
-          "url": "https://t.me/FinancialJuice/155094"
+          "title": "NIST issues guidance on migrating to post-quantum cryptography",
+          "url": "https://t.me/FinancialJuice/155096"
         }
       ]
     },
     {
       "name": "半导体/存储",
-      "heat": 37.4,
-      "count": 5,
-      "cn": 3,
-      "overseas": 2,
+      "heat": 45.9,
+      "count": 7,
+      "cn": 4,
+      "overseas": 3,
       "resonance": true,
       "cross": 4,
       "keywords": [
         "chip",
+        "tsmc",
         "半导体",
         "芯片"
       ],
       "stocks": [],
       "reps": [
         {
-          "time": "04:15",
+          "time": "06:12",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "豆包发言人：2024年已将国产卡用于豆包大规模推理",
+          "url": "https://finance.eastmoney.com/a/202612303968361531.html"
+        },
+        {
+          "time": "06:05",
           "source": "美股RSS",
           "region": "global",
-          "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-          "url": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/?.tsrc=rss"
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss"
         },
         {
           "time": "03:29",
@@ -317,86 +371,45 @@
           "region": "cn",
           "title": "【费城半导体指数日内跌2%】费城半导体指数日内跌2.00%，现报9442.08点。英伟达跌3.29%，博通跌1.80%，美光跌2.21%，英特尔跌2.01%，AMD跌1.46%，高通跌2.10%，台积",
           "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafu4980179.d.html"
-        },
-        {
-          "time": "02:58",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "美联储即将发布会议纪要 纳斯达克100指数指数跌幅扩大至1%",
-          "url": "https://finance.eastmoney.com/a/202612313968495740.html"
-        }
-      ]
-    },
-    {
-      "name": "出海/关税",
-      "heat": 37.1,
-      "count": 6,
-      "cn": 4,
-      "overseas": 2,
-      "resonance": true,
-      "cross": 4,
-      "keywords": [
-        "sanctions",
-        "tariff",
-        "关税",
-        "出口",
-        "出海"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "04:31",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "印度取消进口原糖关税，措施持续至7月底。",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhps4867601.d.html"
-        },
-        {
-          "time": "03:06",
-          "source": "新浪7×24",
-          "region": "cn",
-          "title": "【美联储12月会议纪要：通胀回落停滞，加息预期进一步抬升】美联储公布12月议息会议纪要，与会者一致同意加息25个基点，联邦基金利率目标区间上调至4%-4.25%。纪要显示，通胀近三个月持续超预期，涨价",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1179740.d.html"
-        },
-        {
-          "time": "01:20",
-          "source": "美股RSS",
-          "region": "global",
-          "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
-          "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         }
       ]
     },
     {
       "name": "券商/非银",
-      "heat": 35.3,
-      "count": 4,
-      "cn": 4,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
+      "heat": 44.4,
+      "count": 6,
+      "cn": 5,
+      "overseas": 1,
+      "resonance": true,
+      "cross": 4,
       "keywords": [
+        "ETF",
         "保险",
         "公募",
         "券商"
       ],
-      "stocks": [
-        "天风证券"
-      ],
+      "stocks": [],
       "reps": [
         {
-          "time": "04:36",
+          "time": "06:37",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "美国总统特朗普签署法案，延长恐怖主义保险后备保障计划。",
-          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1075527.d.html"
+          "title": "【年内公募基金分红超1900亿元】公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿元。（证券日报）",
+          "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4796825.d.html"
         },
         {
-          "time": "01:46",
-          "source": "东财快讯",
+          "time": "06:13",
+          "source": "同花顺要闻",
           "region": "cn",
-          "title": "年内公募基金分红超1900亿元",
-          "url": "https://bond.eastmoney.com/a/202612313968488198.html"
+          "title": "券商出海增资600亿 资本补上了客户还没跟上",
+          "url": "http://news.10jqka.com.cn/20261231/c683448471.shtml"
+        },
+        {
+          "time": "06:11",
+          "source": "美股RSS",
+          "region": "global",
+          "title": "My ETF Watchlist For 2027",
+          "url": "https://seekingalpha.com/article/4981174-my-etf-watchlist-for-2027?source=feed_all_articles"
         }
       ]
     }
@@ -409,13 +422,19 @@
       "themes": []
     },
     {
-      "name": "永泰能源",
-      "count": 3,
+      "name": "ST国晟",
+      "count": 1,
       "pct": null,
       "themes": [
-        "人形机器人",
-        "电力/储能"
+        "光伏",
+        "风险事件"
       ]
+    },
+    {
+      "name": "阿特斯",
+      "count": 1,
+      "pct": null,
+      "themes": []
     },
     {
       "name": "东方财富",
@@ -424,10 +443,28 @@
       "themes": []
     },
     {
-      "name": "阿特斯",
+      "name": "太平洋",
       "count": 1,
       "pct": null,
-      "themes": []
+      "themes": [
+        "农业/猪价"
+      ]
+    },
+    {
+      "name": "三未信安",
+      "count": 1,
+      "pct": 7.976,
+      "themes": [
+        "量子科技/密码"
+      ]
+    },
+    {
+      "name": "行云科技",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "AI算力/光模块"
+      ]
     },
     {
       "name": "金戈新材",
@@ -478,49 +515,15 @@
       "count": 1,
       "pct": null,
       "themes": []
-    },
-    {
-      "name": "旺成科技",
-      "count": 1,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "广发证券",
-      "count": 1,
-      "pct": null,
-      "themes": []
-    },
-    {
-      "name": "招商蛇口",
-      "count": 1,
-      "pct": null,
-      "themes": []
     }
   ],
   "cross": [
     {
-      "name": "启明星辰",
-      "code": "002439",
-      "pct": 10.021,
-      "note": "16股特大单净流入超2亿元",
-      "time": "22:46",
-      "source": "东财快讯"
-    },
-    {
-      "name": "恩捷股份",
-      "code": "002812",
-      "pct": 10.013,
-      "note": "16股特大单净流入超2亿元",
-      "time": "22:46",
-      "source": "东财快讯"
-    },
-    {
-      "name": "榕基软件",
-      "code": "002474",
-      "pct": 9.986,
-      "note": "16股特大单净流入超2亿元",
-      "time": "22:46",
+      "name": "三未信安",
+      "code": "688489",
+      "pct": 7.976,
+      "note": "30个交易日涨幅超182% 偏离值超200%！三未信安提示抗量子密码收入仅百万级",
+      "time": "02:34",
       "source": "东财快讯"
     }
   ],
@@ -583,18 +586,64 @@
     },
     {
       "title": "新一轮油价调整1月8日24时进行",
-      "heat": 0.41
-    },
-    {
-      "title": "黄金零售市场迎来添金热",
-      "heat": 0.06
+      "heat": 0.46
     },
     {
       "title": "现货黄金退守3500美元关口",
-      "heat": 0.02
+      "heat": 0.01
     }
   ],
   "overseas": [
+    {
+      "time": "06:53",
+      "text": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military t",
+      "url": "https://t.me/FinancialJuice/155105"
+    },
+    {
+      "time": "06:41",
+      "text": "Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court",
+      "url": "https://t.me/FinancialJuice/155104"
+    },
+    {
+      "time": "06:15",
+      "text": "Fitch Ratings releases global oil and gas ABS rating standards",
+      "url": "https://t.me/FinancialJuice/155103"
+    },
+    {
+      "time": "06:14",
+      "text": "Luxshare ICT revises annual caps for continuing connected transactions",
+      "url": "https://t.me/FinancialJuice/155102"
+    },
+    {
+      "time": "06:13",
+      "text": "Luxshare ICT adjusts exercise price for share options under incentive plans",
+      "url": "https://t.me/FinancialJuice/155101"
+    },
+    {
+      "time": "06:10",
+      "text": "Glorysoft (Shanghai) plans 6.7 million H shares in global offering",
+      "url": "https://t.me/FinancialJuice/155100"
+    },
+    {
+      "time": "06:09",
+      "text": "S&P revises Lancaster City school district, Ohio outlook to negative",
+      "url": "https://t.me/FinancialJuice/155099"
+    },
+    {
+      "time": "06:04",
+      "text": "Lula appoints Aguinaldo Ribeiro as trade minister",
+      "url": "https://t.me/FinancialJuice/155098"
+    },
+    {
+      "time": "06:01",
+      "text": "Lula appoints Jorge Viana as Brazil environment minister",
+      "url": "https://t.me/FinancialJuice/155097"
+    },
+    {
+      "time": "06:01",
+      "text": "NIST issues guidance on migrating to post-quantum cryptography",
+      "url": "https://t.me/FinancialJuice/155096"
+    },
     {
       "time": "04:50",
       "text": "❗ MOC IMBALANCE S&P 500: 4701.9 MLN NASDAQ 100: 1847.5 MLN DOW 30: 1719.3 MLN MAG 7: 1249.2 MLN $MACRO",
@@ -634,56 +683,6 @@
       "time": "03:31",
       "text": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%",
       "url": "https://t.me/FinancialJuice/155088"
-    },
-    {
-      "time": "03:03",
-      "text": "FOMC Meeting Minutes December Meeting https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.",
-      "url": "https://t.me/FinancialJuice/155087"
-    },
-    {
-      "time": "03:02",
-      "text": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2",
-      "url": "https://t.me/FinancialJuice/155086"
-    },
-    {
-      "time": "03:02",
-      "text": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not r",
-      "url": "https://t.me/FinancialJuice/155085"
-    },
-    {
-      "time": "03:02",
-      "text": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
-      "url": "https://t.me/FinancialJuice/155084"
-    },
-    {
-      "time": "03:01",
-      "text": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "url": "https://t.me/FinancialJuice/155083"
-    },
-    {
-      "time": "03:01",
-      "text": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
-      "url": "https://t.me/FinancialJuice/155082"
-    },
-    {
-      "time": "03:01",
-      "text": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflatio",
-      "url": "https://t.me/FinancialJuice/155081"
-    },
-    {
-      "time": "03:01",
-      "text": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, mode",
-      "url": "https://t.me/FinancialJuice/155080"
-    },
-    {
-      "time": "03:01",
-      "text": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropr",
-      "url": "https://t.me/FinancialJuice/155079"
-    },
-    {
-      "time": "03:00",
-      "text": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing strong",
-      "url": "https://t.me/FinancialJuice/155078"
     }
   ]
 }

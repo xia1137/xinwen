@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02 05:53",
+  "generated_at": "2027-01-02 07:00",
   "raw_items": 488,
-  "unique_items": 482,
-  "elapsed_sec": 9.3,
+  "unique_items": 481,
+  "elapsed_sec": 11.9,
   "source_counts": {
     "新浪7×24": 150,
     "东财快讯": 100,
@@ -15,9 +15,9 @@
   "themes": [
     {
       "name": "宏观/美联储",
-      "heat": 76.7,
-      "count": 34,
-      "cn": 32,
+      "heat": 79.4,
+      "count": 38,
+      "cn": 36,
       "overseas": 2,
       "resonance": true,
       "cross": 5,
@@ -32,18 +32,18 @@
       "stocks": [],
       "reps": [
         {
-          "time": "05:04",
+          "time": "06:51",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "【报道：美国准备对古巴发动可能的第二轮打击，重申全面要求】据美国官员透露，美国正在将进攻性军事装备部署到位，以便在特朗普总统下令时对古巴发动潜在的第二轮打击。与此同时，自周一发动袭击以来，特朗普政府已",
-          "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3839348.d.html"
+          "title": "【报道：美国和以色列对伊朗发动大规模打击】据媒体报道，美国和以色列官员表示，美以两国军方于当地时间周五对伊朗境内的多个目标发动了打击。此次打击发生在特朗普周五会见其国家安全团队之后，距离民主党控制的新",
+          "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzp9372803.d.html"
         },
         {
-          "time": "05:03",
+          "time": "06:50",
           "source": "新浪7×24",
           "region": "cn",
-          "title": "市场消息：美国正在部署进攻性军事装备，以便在美国总统特朗普下令时对古巴实施可能的第二轮打击。",
-          "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutr9464784.d.html"
+          "title": "【消息人士称特朗普下令对伊朗发动新一轮大规模空袭】央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击",
+          "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzn3746623.d.html"
         },
         {
           "time": "22:15",
@@ -56,9 +56,9 @@
     },
     {
       "name": "半导体/存储",
-      "heat": 56.8,
-      "count": 12,
-      "cn": 10,
+      "heat": 56.1,
+      "count": 11,
+      "cn": 9,
       "overseas": 2,
       "resonance": true,
       "cross": 4,
@@ -86,26 +86,26 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss"
         },
         {
-          "time": "00:10",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "股市“吹哨人”突然发声！",
-          "url": "https://stock.eastmoney.com/a/202701013969892853.html"
-        },
-        {
           "time": "20:52",
           "source": "新浪7×24",
           "region": "cn",
           "title": "【中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器】中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目",
           "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5275543.d.html"
+        },
+        {
+          "time": "00:10",
+          "source": "东财快讯",
+          "region": "cn",
+          "title": "股市“吹哨人”突然发声！",
+          "url": "https://stock.eastmoney.com/a/202701013969892853.html"
         }
       ]
     },
     {
       "name": "出海/关税",
-      "heat": 52.6,
-      "count": 17,
-      "cn": 14,
+      "heat": 52.3,
+      "count": 15,
+      "cn": 12,
       "overseas": 3,
       "resonance": true,
       "cross": 4,
@@ -148,9 +148,9 @@
     },
     {
       "name": "AI算力/光模块",
-      "heat": 51.5,
-      "count": 11,
-      "cn": 7,
+      "heat": 51.2,
+      "count": 10,
+      "cn": 6,
       "overseas": 4,
       "resonance": true,
       "cross": 4,
@@ -179,17 +179,17 @@
           "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwa0272783.d.html"
         },
         {
-          "time": "20:23",
-          "source": "新浪7×24",
+          "time": "14:59",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【美国纽约州RAISE AI法案周五正式生效 AI企业72小时内需上报重大安全事件】纽约州《负责任人工智能安全与教育法案》（RAISE）于2025年通过，本周五正式落地。这是美国目前最严苛的人工智能安",
-          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9757117.d.html"
+          "title": "韩国12月芯片出口暴增258.5%创历史新高",
+          "url": "https://finance.eastmoney.com/a/202701013969841069.html"
         }
       ]
     },
     {
       "name": "黄金/有色",
-      "heat": 50.2,
+      "heat": 49.6,
       "count": 12,
       "cn": 6,
       "overseas": 6,
@@ -205,13 +205,6 @@
       "stocks": [],
       "reps": [
         {
-          "time": "00:45",
-          "source": "东财快讯",
-          "region": "cn",
-          "title": "国内品牌金饰克价集体上调！2027年金价还能重回巅峰吗？",
-          "url": "https://finance.eastmoney.com/a/202701013969883649.html"
-        },
-        {
           "time": "02:05",
           "source": "美股RSS",
           "region": "global",
@@ -224,42 +217,19 @@
           "region": "cn",
           "title": "【新年首日小克重投资金条受追捧】2027年第一天，中国证券报·中证金牛座记者对北京地区黄金消费市场进行实地调研。调研发现，当前金条价格相比2026年高点回落幅度较大，但手续费并未发生变化，小克重的金条",
           "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecvx9672244.d.html"
-        }
-      ]
-    },
-    {
-      "name": "创新药/医药",
-      "heat": 48.6,
-      "count": 8,
-      "cn": 8,
-      "overseas": 0,
-      "resonance": false,
-      "cross": 3,
-      "keywords": [
-        "创新药",
-        "医保"
-      ],
-      "stocks": [],
-      "reps": [
-        {
-          "time": "08:28",
-          "source": "同花顺市场",
-          "region": "cn",
-          "title": "新规将施行，创新药板块大利好（附股）",
-          "url": "http://news.10jqka.com.cn/20261222/c683120175.shtml"
         },
         {
-          "time": "02:00",
-          "source": "东财快讯",
+          "time": "20:43",
+          "source": "新浪7×24",
           "region": "cn",
-          "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
-          "url": "https://finance.eastmoney.com/a/202701023969902373.html"
+          "title": "【世界黄金协会：2027年金价上行潜力大于下行风险】截至2026年12月31日收盘，国际金价全年累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。从历史最高到",
+          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4140739.d.html"
         }
       ]
     },
     {
       "name": "军工/航天",
-      "heat": 46.9,
+      "heat": 46.8,
       "count": 18,
       "cn": 16,
       "overseas": 2,
@@ -299,48 +269,38 @@
       ]
     },
     {
-      "name": "消费",
-      "heat": 44.6,
-      "count": 15,
-      "cn": 15,
+      "name": "创新药/医药",
+      "heat": 46.1,
+      "count": 7,
+      "cn": 7,
       "overseas": 0,
       "resonance": false,
-      "cross": 2,
+      "cross": 3,
       "keywords": [
-        "以旧换新",
-        "家电",
-        "旅游",
-        "消费",
-        "零售"
+        "创新药",
+        "医保"
       ],
-      "stocks": [
-        "上汽集团",
-        "中航沈飞",
-        "北方华创",
-        "恒立液压",
-        "格力电器",
-        "美的集团"
-      ],
+      "stocks": [],
       "reps": [
         {
-          "time": "21:58",
-          "source": "新浪7×24",
+          "time": "08:28",
+          "source": "同花顺市场",
           "region": "cn",
-          "title": "【两名中国游客在尼泊尔费瓦湖落水 一溺亡一获救】中国驻尼泊尔大使馆1月1日证实，一名28岁的中国籍男性游客当天在尼泊尔旅游城市博克拉的费瓦湖溺水身亡，同行的一名24岁中国籍女性游客获救。尼泊尔当地警方",
-          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5308897.d.html"
+          "title": "新规将施行，创新药板块大利好（附股）",
+          "url": "http://news.10jqka.com.cn/20261222/c683120175.shtml"
         },
         {
-          "time": "21:55",
-          "source": "新浪7×24",
+          "time": "02:00",
+          "source": "东财快讯",
           "region": "cn",
-          "title": "【新年首日小克重投资金条受追捧】2027年第一天，中国证券报·中证金牛座记者对北京地区黄金消费市场进行实地调研。调研发现，当前金条价格相比2026年高点回落幅度较大，但手续费并未发生变化，小克重的金条",
-          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecvx9672244.d.html"
+          "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+          "url": "https://finance.eastmoney.com/a/202701023969902373.html"
         }
       ]
     },
     {
       "name": "券商/非银",
-      "heat": 42.4,
+      "heat": 41.7,
       "count": 6,
       "cn": 6,
       "overseas": 0,
@@ -372,6 +332,43 @@
           "region": "cn",
           "title": "2027首个“生娃红包”：无痛分娩全国报销 生育保险扩围",
           "url": "https://insurance.eastmoney.com/a/202701013969840412.html"
+        }
+      ]
+    },
+    {
+      "name": "消费",
+      "heat": 41.0,
+      "count": 9,
+      "cn": 9,
+      "overseas": 0,
+      "resonance": false,
+      "cross": 2,
+      "keywords": [
+        "家电",
+        "旅游",
+        "消费"
+      ],
+      "stocks": [
+        "中航沈飞",
+        "北方华创",
+        "恒立液压",
+        "格力电器",
+        "美的集团"
+      ],
+      "reps": [
+        {
+          "time": "21:58",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【两名中国游客在尼泊尔费瓦湖落水 一溺亡一获救】中国驻尼泊尔大使馆1月1日证实，一名28岁的中国籍男性游客当天在尼泊尔旅游城市博克拉的费瓦湖溺水身亡，同行的一名24岁中国籍女性游客获救。尼泊尔当地警方",
+          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5308897.d.html"
+        },
+        {
+          "time": "21:55",
+          "source": "新浪7×24",
+          "region": "cn",
+          "title": "【新年首日小克重投资金条受追捧】2027年第一天，中国证券报·中证金牛座记者对北京地区黄金消费市场进行实地调研。调研发现，当前金条价格相比2026年高点回落幅度较大，但手续费并未发生变化，小克重的金条",
+          "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecvx9672244.d.html"
         }
       ]
     },
@@ -471,29 +468,11 @@
       "themes": []
     },
     {
-      "name": "上汽集团",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "数据要素/信创",
-        "消费"
-      ]
-    },
-    {
       "name": "日照港",
       "count": 1,
       "pct": null,
       "themes": [
         "出海/关税"
-      ]
-    },
-    {
-      "name": "中航沈飞",
-      "count": 1,
-      "pct": null,
-      "themes": [
-        "券商/非银",
-        "半导体/存储"
       ]
     },
     {
@@ -524,10 +503,27 @@
       ]
     },
     {
+      "name": "中航沈飞",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "券商/非银",
+        "半导体/存储"
+      ]
+    },
+    {
       "name": "老凤祥",
       "count": 1,
       "pct": null,
       "themes": []
+    },
+    {
+      "name": "格力电器",
+      "count": 1,
+      "pct": null,
+      "themes": [
+        "消费"
+      ]
     }
   ],
   "cross": [],
@@ -586,23 +582,19 @@
   "hot": [
     {
       "title": "中国股市的春天要来了吗",
-      "heat": 0.11
+      "heat": 0.18
     },
     {
       "title": "哪些城市楼市有望率先走出底部",
-      "heat": 0.08
+      "heat": 0.13
     },
     {
       "title": "黄金会重演2026年2月那一幕吗",
-      "heat": 0.06
-    },
-    {
-      "title": "特朗普为何提高加拿大输美汽车关税",
-      "heat": 0.02
+      "heat": 0.03
     },
     {
       "title": "紫金矿业能接住美提高铜关税机会吗",
-      "heat": 0.01
+      "heat": 0.02
     }
   ],
   "overseas": [
